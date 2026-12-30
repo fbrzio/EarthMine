@@ -27,24 +27,6 @@ Italy and Peru.
   (CSV, GeoJSON, GeoParquet, GeoTIFF, PDF), and a "Your data" tab where you drop in your own points or lease
   outlines and get the model's reading of them.
 
-## Results in short
-
-The score is the share of hidden gold systems that fall inside the best 10% of land. A random map scores 10%.
-
-| Study | Simple geology rule | Best model | Notes |
-|---|---|---|---|
-| Western Australia, inside the training region (1,461 gold systems) | 53% | 66% | The model clearly beats the rule here |
-| Western Australia, two districts no model had seen (101 systems, scored once) | 50% | 47% | The model did **not** beat the rule on new ground |
-| Italy, four district types | 11% to 32% | 26% to 45% | Weak but above chance; few known gold sites |
-| Peru, unseen test district (46 systems) | 57% | 35% | The rule wins; the app shows the rule's ranking |
-
-The plain reading: the models learn real patterns and rank land far better than chance, but on ground they have
-never seen they have not yet beaten a transparent rule written by hand. The Western Australian map holds
-1.7 million scored squares and 917 ranked target areas.
-
-Full numbers, ranges and checks are in [docs/results.md](docs/results.md),
-[docs/results_italy.md](docs/results_italy.md) and [docs/results_peru.md](docs/results_peru.md).
-
 ## Folder layout
 
 | Folder | What it holds |
