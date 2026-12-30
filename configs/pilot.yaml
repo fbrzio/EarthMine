@@ -1,0 +1,47 @@
+# Region covering all three candidate pilot windows. The chosen pilot is recorded in docs/data_sources_australia.md.
+region:
+  name: Eastern Goldfields candidate region
+  bbox_wgs84: [120.3, -31.6, 122.9, -28.1]  # west, south, east, north
+  working_crs: EPSG:7851  # GDA2020 / MGA zone 51
+  output_crs: EPSG:4326
+candidates:
+  kalgoorlie_kambalda: [120.9, -31.5, 122.1, -30.3]
+  menzies_leonora: [120.6, -30.0, 121.8, -28.6]
+  leonora_laverton: [121.0, -29.4, 122.8, -28.2]
+# Decided 2026-12-29, before any model was trained. Reasons in docs/data_sources_australia.md.
+model_area: region  # the whole region, trimmed by edge_trim_m
+edge_trim_m: 5000  # distances near the edge would miss structures just outside the download window
+grid:
+  fine_m: 125  # rasters are first averaged to this, then aggregated to the cell size
+  cell_size_m: 500
+  evaluate_m: [250, 500, 1000]
+validation:
+  test_district: {name: Laverton, bbox_wgs84: [121.9, -29.6, 122.9, -28.1]}  # locked: never used for tuning
+  # Set from outputs/reports/spatial_autocorrelation.json before training: deposits are still 3.6x denser than
+  # average 5-10 km from another deposit, so the first choice (30 km blocks, 5 km buffer) was too lenient.
+  block_m: 40000
+  buffer_m: 10000
+  folds: 5
+  seed: 20261229
+labels:
+  target_commodity: GOLD
+  site_types: [Mine, Deposit]
+  # Surface alluvial workings and mine infrastructure are not evidence of bedrock mineralisation at that point.
+  exclude_subtypes: [Dump (waste), Dump (unspecified), Stockpile, Tailings storage facility, Heap leach pad,
+                     Scraping-Detecting area, Dryblowing area, Borrow Pit]
+  strict_subtypes: [Openpit, Decline, Shaft, Stope]  # plus every site of type Deposit
+  system_link_m: 1000  # sites closer than this belong to one mineral system
+# Added 2026-12-29 to test whether new territory helps. Each area is trimmed at its edges like the main region.
+expansion:
+  train:
+    norseman: [120.3, -33.0, 122.9, -31.6]
+    southern_cross: [118.0, -32.6, 120.3, -29.6]
+    murchison: [116.5, -29.6, 119.6, -26.0]
+  locked_test:  # chosen before any model saw expansion data. Used once, for the final recipe.
+    agnew_wiluna: [119.6, -28.1, 122.9, -25.9]
+  # Chosen 2026-12-29 on gold-site counts alone (public MINEDEX service), before any feature or model saw them.
+  # Both earlier locked districts are used up. These are scored once, with the final recipe.
+  # Plutonic-Peak Hill: 559 gold mines and deposits. Ravensthorpe: 171. Other candidates had under 130.
+  fresh_test:
+    plutonic_peak_hill: [117.5, -25.9, 120.6, -24.8]
+    ravensthorpe: [119.4, -34.2, 121.0, -33.0]

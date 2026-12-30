@@ -1,0 +1,44 @@
+{
+ "four training districts": {
+  "greenstone_share_of_land": 0.21256452798843384,
+  "greenstone_only_pos": 0.43093687176388495,
+  "random_pos": 0.10468034173949095,
+  "greenstone_only_undeveloped": 0.48974358974358967,
+  "random_undeveloped": 0.10333333333333335
+ },
+ "Agnew-Wiluna (locked)": {
+  "greenstone_share_of_land": 0.1595228761434555,
+  "greenstone_only_pos": 0.5946886947972663,
+  "random_pos": 0.0902846410732125,
+  "greenstone_only_undeveloped": 0.6689655172413793,
+  "random_undeveloped": 0.05517241379310345
+ },
+ "final recipe minus geological rule | all": {
+  "gain": 0.07349062683348397,
+  "ci": [
+   -0.0723219749020117,
+   0.23509989518552307
+  ]
+ },
+ "final recipe minus greenstone only | all": {
+  "gain": 0.1223425495139781,
+  "ci": [
+   -0.02686518866903,
+   0.27498538422804586
+  ]
+ },
+ "final recipe minus geological rule | undeveloped": {
+  "gain": 0.3103448275862069,
+  "ci": [
+   0.045454545454545456,
+   0.5
+  ]
+ },
+ "final recipe minus greenstone only | undeveloped": {
+  "gain": 0.13793103448275862,
+  "ci": [
+   0.0,
+   0.30775862068965515
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+resource: gold
+symbol: Au
+deposit_model: orogenic
+# Pathfinders conventionally associated with orogenic gold. Selection must be tested on local data.
+pathfinders: [As, Sb, W, Bi, Te, Ag, S]
+# Features in these groups track past exploration, so the primary greenfield model may not use them.
+excluded_from_primary: [drilling, geochemistry, sample_density, tenements, mine_proximity]

@@ -1,0 +1,197 @@
+{
+ "rows": 781,
+ "by_model": {
+  "alps_orogenic": 294,
+  "placer": 177,
+  "tuscany_antimony": 105,
+  "uncertain_position": 48,
+  "by_product": 44,
+  "other_bedrock": 34,
+  "sardinia_variscan": 30,
+  "voltri": 27,
+  "sardinia_epithermal": 21,
+  "unknown": 1
+ },
+ "table": [
+  {
+   "model": "alps_orogenic",
+   "source": "census_2006",
+   "kind": "gold_mine",
+   "rows": 32
+  },
+  {
+   "model": "alps_orogenic",
+   "source": "gemma",
+   "kind": "gold_mine",
+   "rows": 39
+  },
+  {
+   "model": "alps_orogenic",
+   "source": "ore_bodies_1973",
+   "kind": "gold_mine",
+   "rows": 7
+  },
+  {
+   "model": "alps_orogenic",
+   "source": "rimin",
+   "kind": "gold_mine",
+   "rows": 39
+  },
+  {
+   "model": "alps_orogenic",
+   "source": "rimin",
+   "kind": "gold_showing",
+   "rows": 177
+  },
+  {
+   "model": "by_product",
+   "source": "census_2006",
+   "kind": "gold_mine",
+   "rows": 6
+  },
+  {
+   "model": "by_product",
+   "source": "gemma",
+   "kind": "gold_mine",
+   "rows": 7
+  },
+  {
+   "model": "by_product",
+   "source": "rimin",
+   "kind": "gold_mine",
+   "rows": 10
+  },
+  {
+   "model": "by_product",
+   "source": "rimin",
+   "kind": "gold_showing",
+   "rows": 21
+  },
+  {
+   "model": "other_bedrock",
+   "source": "rimin",
+   "kind": "gold_mine",
+   "rows": 3
+  },
+  {
+   "model": "other_bedrock",
+   "source": "rimin",
+   "kind": "gold_showing",
+   "rows": 31
+  },
+  {
+   "model": "placer",
+   "source": "gemma",
+   "kind": "gold_mine",
+   "rows": 2
+  },
+  {
+   "model": "placer",
+   "source": "rimin",
+   "kind": "gold_showing",
+   "rows": 175
+  },
+  {
+   "model": "sardinia_epithermal",
+   "source": "census_2006",
+   "kind": "gold_mine",
+   "rows": 1
+  },
+  {
+   "model": "sardinia_epithermal",
+   "source": "gemma",
+   "kind": "gold_mine",
+   "rows": 1
+  },
+  {
+   "model": "sardinia_epithermal",
+   "source": "sardinia_map",
+   "kind": "gold_deposit",
+   "rows": 11
+  },
+  {
+   "model": "sardinia_epithermal",
+   "source": "sardinia_map",
+   "kind": "gold_showing",
+   "rows": 8
+  },
+  {
+   "model": "sardinia_variscan",
+   "source": "sardinia_map",
+   "kind": "gold_deposit",
+   "rows": 14
+  },
+  {
+   "model": "sardinia_variscan",
+   "source": "sardinia_map",
+   "kind": "gold_showing",
+   "rows": 16
+  },
+  {
+   "model": "tuscany_antimony",
+   "source": "census_2006",
+   "kind": "stand_in",
+   "rows": 11
+  },
+  {
+   "model": "tuscany_antimony",
+   "source": "gemma",
+   "kind": "stand_in",
+   "rows": 12
+  },
+  {
+   "model": "tuscany_antimony",
+   "source": "rimin",
+   "kind": "gold_showing",
+   "rows": 2
+  },
+  {
+   "model": "tuscany_antimony",
+   "source": "tuscany_bd_rimi",
+   "kind": "gold_showing",
+   "rows": 8
+  },
+  {
+   "model": "tuscany_antimony",
+   "source": "tuscany_bd_rimi",
+   "kind": "stand_in",
+   "rows": 72
+  },
+  {
+   "model": "uncertain_position",
+   "source": "rimin",
+   "kind": "gold_showing",
+   "rows": 48
+  },
+  {
+   "model": "unknown",
+   "source": "sardinia_map",
+   "kind": "gold_showing",
+   "rows": 1
+  },
+  {
+   "model": "voltri",
+   "source": "census_2006",
+   "kind": "gold_mine",
+   "rows": 4
+  },
+  {
+   "model": "voltri",
+   "source": "gemma",
+   "kind": "gold_mine",
+   "rows": 4
+  },
+  {
+   "model": "voltri",
+   "source": "rimin",
+   "kind": "gold_mine",
+   "rows": 4
+  },
+  {
+   "model": "voltri",
+   "source": "rimin",
+   "kind": "gold_showing",
+   "rows": 15
+  }
+ ]
+}

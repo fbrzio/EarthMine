@@ -1,0 +1,186 @@
+{
+ "quality": {
+  "minedex": {
+   "source": "minedex",
+   "rows": 1112,
+   "exact_duplicates_removed": 0,
+   "duplicate_record_ids": 0,
+   "null_share": {
+    "proj_code": 0.037,
+    "proj_title": 0.037
+   },
+   "coordinate_flags": {
+    "ok": 1112
+   },
+   "shared_coordinates": 214,
+   "record_class": {
+    "mine": 642,
+    "occurrence_or_prospect": 225,
+    "infrastructure_or_surface_working": 192,
+    "confirmed_deposit": 53
+   },
+   "gold_by_class": {
+    "mine": 574,
+    "infrastructure_or_surface_working": 141,
+    "occurrence_or_prospect": 60,
+    "confirmed_deposit": 24
+   }
+  },
+  "surface_geochemistry": {
+   "source": "gswa_geochemistry",
+   "rows": 2105,
+   "exact_duplicates_removed": 0,
+   "duplicate_record_ids": 0,
+   "null_share": {
+    "siteno": 0.478
+   },
+   "coordinate_flags": {
+    "ok": 2105
+   },
+   "shared_coordinates": 1698,
+   "assays": {
+    "au": {
+     "detected": 1245,
+     "below_detection": 346,
+     "not_measured": 514
+    },
+    "as": {
+     "detected": 1492,
+     "below_detection": 281,
+     "not_measured": 332
+    },
+    "sb": {
+     "detected": 1175,
+     "below_detection": 579,
+     "not_measured": 351
+    },
+    "ag": {
+     "detected": 574,
+     "below_detection": 1199,
+     "not_measured": 332
+    },
+    "cu": {
+     "detected": 1895,
+     "below_detection": 73,
+     "not_measured": 137
+    },
+    "w": {
+     "detected": 1138,
+     "below_detection": 483,
+     "not_measured": 484
+    },
+    "bi": {
+     "detected": 1138,
+     "below_detection": 622,
+     "not_measured": 345
+    },
+    "te": {
+     "detected": 221,
+     "below_detection": 1199,
+     "not_measured": 685
+    },
+    "hg": {
+     "detected": 55,
+     "below_detection": 133,
+     "not_measured": 1917
+    },
+    "s": {
+     "detected": 215,
+     "below_detection": 245,
+     "not_measured": 1645
+    },
+    "pb": {
+     "detected": 1496,
+     "below_detection": 484,
+     "not_measured": 125
+    },
+    "zn": {
+     "detected": 1964,
+     "below_detection": 14,
+     "not_measured": 127
+    }
+   },
+   "sampletype": {
+    "Outcr": 926,
+    "Drill": 791,
+    "Regol": 388
+   }
+  },
+  "geological_units": {
+   "source": "bedrock_500k",
+   "rows": 381,
+   "exact_duplicates_removed": 0,
+   "duplicate_record_ids": 0,
+   "null_share": {},
+   "geometries_repaired": 0,
+   "lith_class": {
+    "mafic_volcanic": 111,
+    "bif_chert": 51,
+    "granite": 50,
+    "ultramafic": 48,
+    "mafic_intrusive": 29,
+    "gneiss": 28,
+    "sedimentary": 21,
+    "cover_other": 18,
+    "felsic_volcanic": 11,
+    "dyke_proterozoic": 8,
+    "late_basin": 5,
+    "syenite": 1
+   }
+  },
+  "geological_faults": {
+   "source": "linear_structures_500k",
+   "rows": 276,
+   "exact_duplicates_removed": 0,
+   "duplicate_record_ids": 0,
+   "null_share": {
+    "name": 0.909,
+    "code": 1.0,
+    "dip_est": 0.993,
+    "dip_dir": 0.993,
+    "plunge_est": 1.0,
+    "plunge_dir": 1.0,
+    "max_age_ev": 1.0,
+    "min_age_ev": 1.0
+   },
+   "geometries_repaired": 0,
+   "structure_class": {
+    "fault": 205,
+    "major_fault": 46,
+    "fold": 25
+   }
+  }
+ },
+ "transformations": [
+  {
+   "table": "minedex",
+   "action": "drop rows identical in every attribute and geometry",
+   "rows_before": 1112,
+   "rows_after": 1112
+  },
+  {
+   "table": "surface_geochemistry",
+   "action": "drop rows identical in every attribute and geometry",
+   "rows_before": 2105,
+   "rows_after": 2105
+  },
+  {
+   "table": "surface_geochemistry",
+   "action": "decode -9999 as not measured, other negatives as below detection",
+   "rows_before": 2105,
+   "rows_after": 2105
+  },
+  {
+   "table": "geological_units",
+   "action": "drop rows identical in every attribute and geometry",
+   "rows_before": 381,
+   "rows_after": 381
+  },
+  {
+   "table": "geological_faults",
+   "action": "drop rows identical in every attribute and geometry",
+   "rows_before": 276,
+   "rows_after": 276
+  }
+ ]
+}

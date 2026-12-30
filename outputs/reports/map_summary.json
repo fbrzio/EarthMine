@@ -1,0 +1,26 @@
+{
+ "model_version": "reference | xgboost | 2026-12-30",
+ "recipe": "reference",
+ "blend": null,
+ "draft": false,
+ "cells": 1734930,
+ "areas": {
+  "murchison": 462117,
+  "main": 364628,
+  "agnew_wiluna": 296919,
+  "southern_cross": 270969,
+  "norseman": 136409,
+  "plutonic_peak_hill": 135618,
+  "ravensthorpe": 68270
+ },
+ "features": 73,
+ "known_gold_cells_in_top": {
+  "1%": 0.1496825396825397,
+  "2%": 0.2646031746031746,
+  "5%": 0.5141269841269841,
+  "10%": 0.7401587301587301
+ },
+ "note": "Known gold in the top share is counted by cell here, with every cell scored out of fold. The honest scores, counted by gold system, are in results_models_*.json.",
+ "cells_outside_training_range": 0.004454934781230367,
+ "explained_cells": 27944
+}

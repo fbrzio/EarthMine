@@ -1,0 +1,287 @@
+{
+ "cell_m": 500,
+ "rows": 364628,
+ "content_sha256": "931d01944b1cb064a88cc08dcf76a848bf6d1d88fa3d7d3d48a1e43e7aaf8ccb",
+ "features": {
+  "frac_ultramafic": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_ultramafic": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_mafic_volcanic": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_mafic_volcanic": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_mafic_intrusive": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_mafic_intrusive": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_felsic_volcanic": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_felsic_volcanic": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_sedimentary": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_sedimentary": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_bif_chert": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_bif_chert": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_late_basin": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_late_basin": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_granite": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_granite": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_syenite": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_syenite": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_gneiss": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_dyke_proterozoic": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_dyke_proterozoic": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_cover_other": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "frac_greenstone": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "greenstone_edge_signed": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_contact": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "contact_density_2500": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "lith_classes_2500": {
+   "group": "geology",
+   "missing": 0.0
+  },
+  "dist_fault": {
+   "group": "structure",
+   "missing": 0.0
+  },
+  "dist_major_fault": {
+   "group": "structure",
+   "missing": 0.0
+  },
+  "dist_fold_axis": {
+   "group": "structure",
+   "missing": 0.0
+  },
+  "fault_density_2500": {
+   "group": "structure",
+   "missing": 0.0
+  },
+  "fault_density_5000": {
+   "group": "structure",
+   "missing": 0.0
+  },
+  "dist_fault_intersection": {
+   "group": "structure",
+   "missing": 0.0
+  },
+  "fault_intersections_5000": {
+   "group": "structure",
+   "missing": 0.0
+  },
+  "tmi_rtp": {
+   "group": "magnetics",
+   "missing": 0.0
+  },
+  "tmi_rtp_std": {
+   "group": "magnetics",
+   "missing": 0.0
+  },
+  "tmi_rtp_resid_5km": {
+   "group": "magnetics",
+   "missing": 0.0
+  },
+  "tmi_rtp_rough_2500": {
+   "group": "magnetics",
+   "missing": 0.0
+  },
+  "tmi_rtp_1vd": {
+   "group": "magnetics",
+   "missing": 0.0
+  },
+  "tmi_rtp_1vd_std": {
+   "group": "magnetics",
+   "missing": 0.0
+  },
+  "tmi_rtp_as": {
+   "group": "magnetics",
+   "missing": 0.0
+  },
+  "tmi_rtp_uc1_2km": {
+   "group": "magnetics",
+   "missing": 0.0
+  },
+  "tmi_rtp_uc4_8km": {
+   "group": "magnetics",
+   "missing": 0.0
+  },
+  "pseudogravity_thd": {
+   "group": "magnetics",
+   "missing": 0.0
+  },
+  "grv_cscba": {
+   "group": "gravity",
+   "missing": 0.0
+  },
+  "grv_resid_10km": {
+   "group": "gravity",
+   "missing": 0.0
+  },
+  "grv_hgrad": {
+   "group": "gravity",
+   "missing": 0.0
+  },
+  "grv_cscba_1vd": {
+   "group": "gravity",
+   "missing": 0.0
+  },
+  "grv_dtgir": {
+   "group": "gravity",
+   "missing": 0.0
+  },
+  "k_conc": {
+   "group": "radiometrics",
+   "missing": 0.0005
+  },
+  "th_conc": {
+   "group": "radiometrics",
+   "missing": 0.0005
+  },
+  "u_conc": {
+   "group": "radiometrics",
+   "missing": 0.0005
+  },
+  "th_k": {
+   "group": "radiometrics",
+   "missing": 0.0005
+  },
+  "u_th": {
+   "group": "radiometrics",
+   "missing": 0.0005
+  },
+  "aloh_group_content": {
+   "group": "aster",
+   "missing": 0.0118
+  },
+  "aloh_group_composition": {
+   "group": "aster",
+   "missing": 0.0353
+  },
+  "ferric_oxide_content": {
+   "group": "aster",
+   "missing": 0.0159
+  },
+  "ferric_oxide_composition": {
+   "group": "aster",
+   "missing": 0.0139
+  },
+  "ferrous_iron_index": {
+   "group": "aster",
+   "missing": 0.0568
+  },
+  "quartz_index": {
+   "group": "aster",
+   "missing": 0.0053
+  },
+  "silica_index": {
+   "group": "aster",
+   "missing": 0.0
+  },
+  "green_vegetation": {
+   "group": "aster",
+   "missing": 0.0283
+  },
+  "aloh_valid_frac": {
+   "group": "aster",
+   "missing": 0.0
+  },
+  "elevation_resid_10km": {
+   "group": "terrain",
+   "missing": 0.0
+  },
+  "slope": {
+   "group": "terrain",
+   "missing": 0.0
+  },
+  "roughness": {
+   "group": "terrain",
+   "missing": 0.0
+  },
+  "topo_position_1km": {
+   "group": "terrain",
+   "missing": 0.0
+  },
+  "weathering_intensity": {
+   "group": "weathering",
+   "missing": 0.0
+  },
+  "bias_drillholes": {
+   "group": "drilling",
+   "missing": 0.0
+  },
+  "bias_drill_density": {
+   "group": "drilling",
+   "missing": 0.0
+  }
+ }
+}

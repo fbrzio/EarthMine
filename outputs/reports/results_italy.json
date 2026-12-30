@@ -1,0 +1,1793 @@
+{
+ "alps_orogenic": {
+  "title": "Western Alps gold-quartz veins (Monte Rosa district)",
+  "label_kind": "real gold mines",
+  "cells": 74945,
+  "features": {
+   "1:1M map": 51,
+   "1:1M + 1:100k maps + gravity": 98,
+   "all maps": 120
+  },
+  "labels": {
+   "register_rows": 294,
+   "rows_on_model_land": 292,
+   "systems": 135,
+   "positive_cells": 180,
+   "kinds": {
+    "gold_showing": 175,
+    "gold_mine": 117
+   }
+  },
+  "development": {
+   "cells": 68722,
+   "systems": 98
+  },
+  "test_district": {
+   "box": [
+    7.6,
+    45.65,
+    8.0,
+    45.92
+   ],
+   "cells": 3731,
+   "systems": 23
+  },
+  "cross_validation": {
+   "geology rule": {
+    "capture_1": 0.0,
+    "capture_5": 0.04081632653061224,
+    "capture_10": 0.11292517006802721,
+    "capture_1_ci": [
+     0.0,
+     0.0
+    ],
+    "capture_5_ci": [
+     0.0078125,
+     0.0963855421686747
+    ],
+    "capture_10_ci": [
+     0.03925019470404984,
+     0.21350321027287308
+    ],
+    "systems": 98,
+    "systems_in_best_10pct": 12,
+    "exact_range_10pct": [
+     0.06490048927071729,
+     0.20412687431855223
+    ],
+    "mean_rank_of_systems": 0.35825945290371325,
+    "median_rank_of_systems": 0.2802814237071098,
+    "cells": 68722
+   },
+   "logistic regression | 1:1M map": {
+    "capture_1": 0.02040816326530612,
+    "capture_5": 0.12390670553935859,
+    "capture_10": 0.19883381924198248,
+    "capture_1_ci": [
+     0.0,
+     0.06666666666666667
+    ],
+    "capture_5_ci": [
+     0.03379200538497385,
+     0.2473320397768614
+    ],
+    "capture_10_ci": [
+     0.08749696601941748,
+     0.31432944606413976
+    ],
+    "systems": 98,
+    "systems_in_best_10pct": 21,
+    "exact_range_10pct": [
+     0.13781036853849593,
+     0.3087133459361605
+    ],
+    "mean_rank_of_systems": 0.3060756766837581,
+    "median_rank_of_systems": 0.24946159890573616,
+    "cells": 68722
+   },
+   "random forest | 1:1M map": {
+    "capture_1": 0.05328798185941043,
+    "capture_5": 0.22222222222222224,
+    "capture_10": 0.3104956268221575,
+    "capture_1_ci": [
+     0.0,
+     0.11828554360812422
+    ],
+    "capture_5_ci": [
+     0.0322452636968766,
+     0.41667524005486967
+    ],
+    "capture_10_ci": [
+     0.10342700403045231,
+     0.4951594027441485
+    ],
+    "systems": 98,
+    "systems_in_best_10pct": 31,
+    "exact_range_10pct": [
+     0.22605903231461646,
+     0.41803984098733327
+    ],
+    "mean_rank_of_systems": 0.27793330597277766,
+    "median_rank_of_systems": 0.18587933994936118,
+    "cells": 68722
+   },
+   "boosted trees (depth 2) | 1:1M map": {
+    "capture_1": 0.03206997084548105,
+    "capture_5": 0.09993521218011014,
+    "capture_10": 0.20796890184645286,
+    "capture_1_ci": [
+     0.002713593912141128,
+     0.06025009127418761
+    ],
+    "capture_5_ci": [
+     0.02040816326530612,
+     0.18794984042999904
+    ],
+    "capture_10_ci": [
+     0.05179988662131519,
+     0.3651009316770185
+    ],
+    "systems": 98,
+    "systems_in_best_10pct": 21,
+    "exact_range_10pct": [
+     0.13781036853849593,
+     0.3087133459361605
+    ],
+    "mean_rank_of_systems": 0.276641202739936,
+    "median_rank_of_systems": 0.23838072233054916,
+    "cells": 68722
+   },
+   "logistic regression | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.04149659863945578,
+    "capture_5": 0.12717849044379656,
+    "capture_10": 0.20770975056689342,
+    "capture_1_ci": [
+     0.0,
+     0.08198198198198198
+    ],
+    "capture_5_ci": [
+     0.051690319031903194,
+     0.1964180568753739
+    ],
+    "capture_10_ci": [
+     0.10280135156372779,
+     0.3087544602107708
+    ],
+    "systems": 98,
+    "systems_in_best_10pct": 22,
+    "exact_range_10pct": [
+     0.14635234061576524,
+     0.31991844667897773
+    ],
+    "mean_rank_of_systems": 0.32050693447542866,
+    "median_rank_of_systems": 0.284421291580571,
+    "cells": 68722
+   },
+   "random forest | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.05442176870748299,
+    "capture_5": 0.18253968253968256,
+    "capture_10": 0.2762390670553936,
+    "capture_1_ci": [
+     0.0,
+     0.11907142857142844
+    ],
+    "capture_5_ci": [
+     0.020827963917525772,
+     0.3574053763440857
+    ],
+    "capture_10_ci": [
+     0.07349651399021147,
+     0.4579057017543859
+    ],
+    "systems": 98,
+    "systems_in_best_10pct": 28,
+    "exact_range_10pct": [
+     0.1989743184612433,
+     0.38583228354333826
+    ],
+    "mean_rank_of_systems": 0.2837638067362797,
+    "median_rank_of_systems": 0.22886411920491256,
+    "cells": 68722
+   },
+   "boosted trees (depth 2) | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.030612244897959183,
+    "capture_5": 0.06494978943958536,
+    "capture_10": 0.18869452542921933,
+    "capture_1_ci": [
+     0.0,
+     0.06000602409638551
+    ],
+    "capture_5_ci": [
+     0.02354148181011535,
+     0.10657680982840896
+    ],
+    "capture_10_ci": [
+     0.06368774949283423,
+     0.32965868205868204
+    ],
+    "systems": 98,
+    "systems_in_best_10pct": 19,
+    "exact_range_10pct": [
+     0.12095184533494069,
+     0.2860883093389204
+    ],
+    "mean_rank_of_systems": 0.2855966867990466,
+    "median_rank_of_systems": 0.23592881464450977,
+    "cells": 68722
+   },
+   "logistic regression | all maps": {
+    "capture_1": 0.030612244897959183,
+    "capture_5": 0.11665046971169421,
+    "capture_10": 0.2205539358600583,
+    "capture_1_ci": [
+     0.0,
+     0.05263157894736842
+    ],
+    "capture_5_ci": [
+     0.037868716931216934,
+     0.200349744417541
+    ],
+    "capture_10_ci": [
+     0.0983738230711915,
+     0.3470430869137677
+    ],
+    "systems": 98,
+    "systems_in_best_10pct": 24,
+    "exact_range_10pct": [
+     0.16364338114312646,
+     0.3421302673996268
+    ],
+    "mean_rank_of_systems": 0.33440172145806024,
+    "median_rank_of_systems": 0.26848752946654636,
+    "cells": 68722
+   },
+   "random forest | all maps": {
+    "capture_1": 0.06575963718820863,
+    "capture_5": 0.1927437641723356,
+    "capture_10": 0.2966472303206997,
+    "capture_1_ci": [
+     0.0,
+     0.17494089834515364
+    ],
+    "capture_5_ci": [
+     0.021972049689440994,
+     0.3742361012594378
+    ],
+    "capture_10_ci": [
+     0.10606060606060606,
+     0.4721180490544841
+    ],
+    "systems": 98,
+    "systems_in_best_10pct": 30,
+    "exact_range_10pct": [
+     0.21697846772450233,
+     0.4073549552932063
+    ],
+    "mean_rank_of_systems": 0.27950010364146827,
+    "median_rank_of_systems": 0.19866272809289603,
+    "cells": 68722
+   },
+   "boosted trees (depth 2) | all maps": {
+    "capture_1": 0.0419501133786848,
+    "capture_5": 0.11937155814706836,
+    "capture_10": 0.25728862973760935,
+    "capture_1_ci": [
+     0.0,
+     0.0811666338129968
+    ],
+    "capture_5_ci": [
+     0.027124773960216998,
+     0.21128894579598792
+    ],
+    "capture_10_ci": [
+     0.09090527119938885,
+     0.4173037593984962
+    ],
+    "systems": 98,
+    "systems_in_best_10pct": 26,
+    "exact_range_10pct": [
+     0.1811906232623347,
+     0.36409557575202534
+    ],
+    "mean_rank_of_systems": 0.2641385968548824,
+    "median_rank_of_systems": 0.2066223334594453,
+    "cells": 68722
+   }
+  },
+  "chosen_learner": "boosted trees (depth 2)",
+  "chosen_inputs": "all maps",
+  "scrambled_control": {
+   "capture_10_mean": 0.12448979591836735,
+   "runs": [
+    0.1326530612244898,
+    0.14285714285714285,
+    0.09183673469387756,
+    0.15306122448979592,
+    0.10204081632653061
+   ]
+  },
+  "test": {
+   "geology rule": {
+    "capture_1": 0.043478260869565216,
+    "capture_5": 0.13043478260869565,
+    "capture_10": 0.18115942028985504,
+    "systems": 23,
+    "systems_in_best_10pct": 5,
+    "exact_range_10pct": [
+     0.07460340764880372,
+     0.4370307262368146
+    ],
+    "mean_rank_of_systems": 0.34900306480370097,
+    "median_rank_of_systems": 0.2441704636826588,
+    "cells": 3731
+   },
+   "boosted trees (depth 2) | all maps": {
+    "capture_1": 0.0,
+    "capture_5": 0.0,
+    "capture_10": 0.050724637681159424,
+    "systems": 23,
+    "systems_in_best_10pct": 2,
+    "exact_range_10pct": [
+     0.010709966037875884,
+     0.2803793359094109
+    ],
+    "mean_rank_of_systems": 0.40930861291412723,
+    "median_rank_of_systems": 0.42830340391316,
+    "cells": 3731
+   },
+   "rank_in_whole_area": {
+    "mean": 0.17821300838005844,
+    "systems_in_best_10pct": 5,
+    "systems": 23
+   }
+  },
+  "all_evidence": {
+   "features": 138,
+   "cross_validation": {
+    "logistic regression": {
+     "capture_1": 0.01020408163265306,
+     "capture_5": 0.10941043083900226,
+     "capture_10": 0.2096209912536443,
+     "capture_1_ci": [
+      0.0,
+      0.028849637681159404
+     ],
+     "capture_5_ci": [
+      0.029760431400282884,
+      0.1755829903978052
+     ],
+     "capture_10_ci": [
+      0.08833207831325302,
+      0.31166587501774384
+     ],
+     "systems": 98,
+     "systems_in_best_10pct": 23,
+     "exact_range_10pct": [
+      0.15496442624394488,
+      0.3310564458691927
+     ],
+     "mean_rank_of_systems": 0.32545366157289146,
+     "median_rank_of_systems": 0.21543319461016852,
+     "cells": 68722
+    },
+    "random forest": {
+     "capture_1": 0.07823129251700679,
+     "capture_5": 0.21428571428571427,
+     "capture_10": 0.29300291545189505,
+     "capture_1_ci": [
+      0.0,
+      0.16666666666666666
+     ],
+     "capture_5_ci": [
+      0.030291723202170964,
+      0.39774344050258675
+     ],
+     "capture_10_ci": [
+      0.10048331567796609,
+      0.4665484591013823
+     ],
+     "systems": 98,
+     "systems_in_best_10pct": 30,
+     "exact_range_10pct": [
+      0.21697846772450233,
+      0.4073549552932063
+     ],
+     "mean_rank_of_systems": 0.26366092550346293,
+     "median_rank_of_systems": 0.20934344169261665,
+     "cells": 68722
+    },
+    "boosted trees (depth 2)": {
+     "capture_1": 0.05328798185941043,
+     "capture_5": 0.11370262390670553,
+     "capture_10": 0.2521865889212828,
+     "capture_1_ci": [
+      0.011494252873563218,
+      0.1015147007784223
+     ],
+     "capture_5_ci": [
+      0.014492753623188406,
+      0.2251770913770912
+     ],
+     "capture_10_ci": [
+      0.07936147186147186,
+      0.4246768886690607
+     ],
+     "systems": 98,
+     "systems_in_best_10pct": 25,
+     "exact_range_10pct": [
+      0.17238631072191213,
+      0.3531425277768372
+     ],
+     "mean_rank_of_systems": 0.2677250668027171,
+     "median_rank_of_systems": 0.20989639416780653,
+     "cells": 68722
+    }
+   },
+   "chosen_learner": "random forest",
+   "test": {
+    "capture_1": 0.08695652173913043,
+    "capture_5": 0.08695652173913043,
+    "capture_10": 0.18840579710144925,
+    "systems": 23,
+    "systems_in_best_10pct": 5,
+    "exact_range_10pct": [
+     0.07460340764880372,
+     0.4370307262368146
+    ],
+    "mean_rank_of_systems": 0.3235290690221761,
+    "median_rank_of_systems": 0.31760922004824443,
+    "cells": 3731
+   }
+  },
+  "transfer_checks": {
+   "voltri": {
+    "capture_1": 0.0,
+    "capture_5": 0.05263157894736842,
+    "capture_10": 0.05263157894736842,
+    "systems": 19,
+    "systems_in_best_10pct": 1,
+    "exact_range_10pct": [
+     0.001331628804179423,
+     0.2602806541952142
+    ],
+    "mean_rank_of_systems": 0.40681584655782627,
+    "median_rank_of_systems": 0.36247288503253794,
+    "cells": 9220,
+    "labels": {
+     "register_rows": 27,
+     "rows_on_model_land": 27,
+     "systems": 19,
+     "positive_cells": 21,
+     "kinds": {
+      "gold_showing": 15,
+      "gold_mine": 12
+     }
+    }
+   }
+  }
+ },
+ "sardinia_epithermal": {
+  "title": "Sardinia epithermal gold in Tertiary volcanic rocks",
+  "label_kind": "gold deposits and showings, gold often a secondary metal",
+  "cells": 57421,
+  "features": {
+   "1:1M map": 50,
+   "1:1M + 1:100k maps + gravity": 93,
+   "all maps": 163
+  },
+  "labels": {
+   "register_rows": 21,
+   "rows_on_model_land": 21,
+   "systems": 15,
+   "positive_cells": 17,
+   "kinds": {
+    "gold_deposit": 11,
+    "gold_showing": 8,
+    "gold_mine": 2
+   }
+  },
+  "development": {
+   "cells": 52205,
+   "systems": 12
+  },
+  "test_district": {
+   "box": [
+    8.55,
+    40.6,
+    8.85,
+    40.9
+   ],
+   "cells": 3199,
+   "systems": 3
+  },
+  "cross_validation": {
+   "geology rule": {
+    "capture_1": 0.0,
+    "capture_5": 0.08333333333333333,
+    "capture_10": 0.25,
+    "capture_1_ci": [
+     0.0,
+     0.0
+    ],
+    "capture_5_ci": [
+     0.0,
+     0.3333333333333333
+    ],
+    "capture_10_ci": [
+     0.09090909090909091,
+     0.45454545454545453
+    ],
+    "systems": 12,
+    "systems_in_best_10pct": 3,
+    "exact_range_10pct": [
+     0.05486064452799272,
+     0.5718584618781891
+    ],
+    "mean_rank_of_systems": 0.28347220891996294,
+    "median_rank_of_systems": 0.15431472081218273,
+    "cells": 52205
+   },
+   "logistic regression | 1:1M map": {
+    "capture_1": 0.08333333333333333,
+    "capture_5": 0.125,
+    "capture_10": 0.4166666666666667,
+    "capture_1_ci": [
+     0.0,
+     0.23076923076923078
+    ],
+    "capture_5_ci": [
+     0.0,
+     0.3
+    ],
+    "capture_10_ci": [
+     0.2222222222222222,
+     0.5714285714285714
+    ],
+    "systems": 12,
+    "systems_in_best_10pct": 5,
+    "exact_range_10pct": [
+     0.15165222980843013,
+     0.7233303143178942
+    ],
+    "mean_rank_of_systems": 0.33204833508923154,
+    "median_rank_of_systems": 0.1676084666219711,
+    "cells": 52205
+   },
+   "random forest | 1:1M map": {
+    "capture_1": 0.16666666666666666,
+    "capture_5": 0.16666666666666666,
+    "capture_10": 0.3333333333333333,
+    "capture_1_ci": [
+     0.0,
+     0.46153846153846156
+    ],
+    "capture_5_ci": [
+     0.0,
+     0.46153846153846156
+    ],
+    "capture_10_ci": [
+     0.06666666666666667,
+     0.6363636363636364
+    ],
+    "systems": 12,
+    "systems_in_best_10pct": 4,
+    "exact_range_10pct": [
+     0.09924609114958328,
+     0.6511244935811844
+    ],
+    "mean_rank_of_systems": 0.33644286945694857,
+    "median_rank_of_systems": 0.24985154678670626,
+    "cells": 52205
+   },
+   "boosted trees (depth 2) | 1:1M map": {
+    "capture_1": 0.041666666666666664,
+    "capture_5": 0.08333333333333333,
+    "capture_10": 0.08333333333333333,
+    "capture_1_ci": [
+     0.0,
+     0.16666666666666666
+    ],
+    "capture_5_ci": [
+     0.0,
+     0.3333333333333333
+    ],
+    "capture_10_ci": [
+     0.0,
+     0.3333333333333333
+    ],
+    "systems": 12,
+    "systems_in_best_10pct": 1,
+    "exact_range_10pct": [
+     0.002107593231860227,
+     0.38479616515094406
+    ],
+    "mean_rank_of_systems": 0.48555374644829685,
+    "median_rank_of_systems": 0.4803083995785844,
+    "cells": 52205
+   },
+   "logistic regression | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.08333333333333333,
+    "capture_5": 0.25,
+    "capture_10": 0.25,
+    "capture_1_ci": [
+     0.0,
+     0.1875
+    ],
+    "capture_5_ci": [
+     0.09090909090909091,
+     0.45454545454545453
+    ],
+    "capture_10_ci": [
+     0.09090909090909091,
+     0.45454545454545453
+    ],
+    "systems": 12,
+    "systems_in_best_10pct": 3,
+    "exact_range_10pct": [
+     0.05486064452799272,
+     0.5718584618781891
+    ],
+    "mean_rank_of_systems": 0.2746001340867733,
+    "median_rank_of_systems": 0.22914471793889474,
+    "cells": 52205
+   },
+   "random forest | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.08333333333333333,
+    "capture_5": 0.25,
+    "capture_10": 0.4166666666666667,
+    "capture_1_ci": [
+     0.0,
+     0.23076923076923078
+    ],
+    "capture_5_ci": [
+     0.0,
+     0.5833333333333334
+    ],
+    "capture_10_ci": [
+     0.125,
+     0.7777777777777778
+    ],
+    "systems": 12,
+    "systems_in_best_10pct": 5,
+    "exact_range_10pct": [
+     0.15165222980843013,
+     0.7233303143178942
+    ],
+    "mean_rank_of_systems": 0.327976247485873,
+    "median_rank_of_systems": 0.22148261660760465,
+    "cells": 52205
+   },
+   "boosted trees (depth 2) | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.041666666666666664,
+    "capture_5": 0.08333333333333333,
+    "capture_10": 0.16666666666666666,
+    "capture_1_ci": [
+     0.0,
+     0.16666666666666666
+    ],
+    "capture_5_ci": [
+     0.0,
+     0.3333333333333333
+    ],
+    "capture_10_ci": [
+     0.0,
+     0.5714285714285714
+    ],
+    "systems": 12,
+    "systems_in_best_10pct": 2,
+    "exact_range_10pct": [
+     0.020862525460092384,
+     0.48413774868596704
+    ],
+    "mean_rank_of_systems": 0.4826613031957348,
+    "median_rank_of_systems": 0.5223446030073747,
+    "cells": 52205
+   },
+   "logistic regression | all maps": {
+    "capture_1": 0.0,
+    "capture_5": 0.3333333333333333,
+    "capture_10": 0.4166666666666667,
+    "capture_1_ci": [
+     0.0,
+     0.0
+    ],
+    "capture_5_ci": [
+     0.09090909090909091,
+     0.6
+    ],
+    "capture_10_ci": [
+     0.2,
+     0.6428571428571429
+    ],
+    "systems": 12,
+    "systems_in_best_10pct": 5,
+    "exact_range_10pct": [
+     0.15165222980843013,
+     0.7233303143178942
+    ],
+    "mean_rank_of_systems": 0.17789643393033872,
+    "median_rank_of_systems": 0.1340580404175845,
+    "cells": 52205
+   },
+   "random forest | all maps": {
+    "capture_1": 0.08333333333333333,
+    "capture_5": 0.4166666666666667,
+    "capture_10": 0.4166666666666667,
+    "capture_1_ci": [
+     0.0,
+     0.23076923076923078
+    ],
+    "capture_5_ci": [
+     0.0625,
+     0.9
+    ],
+    "capture_10_ci": [
+     0.0625,
+     0.9
+    ],
+    "systems": 12,
+    "systems_in_best_10pct": 5,
+    "exact_range_10pct": [
+     0.15165222980843013,
+     0.7233303143178942
+    ],
+    "mean_rank_of_systems": 0.153882131341187,
+    "median_rank_of_systems": 0.10674264917153528,
+    "cells": 52205
+   },
+   "boosted trees (depth 2) | all maps": {
+    "capture_1": 0.0,
+    "capture_5": 0.16666666666666666,
+    "capture_10": 0.16666666666666666,
+    "capture_1_ci": [
+     0.0,
+     0.0
+    ],
+    "capture_5_ci": [
+     0.0,
+     0.5714285714285714
+    ],
+    "capture_10_ci": [
+     0.0,
+     0.5714285714285714
+    ],
+    "systems": 12,
+    "systems_in_best_10pct": 2,
+    "exact_range_10pct": [
+     0.020862525460092384,
+     0.48413774868596704
+    ],
+    "mean_rank_of_systems": 0.404222137087763,
+    "median_rank_of_systems": 0.4254477540465472,
+    "cells": 52205
+   }
+  },
+  "chosen_learner": "random forest",
+  "chosen_inputs": "all maps",
+  "scrambled_control": {
+   "capture_10_mean": 0.1,
+   "runs": [
+    0.08333333333333333,
+    0.25,
+    0.0,
+    0.0,
+    0.16666666666666666
+   ]
+  },
+  "test": {
+   "geology rule": {
+    "capture_1": 0.0,
+    "capture_5": 0.0,
+    "capture_10": 0.0,
+    "systems": 3,
+    "systems_in_best_10pct": 0,
+    "exact_range_10pct": [
+     0.0,
+     0.7075982261787133
+    ],
+    "mean_rank_of_systems": 0.3572991559862457,
+    "median_rank_of_systems": 0.22475773679274774,
+    "cells": 3199
+   },
+   "random forest | all maps": {
+    "capture_1": 0.0,
+    "capture_5": 0.0,
+    "capture_10": 0.0,
+    "systems": 3,
+    "systems_in_best_10pct": 0,
+    "exact_range_10pct": [
+     0.0,
+     0.7075982261787133
+    ],
+    "mean_rank_of_systems": 0.14494112743565699,
+    "median_rank_of_systems": 0.11972491403563613,
+    "cells": 3199
+   },
+   "rank_in_whole_area": {
+    "mean": 0.03074368842990079,
+    "systems_in_best_10pct": 3,
+    "systems": 3
+   }
+  },
+  "all_evidence": {
+   "features": 185,
+   "cross_validation": {
+    "logistic regression": {
+     "capture_1": 0.0,
+     "capture_5": 0.3333333333333333,
+     "capture_10": 0.3333333333333333,
+     "capture_1_ci": [
+      0.0,
+      0.0
+     ],
+     "capture_5_ci": [
+      0.09090909090909091,
+      0.6
+     ],
+     "capture_10_ci": [
+      0.09090909090909091,
+      0.6
+     ],
+     "systems": 12,
+     "systems_in_best_10pct": 4,
+     "exact_range_10pct": [
+      0.09924609114958328,
+      0.6511244935811844
+     ],
+     "mean_rank_of_systems": 0.1985074865115091,
+     "median_rank_of_systems": 0.1281965328991476,
+     "cells": 52205
+    },
+    "random forest": {
+     "capture_1": 0.125,
+     "capture_5": 0.4166666666666667,
+     "capture_10": 0.5,
+     "capture_1_ci": [
+      0.0,
+      0.3
+     ],
+     "capture_5_ci": [
+      0.0625,
+      0.9
+     ],
+     "capture_10_ci": [
+      0.17647058823529413,
+      0.9
+     ],
+     "systems": 12,
+     "systems_in_best_10pct": 6,
+     "exact_range_10pct": [
+      0.21094463823929666,
+      0.7890553617607033
+     ],
+     "mean_rank_of_systems": 0.15664687290489415,
+     "median_rank_of_systems": 0.10266258021262331,
+     "cells": 52205
+    },
+    "boosted trees (depth 2)": {
+     "capture_1": 0.041666666666666664,
+     "capture_5": 0.16666666666666666,
+     "capture_10": 0.16666666666666666,
+     "capture_1_ci": [
+      0.0,
+      0.16666666666666666
+     ],
+     "capture_5_ci": [
+      0.0,
+      0.5714285714285714
+     ],
+     "capture_10_ci": [
+      0.0,
+      0.5714285714285714
+     ],
+     "systems": 12,
+     "systems_in_best_10pct": 2,
+     "exact_range_10pct": [
+      0.020862525460092384,
+      0.48413774868596704
+     ],
+     "mean_rank_of_systems": 0.3993008332535198,
+     "median_rank_of_systems": 0.4254477540465472,
+     "cells": 52205
+    }
+   },
+   "chosen_learner": "random forest",
+   "test": {
+    "capture_1": 0.0,
+    "capture_5": 0.0,
+    "capture_10": 0.0,
+    "systems": 3,
+    "systems_in_best_10pct": 0,
+    "exact_range_10pct": [
+     0.0,
+     0.7075982261787133
+    ],
+    "mean_rank_of_systems": 0.15119308117119934,
+    "median_rank_of_systems": 0.12910284463894967,
+    "cells": 3199
+   }
+  }
+ },
+ "sardinia_variscan": {
+  "title": "Sardinia gold-arsenic-antimony veins in Paleozoic basement",
+  "label_kind": "gold deposits and showings, gold often a secondary metal",
+  "cells": 80197,
+  "features": {
+   "1:1M map": 52,
+   "1:1M + 1:100k maps + gravity": 96,
+   "all maps": 164
+  },
+  "labels": {
+   "register_rows": 30,
+   "rows_on_model_land": 30,
+   "systems": 24,
+   "positive_cells": 26,
+   "kinds": {
+    "gold_showing": 16,
+    "gold_deposit": 14
+   }
+  },
+  "development": {
+   "cells": 75359,
+   "systems": 19
+  },
+  "test_district": {
+   "box": [
+    9.15,
+    39.45,
+    9.42,
+    39.7
+   ],
+   "cells": 2534,
+   "systems": 4
+  },
+  "cross_validation": {
+   "geology rule": {
+    "capture_1": 0.05263157894736842,
+    "capture_5": 0.21052631578947367,
+    "capture_10": 0.3157894736842105,
+    "capture_1_ci": [
+     0.0,
+     0.17647058823529413
+    ],
+    "capture_5_ci": [
+     0.0,
+     0.4444444444444444
+    ],
+    "capture_10_ci": [
+     0.13333333333333333,
+     0.5
+    ],
+    "systems": 19,
+    "systems_in_best_10pct": 6,
+    "exact_range_10pct": [
+     0.1257606358729833,
+     0.5655015688461509
+    ],
+    "mean_rank_of_systems": 0.29135555352240256,
+    "median_rank_of_systems": 0.1636831698934434,
+    "cells": 75359
+   },
+   "logistic regression | 1:1M map": {
+    "capture_1": 0.0,
+    "capture_5": 0.2631578947368421,
+    "capture_10": 0.4473684210526316,
+    "capture_1_ci": [
+     0.0,
+     0.0
+    ],
+    "capture_5_ci": [
+     0.060561497326203216,
+     0.5294117647058824
+    ],
+    "capture_10_ci": [
+     0.21153846153846154,
+     0.7223484848484841
+    ],
+    "systems": 19,
+    "systems_in_best_10pct": 9,
+    "exact_range_10pct": [
+     0.24447468946619608,
+     0.7113567520830011
+    ],
+    "mean_rank_of_systems": 0.1973982781367224,
+    "median_rank_of_systems": 0.12911530142385116,
+    "cells": 75359
+   },
+   "random forest | 1:1M map": {
+    "capture_1": 0.0,
+    "capture_5": 0.21052631578947367,
+    "capture_10": 0.3684210526315789,
+    "capture_1_ci": [
+     0.0,
+     0.0
+    ],
+    "capture_5_ci": [
+     0.043478260869565216,
+     0.4713235294117607
+    ],
+    "capture_10_ci": [
+     0.20833333333333334,
+     0.6
+    ],
+    "systems": 19,
+    "systems_in_best_10pct": 7,
+    "exact_range_10pct": [
+     0.16288587215509961,
+     0.6164220766855947
+    ],
+    "mean_rank_of_systems": 0.20040773253081215,
+    "median_rank_of_systems": 0.19351371435395906,
+    "cells": 75359
+   },
+   "boosted trees (depth 2) | 1:1M map": {
+    "capture_1": 0.05263157894736842,
+    "capture_5": 0.3157894736842105,
+    "capture_10": 0.42105263157894735,
+    "capture_1_ci": [
+     0.0,
+     0.15789473684210525
+    ],
+    "capture_5_ci": [
+     0.13333333333333333,
+     0.5
+    ],
+    "capture_10_ci": [
+     0.1904017857142857,
+     0.6842105263157895
+    ],
+    "systems": 19,
+    "systems_in_best_10pct": 8,
+    "exact_range_10pct": [
+     0.2025214389771628,
+     0.6650021559882646
+    ],
+    "mean_rank_of_systems": 0.25605016269491787,
+    "median_rank_of_systems": 0.18805982032670285,
+    "cells": 75359
+   },
+   "logistic regression | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.05263157894736842,
+    "capture_5": 0.2631578947368421,
+    "capture_10": 0.4473684210526316,
+    "capture_1_ci": [
+     0.0,
+     0.1875
+    ],
+    "capture_5_ci": [
+     0.0625,
+     0.5294117647058824
+    ],
+    "capture_10_ci": [
+     0.21153846153846154,
+     0.7223484848484841
+    ],
+    "systems": 19,
+    "systems_in_best_10pct": 9,
+    "exact_range_10pct": [
+     0.24447468946619608,
+     0.7113567520830011
+    ],
+    "mean_rank_of_systems": 0.18934559557374836,
+    "median_rank_of_systems": 0.12853142955718627,
+    "cells": 75359
+   },
+   "random forest | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.05263157894736842,
+    "capture_5": 0.39473684210526316,
+    "capture_10": 0.4473684210526316,
+    "capture_1_ci": [
+     0.0,
+     0.20026315789473542
+    ],
+    "capture_5_ci": [
+     0.22916666666666666,
+     0.6055161943319824
+    ],
+    "capture_10_ci": [
+     0.25975000000000004,
+     0.6666666666666666
+    ],
+    "systems": 19,
+    "systems_in_best_10pct": 9,
+    "exact_range_10pct": [
+     0.24447468946619608,
+     0.7113567520830011
+    ],
+    "mean_rank_of_systems": 0.1470609803879116,
+    "median_rank_of_systems": 0.10958213352088006,
+    "cells": 75359
+   },
+   "boosted trees (depth 2) | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.05263157894736842,
+    "capture_5": 0.2631578947368421,
+    "capture_10": 0.42105263157894735,
+    "capture_1_ci": [
+     0.0,
+     0.12
+    ],
+    "capture_5_ci": [
+     0.07692307692307693,
+     0.45454545454545453
+    ],
+    "capture_10_ci": [
+     0.1904017857142857,
+     0.6842105263157895
+    ],
+    "systems": 19,
+    "systems_in_best_10pct": 8,
+    "exact_range_10pct": [
+     0.2025214389771628,
+     0.6650021559882646
+    ],
+    "mean_rank_of_systems": 0.23960886172224038,
+    "median_rank_of_systems": 0.14648548945713186,
+    "cells": 75359
+   },
+   "logistic regression | all maps": {
+    "capture_1": 0.0,
+    "capture_5": 0.3157894736842105,
+    "capture_10": 0.47368421052631576,
+    "capture_1_ci": [
+     0.0,
+     0.0
+    ],
+    "capture_5_ci": [
+     0.09090909090909091,
+     0.6428571428571429
+    ],
+    "capture_10_ci": [
+     0.25925925925925924,
+     0.7223484848484841
+    ],
+    "systems": 19,
+    "systems_in_best_10pct": 9,
+    "exact_range_10pct": [
+     0.24447468946619608,
+     0.7113567520830011
+    ],
+    "mean_rank_of_systems": 0.18272325940183864,
+    "median_rank_of_systems": 0.10343820910574715,
+    "cells": 75359
+   },
+   "random forest | all maps": {
+    "capture_1": 0.05263157894736842,
+    "capture_5": 0.2631578947368421,
+    "capture_10": 0.34210526315789475,
+    "capture_1_ci": [
+     0.0,
+     0.2
+    ],
+    "capture_5_ci": [
+     0.08333333333333333,
+     0.5
+    ],
+    "capture_10_ci": [
+     0.14575892857142858,
+     0.6
+    ],
+    "systems": 19,
+    "systems_in_best_10pct": 7,
+    "exact_range_10pct": [
+     0.16288587215509961,
+     0.6164220766855947
+    ],
+    "mean_rank_of_systems": 0.21288764447511246,
+    "median_rank_of_systems": 0.16915033373585106,
+    "cells": 75359
+   },
+   "boosted trees (depth 2) | all maps": {
+    "capture_1": 0.10526315789473684,
+    "capture_5": 0.21052631578947367,
+    "capture_10": 0.42105263157894735,
+    "capture_1_ci": [
+     0.0,
+     0.25
+    ],
+    "capture_5_ci": [
+     0.06666666666666667,
+     0.35714285714285715
+    ],
+    "capture_10_ci": [
+     0.1904017857142857,
+     0.6842105263157895
+    ],
+    "systems": 19,
+    "systems_in_best_10pct": 8,
+    "exact_range_10pct": [
+     0.2025214389771628,
+     0.6650021559882646
+    ],
+    "mean_rank_of_systems": 0.2467794507833032,
+    "median_rank_of_systems": 0.13925344019957803,
+    "cells": 75359
+   }
+  },
+  "chosen_learner": "random forest",
+  "chosen_inputs": "1:1M + 1:100k maps + gravity",
+  "scrambled_control": {
+   "capture_10_mean": 0.07368421052631578,
+   "runs": [
+    0.05263157894736842,
+    0.05263157894736842,
+    0.05263157894736842,
+    0.10526315789473684,
+    0.10526315789473684
+   ]
+  },
+  "test": {
+   "geology rule": {
+    "capture_1": 0.0,
+    "capture_5": 0.0,
+    "capture_10": 0.25,
+    "systems": 4,
+    "systems_in_best_10pct": 1,
+    "exact_range_10pct": [
+     0.006309463209709865,
+     0.8058795503167565
+    ],
+    "mean_rank_of_systems": 0.2559194948697711,
+    "median_rank_of_systems": 0.26420678768745065,
+    "cells": 2534
+   },
+   "random forest | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.0,
+    "capture_5": 0.5,
+    "capture_10": 0.5,
+    "systems": 4,
+    "systems_in_best_10pct": 2,
+    "exact_range_10pct": [
+     0.06758598648854294,
+     0.932414013511457
+    ],
+    "mean_rank_of_systems": 0.2539463299131807,
+    "median_rank_of_systems": 0.21527229676400947,
+    "cells": 2534
+   },
+   "rank_in_whole_area": {
+    "mean": 0.0822474656159208,
+    "systems_in_best_10pct": 2,
+    "systems": 4
+   }
+  },
+  "all_evidence": {
+   "features": 186,
+   "cross_validation": {
+    "logistic regression": {
+     "capture_1": 0.0,
+     "capture_5": 0.3157894736842105,
+     "capture_10": 0.42105263157894735,
+     "capture_1_ci": [
+      0.0,
+      0.0
+     ],
+     "capture_5_ci": [
+      0.1111111111111111,
+      0.61547619047619
+     ],
+     "capture_10_ci": [
+      0.21052631578947367,
+      0.7274242424242416
+     ],
+     "systems": 19,
+     "systems_in_best_10pct": 8,
+     "exact_range_10pct": [
+      0.2025214389771628,
+      0.6650021559882646
+     ],
+     "mean_rank_of_systems": 0.2049383267880552,
+     "median_rank_of_systems": 0.1276158123117345,
+     "cells": 75359
+    },
+    "random forest": {
+     "capture_1": 0.05263157894736842,
+     "capture_5": 0.21052631578947367,
+     "capture_10": 0.39473684210526316,
+     "capture_1_ci": [
+      0.0,
+      0.2
+     ],
+     "capture_5_ci": [
+      0.043478260869565216,
+      0.4713235294117607
+     ],
+     "capture_10_ci": [
+      0.15625,
+      0.6753124999999983
+     ],
+     "systems": 19,
+     "systems_in_best_10pct": 8,
+     "exact_range_10pct": [
+      0.2025214389771628,
+      0.6650021559882646
+     ],
+     "mean_rank_of_systems": 0.19229847865061347,
+     "median_rank_of_systems": 0.11224936636632651,
+     "cells": 75359
+    },
+    "boosted trees (depth 2)": {
+     "capture_1": 0.10526315789473684,
+     "capture_5": 0.2631578947368421,
+     "capture_10": 0.5263157894736842,
+     "capture_1_ci": [
+      0.0,
+      0.21428571428571427
+     ],
+     "capture_5_ci": [
+      0.125,
+      0.4117647058823529
+     ],
+     "capture_10_ci": [
+      0.25,
+      0.8235294117647058
+     ],
+     "systems": 19,
+     "systems_in_best_10pct": 10,
+     "exact_range_10pct": [
+      0.2886432479169988,
+      0.7555253105338039
+     ],
+     "mean_rank_of_systems": 0.21560935340381232,
+     "median_rank_of_systems": 0.09449435369365304,
+     "cells": 75359
+    }
+   },
+   "chosen_learner": "random forest",
+   "test": {
+    "capture_1": 0.0,
+    "capture_5": 0.0,
+    "capture_10": 0.0,
+    "systems": 4,
+    "systems_in_best_10pct": 0,
+    "exact_range_10pct": [
+     0.0,
+     0.6023646356164746
+    ],
+    "mean_rank_of_systems": 0.4670481452249408,
+    "median_rank_of_systems": 0.3877269139700079,
+    "cells": 2534
+   }
+  }
+ },
+ "tuscany_antimony": {
+  "title": "Southern Tuscany antimony-gold (stand-in labels)",
+  "label_kind": "antimony mines stand in for gold; no gold mine exists in the registers here",
+  "cells": 53221,
+  "features": {
+   "1:1M map": 51,
+   "1:1M + 1:100k maps + gravity": 98,
+   "all maps": 159
+  },
+  "labels": {
+   "register_rows": 105,
+   "rows_on_model_land": 100,
+   "systems": 58,
+   "positive_cells": 84,
+   "kinds": {
+    "stand_in": 92,
+    "gold_showing": 8
+   }
+  },
+  "development": {
+   "cells": 43153,
+   "systems": 48
+  },
+  "test_district": {
+   "box": [
+    11.0,
+    42.85,
+    11.4,
+    43.3
+   ],
+   "cells": 6501,
+   "systems": 9
+  },
+  "cross_validation": {
+   "geology rule": {
+    "capture_1": 0.03125,
+    "capture_5": 0.09375,
+    "capture_10": 0.16145833333333334,
+    "capture_1_ci": [
+     0.0,
+     0.09461068211068203
+    ],
+    "capture_5_ci": [
+     0.022210144927536233,
+     0.19118429286608254
+    ],
+    "capture_10_ci": [
+     0.027777777777777776,
+     0.30357142857142855
+    ],
+    "systems": 48,
+    "systems_in_best_10pct": 9,
+    "exact_range_10pct": [
+     0.08949838184937275,
+     0.3262930239567135
+    ],
+    "mean_rank_of_systems": 0.3903074525525456,
+    "median_rank_of_systems": 0.3836117998748638,
+    "cells": 43153
+   },
+   "logistic regression | 1:1M map": {
+    "capture_1": 0.020833333333333332,
+    "capture_5": 0.16666666666666666,
+    "capture_10": 0.3125,
+    "capture_1_ci": [
+     0.0,
+     0.06818181818181818
+    ],
+    "capture_5_ci": [
+     0.0,
+     0.45714285714285713
+    ],
+    "capture_10_ci": [
+     0.0793040293040293,
+     0.6586272247857609
+    ],
+    "systems": 48,
+    "systems_in_best_10pct": 16,
+    "exact_range_10pct": [
+     0.20395973558099936,
+     0.48410832044617197
+    ],
+    "mean_rank_of_systems": 0.253217234800207,
+    "median_rank_of_systems": 0.24172131717377704,
+    "cells": 43153
+   },
+   "random forest | 1:1M map": {
+    "capture_1": 0.041666666666666664,
+    "capture_5": 0.23958333333333334,
+    "capture_10": 0.3819444444444444,
+    "capture_1_ci": [
+     0.0,
+     0.13157894736842105
+    ],
+    "capture_5_ci": [
+     0.10203216879972328,
+     0.44738212719298237
+    ],
+    "capture_10_ci": [
+     0.19153314310798947,
+     0.6551724137931034
+    ],
+    "systems": 48,
+    "systems_in_best_10pct": 20,
+    "exact_range_10pct": [
+     0.27612742386446365,
+     0.5678682886592603
+    ],
+    "mean_rank_of_systems": 0.24719602345144023,
+    "median_rank_of_systems": 0.13094107014576042,
+    "cells": 43153
+   },
+   "boosted trees (depth 2) | 1:1M map": {
+    "capture_1": 0.0,
+    "capture_5": 0.09375,
+    "capture_10": 0.1875,
+    "capture_1_ci": [
+     0.0,
+     0.0
+    ],
+    "capture_5_ci": [
+     0.0,
+     0.23076923076923078
+    ],
+    "capture_10_ci": [
+     0.05172413793103448,
+     0.38461538461538464
+    ],
+    "systems": 48,
+    "systems_in_best_10pct": 9,
+    "exact_range_10pct": [
+     0.08949838184937275,
+     0.3262930239567135
+    ],
+    "mean_rank_of_systems": 0.29237007469546344,
+    "median_rank_of_systems": 0.280675735174843,
+    "cells": 43153
+   },
+   "logistic regression | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.041666666666666664,
+    "capture_5": 0.2604166666666667,
+    "capture_10": 0.3541666666666667,
+    "capture_1_ci": [
+     0.0,
+     0.1
+    ],
+    "capture_5_ci": [
+     0.06665094339622642,
+     0.55
+    ],
+    "capture_10_ci": [
+     0.1759137426900585,
+     0.6352050326188253
+    ],
+    "systems": 48,
+    "systems_in_best_10pct": 19,
+    "exact_range_10pct": [
+     0.2576989728464088,
+     0.5473041990893203
+    ],
+    "mean_rank_of_systems": 0.2210661290447169,
+    "median_rank_of_systems": 0.14313025745602853,
+    "cells": 43153
+   },
+   "random forest | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.11979166666666667,
+    "capture_5": 0.28125,
+    "capture_10": 0.3854166666666667,
+    "capture_1_ci": [
+     0.0285515873015873,
+     0.2569494047619047
+    ],
+    "capture_5_ci": [
+     0.0789344685242518,
+     0.5731933152664859
+    ],
+    "capture_10_ci": [
+     0.13205227343025053,
+     0.7381428571428569
+    ],
+    "systems": 48,
+    "systems_in_best_10pct": 19,
+    "exact_range_10pct": [
+     0.2576989728464088,
+     0.5473041990893203
+    ],
+    "mean_rank_of_systems": 0.22788730408855315,
+    "median_rank_of_systems": 0.15027923898686069,
+    "cells": 43153
+   },
+   "boosted trees (depth 2) | 1:1M + 1:100k maps + gravity": {
+    "capture_1": 0.0625,
+    "capture_5": 0.203125,
+    "capture_10": 0.3125,
+    "capture_1_ci": [
+     0.0,
+     0.1724137931034483
+    ],
+    "capture_5_ci": [
+     0.05555555555555555,
+     0.4193709677419354
+    ],
+    "capture_10_ci": [
+     0.12242829564258136,
+     0.5714285714285714
+    ],
+    "systems": 48,
+    "systems_in_best_10pct": 16,
+    "exact_range_10pct": [
+     0.20395973558099936,
+     0.48410832044617197
+    ],
+    "mean_rank_of_systems": 0.2307366618002611,
+    "median_rank_of_systems": 0.1552962714063912,
+    "cells": 43153
+   },
+   "logistic regression | all maps": {
+    "capture_1": 0.06770833333333333,
+    "capture_5": 0.3229166666666667,
+    "capture_10": 0.453125,
+    "capture_1_ci": [
+     0.0,
+     0.2215909090909091
+    ],
+    "capture_5_ci": [
+     0.13634437596302001,
+     0.6442307692307693
+    ],
+    "capture_10_ci": [
+     0.26958934517203104,
+     0.75
+    ],
+    "systems": 48,
+    "systems_in_best_10pct": 23,
+    "exact_range_10pct": [
+     0.33286633621366873,
+     0.6281298322583455
+    ],
+    "mean_rank_of_systems": 0.17617933090785498,
+    "median_rank_of_systems": 0.11134799434570018,
+    "cells": 43153
+   },
+   "random forest | all maps": {
+    "capture_1": 0.08854166666666667,
+    "capture_5": 0.2725694444444444,
+    "capture_10": 0.3923611111111111,
+    "capture_1_ci": [
+     0.0,
+     0.22297297297297297
+    ],
+    "capture_5_ci": [
+     0.09119496855345911,
+     0.5639915559246953
+    ],
+    "capture_10_ci": [
+     0.18,
+     0.7
+    ],
+    "systems": 48,
+    "systems_in_best_10pct": 20,
+    "exact_range_10pct": [
+     0.27612742386446365,
+     0.5678682886592603
+    ],
+    "mean_rank_of_systems": 0.18303912821820037,
+    "median_rank_of_systems": 0.13340903297569115,
+    "cells": 43153
+   },
+   "boosted trees (depth 2) | all maps": {
+    "capture_1": 0.09722222222222221,
+    "capture_5": 0.2534722222222222,
+    "capture_10": 0.34375,
+    "capture_1_ci": [
+     0.011484674329501916,
+     0.19393939393939394
+    ],
+    "capture_5_ci": [
+     0.10951795472287275,
+     0.47864583333333327
+    ],
+    "capture_10_ci": [
+     0.1956337509211496,
+     0.5714285714285714
+    ],
+    "systems": 48,
+    "systems_in_best_10pct": 18,
+    "exact_range_10pct": [
+     0.23952240345658588,
+     0.5264942393532239
+    ],
+    "mean_rank_of_systems": 0.17062062120053453,
+    "median_rank_of_systems": 0.12686255880240077,
+    "cells": 43153
+   }
+  },
+  "chosen_learner": "boosted trees (depth 2)",
+  "chosen_inputs": "all maps",
+  "scrambled_control": {
+   "capture_10_mean": 0.07916666666666666,
+   "runs": [
+    0.16666666666666666,
+    0.020833333333333332,
+    0.0625,
+    0.0625,
+    0.08333333333333333
+   ]
+  },
+  "test": {
+   "geology rule": {
+    "capture_1": 0.0,
+    "capture_5": 0.1111111111111111,
+    "capture_10": 0.1111111111111111,
+    "systems": 9,
+    "systems_in_best_10pct": 1,
+    "exact_range_10pct": [
+     0.0028091367465992146,
+     0.48249651491733697
+    ],
+    "mean_rank_of_systems": 0.41547454237809567,
+    "median_rank_of_systems": 0.31441316720504536,
+    "cells": 6501
+   },
+   "boosted trees (depth 2) | all maps": {
+    "capture_1": 0.16666666666666666,
+    "capture_5": 0.3888888888888889,
+    "capture_10": 0.6666666666666666,
+    "systems": 9,
+    "systems_in_best_10pct": 6,
+    "exact_range_10pct": [
+     0.29929505620854036,
+     0.9251453685803082
+    ],
+    "mean_rank_of_systems": 0.07995351142559265,
+    "median_rank_of_systems": 0.06075988309490848,
+    "cells": 6501
+   },
+   "rank_in_whole_area": {
+    "mean": 0.04489455916524179,
+    "systems_in_best_10pct": 9,
+    "systems": 9
+   }
+  },
+  "all_evidence": {
+   "features": 175,
+   "cross_validation": {
+    "logistic regression": {
+     "capture_1": 0.14583333333333334,
+     "capture_5": 0.390625,
+     "capture_10": 0.548611111111111,
+     "capture_1_ci": [
+      0.04874022089277497,
+      0.27907831737346095
+     ],
+     "capture_5_ci": [
+      0.20650575447570332,
+      0.704004934210526
+     ],
+     "capture_10_ci": [
+      0.33849206349206346,
+      0.8297222222222216
+     ],
+     "systems": 48,
+     "systems_in_best_10pct": 29,
+     "exact_range_10pct": [
+      0.4526958009106796,
+      0.7423010271535913
+     ],
+     "mean_rank_of_systems": 0.17303692674900936,
+     "median_rank_of_systems": 0.07581164693068848,
+     "cells": 43153
+    },
+    "random forest": {
+     "capture_1": 0.13541666666666666,
+     "capture_5": 0.2864583333333333,
+     "capture_10": 0.4444444444444444,
+     "capture_1_ci": [
+      0.03191067207024654,
+      0.28814374185136893
+     ],
+     "capture_5_ci": [
+      0.10446983830845771,
+      0.5921052631578947
+     ],
+     "capture_10_ci": [
+      0.1883942337341967,
+      0.8261078595317725
+     ],
+     "systems": 48,
+     "systems_in_best_10pct": 23,
+     "exact_range_10pct": [
+      0.33286633621366873,
+      0.6281298322583455
+     ],
+     "mean_rank_of_systems": 0.1880479534060977,
+     "median_rank_of_systems": 0.11252983570087827,
+     "cells": 43153
+    },
+    "boosted trees (depth 2)": {
+     "capture_1": 0.08854166666666667,
+     "capture_5": 0.2708333333333333,
+     "capture_10": 0.41041666666666665,
+     "capture_1_ci": [
+      0.0,
+      0.20339229404808828
+     ],
+     "capture_5_ci": [
+      0.1016949152542373,
+      0.5484274193548384
+     ],
+     "capture_10_ci": [
+      0.1773155539429124,
+      0.7999999999999999
+     ],
+     "systems": 48,
+     "systems_in_best_10pct": 21,
+     "exact_range_10pct": [
+      0.294801241333832,
+      0.5881916411593545
+     ],
+     "mean_rank_of_systems": 0.19634643014390654,
+     "median_rank_of_systems": 0.1122401687020601,
+     "cells": 43153
+    }
+   },
+   "chosen_learner": "logistic regression",
+   "test": {
+    "capture_1": 0.0,
+    "capture_5": 0.2222222222222222,
+    "capture_10": 0.3333333333333333,
+    "systems": 9,
+    "systems_in_best_10pct": 3,
+    "exact_range_10pct": [
+     0.07485463141969183,
+     0.7007049437914596
+    ],
+    "mean_rank_of_systems": 0.17925447367071734,
+    "median_rank_of_systems": 0.13305645285340717,
+    "cells": 6501
+   }
+  }
+ }
+}

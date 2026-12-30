@@ -1,0 +1,242 @@
+# Italy datasets. Same fields as datasets.yaml; kept in its own file so two jobs never write the same file.
+# Files are in <data>/raw/italy/<id>/ and their checksums in data/metadata/manifest_italy.jsonl.
+# licence_status: clear = an open licence is stated at the source; unclear = public but no licence stated,
+# so not cleared for commercial use until the provider confirms.
+- id: italy_copernicus_dem_glo30
+  name: Copernicus DEM GLO-30, 136 one-degree tiles over Italy
+  provider: European Space Agency / Copernicus
+  category: elevation
+  source_url: https://copernicus-dem-30m.s3.amazonaws.com/readme.html
+  endpoint: https://copernicus-dem-30m.s3.amazonaws.com
+  format: Cloud-optimised GeoTIFF, 3.5 GB in total
+  coverage: All Italy, 30 m
+  quality_notes: Surface model, so it includes trees and buildings. Sea is 0.
+  licence: Copernicus DEM licence (free use with attribution)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Terrain features (elevation, relief, slope, position)
+- id: italy_geology_100k
+  name: Carta Geologica d'Italia 1:100,000, INSPIRE harmonised, with fault lines and bedding measurements
+  provider: ISPRA - Servizio Geologico d'Italia
+  category: geology
+  source_url: https://sgi3.isprambiente.it/download/GE.atom.TOP.en.xml
+  endpoint: https://sgi3.isprambiente.it/download/gml_zip/ and https://sinacloud.isprambiente.it/arcgisgeo/rest/services/geo/SGI_ISPRA_geologia100K/MapServer (layers 13 and 2)
+  format: Three GML zips (280 MB) and two GeoJSON layers
+  coverage: All Italy, 1:100,000. 285,461 rock polygons, 66,327 fault lines, 85,998 bedding points
+  quality_notes: Sheets surveyed over 100 years; unit names and fault density change at sheet edges. Only the harmonised rock, process and age classes are used. 556 polygons named as mineralisation are left out of the model inputs.
+  licence: Creative Commons Attribution 4.0 International ("Licence CC-BY 4.0" in the download feed)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Rock classes, ages, contacts, dykes and veins, faults (groups g100 and s100); bedding directions (group bed)
+- id: italy_geology_500k
+  name: Carta Geologica d'Italia 1:500,000, rock unit polygons
+  provider: ISPRA - Servizio Geologico d'Italia
+  category: geology
+  source_url: https://sinacloud.isprambiente.it/arcgisgeo/rest/services/geo/SGI_ISPRA_geologia100K/MapServer/15
+  endpoint: https://sinacloud.isprambiente.it/arcgisgeo/rest/services/geo/SGI_ISPRA_geologia100K/MapServer/15
+  format: GeoJSON, 10,400 polygons
+  coverage: All Italy, 1:500,000
+  quality_notes: No finer than the 1:1,000,000 map.
+  licence: Creative Commons Attribution 4.0 International (national catalogue record)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Composition classes and distances to them (group n500)
+- id: italy_geology_1m
+  name: Carta Geologica d'Italia 1:1,000,000 (units, faults, tectonic lines, tectonic units)
+  provider: ISPRA - Servizio Geologico d'Italia
+  category: geology
+  source_url: https://sinacloud.isprambiente.it/arcgisgeo/rest/services/geo/SGI_ISPRA_Geologia1M/MapServer
+  endpoint: https://sinacloud.isprambiente.it/arcgisgeo/rest/services/geo/SGI_ISPRA_Geologia1M/MapServer
+  format: GeoJSON. 10,249 polygons, 7,072 faults, 223 tectonic lines, 460 tectonic units
+  coverage: All Italy plus Corsica and strips of neighbours, 1:1,000,000
+  quality_notes: Very coarse (about 29 km2 per polygon). 90 lake polygons have no rock class.
+  licence: Creative Commons Attribution 4.0 International (national catalogue record; the same record also mentions a formal request)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Rock classes, mountain-building cycle, metamorphic grade, faults, tectonic domains (groups geo, struct, tect)
+- id: italy_ithaca_active_faults
+  name: ITHACA catalogue of capable faults, 2023 version
+  provider: ISPRA - Servizio Geologico d'Italia
+  category: structure
+  source_url: https://sinacloud.isprambiente.it/arcgisadv/rest/services/Hosted/ITHACA_2023_gdb/FeatureServer/0
+  endpoint: https://sinacloud.isprambiente.it/arcgisadv/rest/services/Hosted/ITHACA_2023_gdb/FeatureServer/0
+  format: GeoJSON, 3,929 lines
+  coverage: All Italy
+  quality_notes: Young faults only. Uneven study quality.
+  licence: Creative Commons Attribution 4.0 International (national catalogue record)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Distance to an active fault (one feature in group s100)
+- id: italy_regions
+  name: Administrative regions of Italy (layer of the abandoned mine sites service)
+  provider: ISPRA
+  category: boundaries
+  source_url: https://sinacloud.isprambiente.it/arcgisgeo/rest/services/servizi/siti_minerari_dismessi/MapServer/1
+  endpoint: https://sinacloud.isprambiente.it/arcgisgeo/rest/services/servizi/siti_minerari_dismessi/MapServer/1
+  format: GeoJSON, 20 polygons
+  coverage: All Italy
+  quality_notes: Used only to cut out ground outside Italy.
+  licence: Not stated on the layer
+  licence_status: unclear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Mask of Italian ground. Not a model input
+- id: italy_thermal_springs
+  name: Hydrothermal springs of the 1:500,000 hydrogeological map
+  provider: ISPRA - Servizio Geologico d'Italia
+  category: geothermal
+  source_url: https://sinacloud.isprambiente.it/arcgisgeo/rest/services/CII_500K/CII_500K_completa/MapServer/2
+  endpoint: https://sinacloud.isprambiente.it/arcgisgeo/rest/services/CII_500K/CII_500K_completa/MapServer/2
+  format: GeoJSON, 241 points
+  coverage: All Italy, 1:500,000
+  quality_notes: Few points; a regional signal only.
+  licence: Not stated on the service
+  licence_status: unclear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Distance to and count of hot springs (group spring)
+- id: italy_pan_alpine_gravity
+  name: Pan-Alpine gravity database 2020 (AlpArray), Bouguer anomaly grid
+  provider: Zahorec et al., GFZ Data Services, DOI 10.5880/fidgeo.2020.045
+  category: geophysics
+  source_url: https://dataservices.gfz.de/10.5880/fidgeo.2020.045/the-pan-alpine-gravity-database-2020
+  endpoint: https://datapub.gfz.de/download/10.5880.FIDGEO.2020.045gewv/2020-045_Zahorec-et-al_AAGRG.zip
+  format: Zip of Surfer text grids, 3.8 MB
+  coverage: Longitude 2 to 23 E, latitude 41 to 51 N, about 4 km nodes. No Sardinia, Calabria or Sicily
+  quality_notes: One value covers about 60 model cells. Regional context only.
+  licence: Creative Commons Attribution 4.0 International
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Bouguer anomaly, its gradient and its local difference (group grav), Alps and Tuscany only
+- id: italy_gemma_mine_sites
+  name: GeMMA national mining database, mine sites and deposit structures
+  provider: ISPRA
+  category: labels
+  source_url: https://sinacloud.isprambiente.it/arcgisina/rest/services/db_minerario_inspire/gemma_db4/MapServer
+  endpoint: https://sinacloud.isprambiente.it/arcgisina/rest/services/db_minerario_inspire/gemma_db4/MapServer
+  format: GeoJSON, 3,009 sites and 28 deposit structures
+  coverage: All Italy, mines active from 1870 to today
+  quality_notes: 53 sites list gold. Points mark the mine or its concession, not the ore body.
+  licence: Creative Commons Attribution 4.0 International
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Gold labels (past gold mines); antimony mines as stand-in labels in Tuscany; non-gold mines in the all-evidence model
+- id: italy_abandoned_mines_2006
+  name: Census of abandoned mine sites, 2006
+  provider: ISPRA (former APAT)
+  category: labels
+  source_url: https://sinacloud.isprambiente.it/arcgisgeo/rest/services/servizi/siti_minerari_dismessi/MapServer/0
+  endpoint: https://sinacloud.isprambiente.it/arcgisgeo/rest/services/servizi/siti_minerari_dismessi/MapServer/0
+  format: GeoJSON, 2,342 points
+  coverage: All Italy
+  quality_notes: Older copy of the mine register; overlaps GeMMA.
+  licence: Creative Commons Attribution 4.0 International (older copy of GeMMA, as reported in docs/data_sources_italy.md)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Gold labels, merged with GeMMA within 1 km
+- id: italy_ore_bodies_1973
+  name: Ore bodies of the 1973 Carta Mineraria d'Italia
+  provider: ISPRA
+  category: labels
+  source_url: https://sinacloud.isprambiente.it/arcgisadv/rest/services/Hosted/CorpiMinerari1973_point_tot/FeatureServer/0
+  endpoint: https://sinacloud.isprambiente.it/arcgisadv/rest/services/Hosted/CorpiMinerari1973_point_tot/FeatureServer/0
+  format: GeoJSON, 475 points
+  coverage: All Italy, national map scale
+  quality_notes: 7 gold ore bodies. Positions read from a national-scale map.
+  licence: Not stated
+  licence_status: unclear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Gold labels
+- id: italy_sardinia_metallogenic
+  name: Metallogenic map of Sardinia
+  provider: ISPRA server
+  category: labels
+  source_url: https://sinacloud.isprambiente.it/arcgisadv/rest/services/Hosted/mappa_metallogenica_status/FeatureServer/0
+  endpoint: https://sinacloud.isprambiente.it/arcgisadv/rest/services/Hosted/mappa_metallogenica_status/FeatureServer/0
+  format: GeoJSON, 634 points
+  coverage: Sardinia
+  quality_notes: 50 points list gold. Deposit type is inferred here from the age of the host rock.
+  licence: Not stated
+  licence_status: unclear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Gold labels for the two Sardinian models; showings without gold in the all-evidence model
+- id: italy_rimin_exploration_archive
+  name: RIMIN / GEOMITAL archive of the state mineral exploration programme, 1982 to 2005
+  provider: ISPRA server (source MASE-UNMIG)
+  category: labels
+  source_url: https://sinacloud.isprambiente.it/arcgisina/rest/services/db_minerario_inspire/rimin_2023_/MapServer
+  endpoint: https://sinacloud.isprambiente.it/arcgisina/rest/services/db_minerario_inspire/rimin_2023_/MapServer
+  format: 3 GeoJSON layers (5,304 occurrences, 7,820 showings, 8,185 drill collars) and 9 CSV tables
+  coverage: All Italy
+  quality_notes: The gold element code (134) is inferred from the mineral tables, not documented. Many gold rows are river placers. Drill collars carry no assays.
+  licence: Not stated. Ask ISPRA before publishing anything built on it
+  licence_status: unclear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Gold labels (mines and showings); non-gold showings and drill collars in the all-evidence model. Placers and by-product gold are kept out of the labels
+- id: italy_exploration_permits
+  name: Exploration permits and applications
+  provider: ISPRA
+  category: tenure
+  source_url: https://sinacloud.isprambiente.it/arcgisadv/rest/services/Hosted/permessi_istanze/FeatureServer/0
+  endpoint: https://sinacloud.isprambiente.it/arcgisadv/rest/services/Hosted/permessi_istanze/FeatureServer/0
+  format: GeoJSON, 49 polygons
+  coverage: All Italy
+  quality_notes: Commercial layer. It follows known deposits, so it must never be a model input.
+  licence: Not stated
+  licence_status: unclear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Not used on purpose. Companies claim ground around known gold, so this would leak the answer
+- id: italy_sardinia_geology_25k
+  name: Geological map of Sardinia 1:25,000 (areas, lines, points)
+  provider: Regione Autonoma della Sardegna
+  category: geology
+  source_url: https://webgis.regione.sardegna.it/scaricocartografiaETL/cartaGeologica/
+  endpoint: https://webgis.regione.sardegna.it/scaricocartografiaETL/cartaGeologica/geologiaAreali.zip
+  format: Three shapefile zips, 82 MB
+  coverage: Sardinia, 1:25,000. 60,171 polygons, 10,951 fault lines
+  quality_notes: Finer than the national map. Unit text is in Italian and not harmonised.
+  licence: Creative Commons Attribution 4.0 International (as reported in docs/data_sources_italy.md)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Rock groups, contacts, faults, schistosity and fold axes (group reg) in the two Sardinian models. 1,675 mapped quartz veins only in the all-evidence model
+- id: italy_tuscany_geology_10k
+  name: Regional geological database of Tuscany 1:10,000
+  provider: Regione Toscana
+  category: geology
+  source_url: https://www502.regione.toscana.it/geoscopio/download/geologia/dbg/
+  endpoint: https://www502.regione.toscana.it/geoscopio/download/geologia/dbg/DBG_REGIONE_TOSCANA_NOVEMBRE_2018.7z
+  format: 7z archive, 291 MB
+  coverage: Tuscany, 1:10,000
+  quality_notes: 46,709 rock polygons and 453,832 boundary lines. Opened with the tar tool built into Windows. River and slope deposits are not in the rock layer. Covers Tuscany only, so the Tuscany model is limited to that region.
+  licence: Creative Commons Attribution ("liberamente accessibile e usabile con licenza CC BY")
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Rock groups, sealed carbonate contacts, faults, cataclastic zones and fold axes (group reg) in the Tuscany model
+- id: italy_tuscany_mineral_resources
+  name: Banca Dati Risorse Minerarie della Toscana (BD_RIMI)
+  provider: Regione Toscana, Consorzio LaMMA
+  category: labels
+  source_url: https://www502.regione.toscana.it/geoscopio/download/geologia/bd_rimi/
+  endpoint: https://www502.regione.toscana.it/geoscopio/download/geologia/bd_rimi/BD_RIMI.zip
+  format: Zip of shapefiles, tables and scanned reports, 965 MB
+  coverage: Tuscany. 449 mine sites, 200 with a description
+  quality_notes: Few gold sites; antimony sites are used as stand-ins for the gold-antimony type.
+  licence: Creative Commons Attribution 4.0 International (the zip holds licenza_ccby_40.pdf)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-30
+  model_use: Antimony and gold sites as labels for the Tuscany model; other mines in the all-evidence model

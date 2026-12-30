@@ -1,0 +1,216 @@
+{
+ "quality": {
+  "minedex": {
+   "source": "minedex",
+   "rows": 2255,
+   "exact_duplicates_removed": 0,
+   "duplicate_record_ids": 0,
+   "null_share": {
+    "proj_code": 0.057,
+    "proj_title": 0.057
+   },
+   "coordinate_flags": {
+    "ok": 2255
+   },
+   "shared_coordinates": 403,
+   "record_class": {
+    "mine": 1218,
+    "infrastructure_or_surface_working": 524,
+    "occurrence_or_prospect": 388,
+    "confirmed_deposit": 125
+   },
+   "gold_by_class": {
+    "mine": 1030,
+    "infrastructure_or_surface_working": 318,
+    "occurrence_or_prospect": 176,
+    "confirmed_deposit": 66
+   }
+  },
+  "surface_geochemistry": {
+   "source": "gswa_geochemistry",
+   "rows": 1273,
+   "exact_duplicates_removed": 0,
+   "duplicate_record_ids": 0,
+   "null_share": {
+    "siteno": 0.411
+   },
+   "coordinate_flags": {
+    "ok": 1273
+   },
+   "shared_coordinates": 851,
+   "assays": {
+    "au": {
+     "detected": 791,
+     "below_detection": 239,
+     "not_measured": 243
+    },
+    "as": {
+     "detected": 931,
+     "below_detection": 202,
+     "not_measured": 140
+    },
+    "sb": {
+     "detected": 708,
+     "below_detection": 413,
+     "not_measured": 152
+    },
+    "ag": {
+     "detected": 601,
+     "below_detection": 532,
+     "not_measured": 140
+    },
+    "cu": {
+     "detected": 1086,
+     "below_detection": 47,
+     "not_measured": 140
+    },
+    "w": {
+     "detected": 747,
+     "below_detection": 264,
+     "not_measured": 262
+    },
+    "bi": {
+     "detected": 859,
+     "below_detection": 197,
+     "not_measured": 217
+    },
+    "te": {
+     "detected": 219,
+     "below_detection": 672,
+     "not_measured": 382
+    },
+    "hg": {
+     "detected": 0,
+     "below_detection": 2,
+     "not_measured": 1271
+    },
+    "s": {
+     "detected": 400,
+     "below_detection": 144,
+     "not_measured": 729
+    },
+    "pb": {
+     "detected": 949,
+     "below_detection": 184,
+     "not_measured": 140
+    },
+    "zn": {
+     "detected": 1123,
+     "below_detection": 10,
+     "not_measured": 140
+    }
+   },
+   "sampletype": {
+    "Outcr": 660,
+    "Drill": 511,
+    "Regol": 102
+   }
+  },
+  "geological_units": {
+   "source": "bedrock_500k",
+   "rows": 481,
+   "exact_duplicates_removed": 0,
+   "duplicate_record_ids": 0,
+   "null_share": {},
+   "geometries_repaired": 0,
+   "lith_class": {
+    "bif_chert": 104,
+    "ultramafic": 81,
+    "mafic_volcanic": 78,
+    "granite": 74,
+    "sedimentary": 53,
+    "gneiss": 47,
+    "mafic_intrusive": 20,
+    "dyke_proterozoic": 12,
+    "felsic_volcanic": 10,
+    "cover_other": 2
+   }
+  },
+  "geological_faults": {
+   "source": "linear_structures_500k",
+   "rows": 287,
+   "exact_duplicates_removed": 0,
+   "duplicate_record_ids": 0,
+   "null_share": {
+    "name": 0.871,
+    "code": 1.0,
+    "dip_est": 1.0,
+    "dip_dir": 1.0,
+    "plunge_est": 1.0,
+    "plunge_dir": 1.0,
+    "max_age_ev": 1.0,
+    "min_age_ev": 1.0
+   },
+   "geometries_repaired": 0,
+   "structure_class": {
+    "fault": 225,
+    "major_fault": 31,
+    "fold": 31
+   }
+  },
+  "drillhole_collars": {
+   "source": "open_file_drillholes",
+   "rows": 137409,
+   "exact_duplicates_removed": 0,
+   "duplicate_record_ids": 0,
+   "null_share": {
+    "maxdepth": 0.027
+   },
+   "coordinate_flags": {
+    "ok": 137409
+   },
+   "shared_coordinates": 50227,
+   "depth_flags": {
+    "ok": 133397,
+    "missing": 3763,
+    "non_positive": 249
+   },
+   "repeated_collarid": 0,
+   "period_from_years": {
+    "0.0": 1971,
+    "0.05": 1992,
+    "0.5": 2006,
+    "0.95": 2019,
+    "1.0": 2026
+   }
+  }
+ },
+ "transformations": [
+  {
+   "table": "minedex",
+   "action": "drop rows identical in every attribute and geometry",
+   "rows_before": 2255,
+   "rows_after": 2255
+  },
+  {
+   "table": "surface_geochemistry",
+   "action": "drop rows identical in every attribute and geometry",
+   "rows_before": 1273,
+   "rows_after": 1273
+  },
+  {
+   "table": "surface_geochemistry",
+   "action": "decode -9999 as not measured, other negatives as below detection",
+   "rows_before": 1273,
+   "rows_after": 1273
+  },
+  {
+   "table": "geological_units",
+   "action": "drop rows identical in every attribute and geometry",
+   "rows_before": 481,
+   "rows_after": 481
+  },
+  {
+   "table": "geological_faults",
+   "action": "drop rows identical in every attribute and geometry",
+   "rows_before": 287,
+   "rows_after": 287
+  },
+  {
+   "table": "drillhole_collars",
+   "action": "drop rows identical in every attribute and geometry",
+   "rows_before": 137409,
+   "rows_after": 137409
+  }
+ ]
+}

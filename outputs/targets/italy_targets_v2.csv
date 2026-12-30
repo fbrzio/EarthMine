@@ -1,0 +1,200 @@
+model,patch,cells,area_km2,best_score,mean_score,score_spread,lon,lat,region,nearest_known_site_m,kind,in_test_district,rank_in_model
+alps_orogenic,7,1016,254.0,99.9987,99.1577,0.016,8.0639,45.962,Piemonte,0.0,near known sites,True,1
+alps_orogenic,26,46,11.5,99.9053,98.959,0.0193,8.0109,45.8259,Piemonte,2828.4271,new ground,True,2
+alps_orogenic,16,86,21.5,99.8933,98.842,0.017,8.2631,45.979,Piemonte,0.0,near known sites,False,3
+alps_orogenic,11,34,8.5,99.6771,98.8096,0.0231,8.3307,46.0882,Piemonte,4609.7722,new ground,False,4
+alps_orogenic,21,86,21.5,99.6437,98.8573,0.0181,8.1947,45.9058,Piemonte,0.0,near known sites,False,5
+alps_orogenic,49,3,0.75,99.2968,98.9112,0.0148,7.9164,45.6078,Piemonte,4609.7722,new ground,False,6
+alps_orogenic,52,3,0.75,99.2835,98.84,0.0218,7.9809,45.5955,Piemonte,2000.0,near known sites,False,7
+alps_orogenic,28,15,3.75,99.2088,98.4988,0.0182,8.1132,45.8413,Piemonte,1000.0,near known sites,False,8
+alps_orogenic,44,9,2.25,99.1901,98.4934,0.0174,7.7018,45.6845,Valle D'Aosta,0.0,near known sites,True,9
+alps_orogenic,57,21,5.25,99.1354,98.4211,0.0172,7.8169,45.5337,Piemonte,0.0,near known sites,False,10
+alps_orogenic,2,22,5.5,99.1327,98.4231,0.0241,8.2005,46.1176,Piemonte,500.0,near known sites,False,11
+alps_orogenic,64,5,1.25,99.126,98.603,0.0197,6.842,44.9093,Piemonte,10511.898,new ground,False,12
+alps_orogenic,51,34,8.5,99.102,98.5254,0.0217,7.9623,45.5771,Piemonte,0.0,near known sites,False,13
+alps_orogenic,41,5,1.25,99.0566,98.6817,0.0195,7.6628,45.6971,Valle D'Aosta,2236.068,new ground,True,14
+alps_orogenic,15,9,2.25,99.0433,98.5982,0.0219,8.2944,46.011,Piemonte,0.0,near known sites,False,15
+alps_orogenic,10,2,0.5,99.042,98.5716,0.0221,8.3755,46.1024,Piemonte,4301.1626,new ground,False,16
+alps_orogenic,60,3,0.75,99.0219,98.5198,0.017,7.7599,45.519,Piemonte,1581.1388,near known sites,False,17
+alps_orogenic,30,6,1.5,98.9632,98.6159,0.0171,8.0814,45.8317,Piemonte,1118.034,near known sites,False,18
+alps_orogenic,5,4,1.0,98.9232,98.5399,0.0205,8.3557,46.1156,Piemonte,4123.1056,new ground,False,19
+alps_orogenic,35,2,0.5,98.8698,98.5883,0.023,7.8895,45.8055,Piemonte,5590.1699,new ground,True,20
+alps_orogenic,23,14,3.5,98.8405,98.3302,0.0169,8.0333,45.9164,Piemonte,1118.034,near known sites,False,21
+alps_orogenic,47,2,0.5,98.8178,98.4142,0.0173,8.0237,45.6504,Piemonte,4272.0019,new ground,False,22
+alps_orogenic,3,6,1.5,98.7911,98.3292,0.0168,8.4008,46.1208,Piemonte,1581.1388,near known sites,False,23
+alps_orogenic,63,2,0.5,98.7711,98.4222,0.0227,7.6859,45.4543,Piemonte,7280.1099,new ground,False,24
+alps_orogenic,40,6,1.5,98.7377,98.341,0.0177,7.7433,45.7665,Valle D'Aosta,1000.0,near known sites,True,25
+alps_orogenic,18,3,0.75,98.7137,98.462,0.0192,8.0302,46.002,Piemonte,1500.0,near known sites,False,26
+alps_orogenic,42,2,0.5,98.7111,98.3882,0.0149,7.7075,45.7026,Valle D'Aosta,0.0,near known sites,True,27
+alps_orogenic,61,2,0.5,98.6604,98.4689,0.016,7.7344,45.5184,Piemonte,0.0,near known sites,False,28
+alps_orogenic,39,2,0.5,98.6523,98.5663,0.0194,7.7177,45.7659,Valle D'Aosta,2236.068,new ground,True,29
+alps_orogenic,48,5,1.25,98.6497,98.3785,0.0207,7.9735,45.6224,Piemonte,4500.0,new ground,False,30
+alps_orogenic,24,2,0.5,98.6096,98.4549,0.0266,7.9499,45.9103,Piemonte,500.0,near known sites,True,31
+alps_orogenic,29,2,0.5,98.5896,98.5296,0.0179,7.8178,45.8311,Valle D'Aosta,0.0,near known sites,True,32
+alps_orogenic,25,2,0.5,98.4722,98.3715,0.0149,7.8226,45.8718,Valle D'Aosta,0.0,near known sites,True,33
+alps_orogenic,12,2,0.5,98.3828,98.202,0.0325,8.2871,46.0379,Piemonte,2915.4759,new ground,False,34
+alps_orogenic,1,3,0.75,98.3548,98.1956,0.021,8.3456,46.2326,Piemonte,500.0,near known sites,False,35
+alps_orogenic,14,2,0.5,98.3334,98.1693,0.0328,8.2874,46.0289,Piemonte,1414.2136,near known sites,False,36
+alps_orogenic,6,2,0.5,98.124,98.1206,0.0237,8.1425,46.1121,Piemonte,1802.7756,near known sites,False,37
+sardinia_epithermal,72,115,28.75,99.9983,99.4018,0.061,8.4094,40.3699,Sardegna,0.0,near known sites,False,1
+sardinia_epithermal,80,109,27.25,99.9791,99.0769,0.1017,8.5499,40.3766,Sardegna,5500.0,new ground,False,2
+sardinia_epithermal,45,15,3.75,99.9774,98.9443,0.1254,8.657,40.5772,Sardegna,12509.996,new ground,False,3
+sardinia_epithermal,124,95,23.75,99.9756,99.2236,0.0696,8.5443,40.1049,Sardegna,0.0,near known sites,False,4
+sardinia_epithermal,24,6,1.5,99.9599,99.1089,0.1088,8.8475,40.7696,Sardegna,8276.4727,new ground,True,5
+sardinia_epithermal,176,13,3.25,99.946,99.026,0.1034,8.7038,39.1334,Sardegna,22209.2323,new ground,False,6
+sardinia_epithermal,162,64,16.0,99.9373,99.3587,0.0379,8.9907,39.5445,Sardegna,0.0,near known sites,False,7
+sardinia_epithermal,59,16,4.0,99.9286,98.8137,0.084,8.6593,40.4686,Sardegna,13038.4048,new ground,False,8
+sardinia_epithermal,32,27,6.75,99.9199,99.0828,0.071,8.6778,40.7041,Sardegna,0.0,near known sites,True,9
+sardinia_epithermal,129,7,1.75,99.9129,99.0247,0.094,8.4981,40.0861,Sardegna,2549.5098,new ground,False,10
+sardinia_epithermal,111,134,33.5,99.9077,98.9885,0.1201,8.6133,40.1512,Sardegna,0.0,near known sites,False,11
+sardinia_epithermal,17,11,2.75,99.8746,99.0012,0.0819,8.7525,40.8001,Sardegna,0.0,near known sites,True,12
+sardinia_epithermal,106,8,2.0,99.8607,98.7846,0.0878,8.5179,40.2403,Sardegna,1000.0,near known sites,False,13
+sardinia_epithermal,86,54,13.5,99.8555,99.0633,0.0796,8.6676,40.3511,Sardegna,0.0,near known sites,False,14
+sardinia_epithermal,18,11,2.75,99.8467,99.0377,0.1157,8.7292,40.7862,Sardegna,1414.2136,near known sites,True,15
+sardinia_epithermal,79,9,2.25,99.8293,99.1886,0.0682,8.4673,40.3979,Sardegna,5700.8771,new ground,False,16
+sardinia_epithermal,29,11,2.75,99.8241,99.0347,0.0643,8.6655,40.7311,Sardegna,0.0,near known sites,True,17
+sardinia_epithermal,99,3,0.75,99.8032,99.5902,0.0268,8.8678,40.2902,Sardegna,17269.916,new ground,False,18
+sardinia_epithermal,46,4,1.0,99.7997,98.9281,0.0997,8.6748,40.5684,Sardegna,14035.6688,new ground,False,19
+sardinia_epithermal,96,11,2.75,99.7875,99.3194,0.0577,8.5222,40.3037,Sardegna,7566.373,new ground,False,20
+sardinia_epithermal,163,9,2.25,99.7841,99.0892,0.1043,9.0546,39.5225,Sardegna,6670.832,new ground,False,21
+sardinia_epithermal,81,2,0.5,99.7753,99.1754,0.0719,8.5027,40.3894,Sardegna,7905.6942,new ground,False,22
+sardinia_epithermal,60,12,3.0,99.7614,99.0133,0.0847,8.6883,40.4826,Sardegna,13536.9864,new ground,False,23
+sardinia_epithermal,167,13,3.25,99.7562,99.142,0.0701,8.8499,39.3255,Sardegna,0.0,near known sites,False,24
+sardinia_epithermal,101,2,0.5,99.7248,99.1928,0.1019,8.4997,40.2672,Sardegna,4272.0019,new ground,False,25
+sardinia_epithermal,97,10,2.5,99.7231,99.3499,0.0798,8.8791,40.313,Sardegna,17464.2492,new ground,False,26
+sardinia_epithermal,50,8,2.0,99.7196,99.0755,0.0957,8.6342,40.5407,Sardegna,16688.3193,new ground,False,27
+sardinia_epithermal,103,2,0.5,99.6987,99.508,0.0446,8.7337,40.266,Sardegna,10307.7641,new ground,False,28
+sardinia_epithermal,27,3,0.75,99.6726,98.9708,0.088,8.7181,40.7499,Sardegna,3905.1248,new ground,True,29
+sardinia_epithermal,165,10,2.5,99.6308,98.6263,0.1469,9.0151,39.4632,Sardegna,7905.6942,new ground,False,30
+sardinia_epithermal,105,6,1.5,99.6256,98.6764,0.1371,8.4945,40.2399,Sardegna,2236.068,new ground,False,31
+sardinia_epithermal,30,5,1.25,99.6099,99.1912,0.0857,8.7482,40.7186,Sardegna,5500.0,new ground,True,32
+sardinia_epithermal,108,9,2.25,99.6012,98.8423,0.141,8.5182,40.2267,Sardegna,0.0,near known sites,False,33
+sardinia_epithermal,179,2,0.5,99.596,99.4889,0.0411,8.6751,39.133,Sardegna,24601.8292,new ground,False,34
+sardinia_epithermal,136,2,0.5,99.5733,99.5603,0.0476,8.4536,39.9949,Sardegna,10700.4673,new ground,False,35
+sardinia_epithermal,58,18,4.5,99.5507,98.7003,0.1424,8.8406,40.4981,Sardegna,20506.0967,new ground,False,36
+sardinia_epithermal,20,2,0.5,99.5315,98.9786,0.1148,8.6585,40.7853,Sardegna,6576.4732,new ground,True,37
+sardinia_epithermal,57,2,0.5,99.5263,99.3434,0.0548,8.682,40.5051,Sardegna,16507.574,new ground,False,38
+sardinia_epithermal,191,8,2.0,99.5228,98.917,0.0831,8.4017,39.0246,Sardegna,50132.3249,new ground,False,39
+sardinia_epithermal,157,3,0.75,99.5193,98.76,0.1401,8.5441,39.5977,Sardegna,36090.1649,new ground,False,40
+sardinia_epithermal,175,6,1.5,99.5124,98.9017,0.1037,8.6519,39.1417,Sardegna,25495.0976,new ground,False,41
+sardinia_epithermal,149,4,1.0,99.4897,98.6947,0.1299,8.9059,39.77,Sardegna,25401.7716,new ground,False,42
+sardinia_epithermal,151,2,0.5,99.4828,99.1702,0.1007,8.9294,39.7567,Sardegna,23086.7928,new ground,False,43
+sardinia_epithermal,69,3,0.75,99.4532,99.1623,0.0595,8.6365,40.4366,Sardegna,10124.2284,new ground,False,44
+sardinia_epithermal,164,6,1.5,99.4323,98.8465,0.0792,8.9915,39.4902,Sardegna,4272.0019,new ground,False,45
+sardinia_epithermal,10,4,1.0,99.427,99.1462,0.0764,8.6985,40.8447,Sardegna,6020.7973,new ground,True,46
+sardinia_epithermal,172,22,5.5,99.3992,98.7728,0.1013,8.5486,39.1312,Sardegna,29398.1292,new ground,False,47
+sardinia_epithermal,182,2,0.5,99.3922,99.0143,0.0939,8.3655,39.0965,Sardegna,47885.2796,new ground,False,48
+sardinia_epithermal,77,2,0.5,99.3905,99.1745,0.0969,8.4789,40.4026,Sardegna,7500.0,new ground,False,49
+sardinia_epithermal,107,2,0.5,99.3347,99.1022,0.0858,8.7165,40.2476,Sardegna,10770.3296,new ground,False,50
+sardinia_epithermal,192,2,0.5,99.3104,99.2424,0.0643,8.4193,39.0113,Sardegna,49246.8273,new ground,False,51
+sardinia_epithermal,109,2,0.5,99.3016,98.8349,0.1061,8.8922,40.2362,Sardegna,22203.6033,new ground,False,52
+sardinia_epithermal,84,8,2.0,99.2964,98.5169,0.1248,8.6261,40.3731,Sardegna,3201.5621,new ground,False,53
+sardinia_epithermal,114,3,0.75,99.2842,98.4947,0.1808,8.5012,40.2038,Sardegna,2692.5824,new ground,False,54
+sardinia_epithermal,63,3,0.75,99.2703,98.7734,0.1268,8.5713,40.4674,Sardegna,15811.3883,new ground,False,55
+sardinia_epithermal,130,3,0.75,99.2651,98.8843,0.1357,8.5161,40.0637,Sardegna,1802.7756,near known sites,False,56
+sardinia_epithermal,82,6,1.5,99.2529,98.7441,0.1405,8.497,40.3803,Sardegna,6500.0,new ground,False,57
+sardinia_epithermal,74,12,3.0,99.2442,98.7155,0.1082,8.6486,40.4187,Sardegna,6576.4732,new ground,False,58
+sardinia_epithermal,147,4,1.0,99.2355,98.7013,0.1564,8.8765,39.7924,Sardegna,27771.3882,new ground,False,59
+sardinia_epithermal,134,2,0.5,99.1919,98.6799,0.0954,8.7206,40.044,Sardegna,14637.2812,new ground,False,60
+sardinia_epithermal,110,3,0.75,99.1623,98.7786,0.1768,8.4833,40.2171,Sardegna,2236.068,new ground,False,61
+sardinia_epithermal,92,2,0.5,99.1484,98.6007,0.1219,8.8727,40.3446,Sardegna,16031.2195,new ground,False,62
+sardinia_epithermal,181,2,0.5,99.1153,98.6198,0.0941,8.6525,39.11,Sardegna,28200.1773,new ground,False,63
+sardinia_epithermal,98,2,0.5,99.0944,98.8619,0.092,8.8443,40.299,Sardegna,15231.5462,new ground,False,64
+sardinia_epithermal,9,4,1.0,99.0665,98.6333,0.1713,8.7103,40.8448,Sardegna,4924.4289,new ground,True,65
+sardinia_epithermal,39,3,0.75,99.0369,98.8541,0.1189,8.6547,40.6857,Sardegna,1414.2136,near known sites,True,66
+sardinia_epithermal,119,2,0.5,99.03,98.9978,0.1042,8.5598,40.1957,Sardegna,3807.8866,new ground,False,67
+sardinia_epithermal,143,2,0.5,98.9986,98.9255,0.1175,8.4492,39.9359,Sardegna,16224.9807,new ground,False,68
+sardinia_epithermal,3,5,1.25,98.976,98.572,0.1524,8.6797,40.8987,Sardegna,10977.2492,new ground,True,69
+sardinia_epithermal,90,3,0.75,98.9621,98.7954,0.101,8.8843,40.3538,Sardegna,17500.0,new ground,False,70
+sardinia_epithermal,137,2,0.5,98.9568,98.7731,0.1128,8.7681,39.9993,Sardegna,19780.0404,new ground,False,71
+sardinia_epithermal,117,3,0.75,98.9046,98.5731,0.1495,8.4664,40.1897,Sardegna,5315.0729,new ground,False,72
+sardinia_epithermal,139,2,0.5,98.8959,98.7548,0.1813,8.9606,39.9789,Sardegna,35784.0747,new ground,False,73
+sardinia_epithermal,131,2,0.5,98.8854,98.5519,0.055,8.5512,40.0597,Sardegna,0.0,near known sites,False,74
+sardinia_epithermal,85,2,0.5,98.8837,98.7705,0.0961,8.6731,40.3692,Sardegna,2061.5528,new ground,False,75
+sardinia_epithermal,123,2,0.5,98.8454,98.5058,0.1656,8.5607,40.1549,Sardegna,6946.222,new ground,False,76
+sardinia_epithermal,154,3,0.75,98.8175,98.5569,0.166,8.8209,39.6604,Sardegna,17691.806,new ground,False,77
+sardinia_epithermal,66,2,0.5,98.8036,98.7069,0.121,8.642,40.4548,Sardegna,11884.8643,new ground,False,78
+sardinia_epithermal,145,2,0.5,98.774,98.5432,0.1831,8.9344,39.8066,Sardegna,29068.8837,new ground,False,79
+sardinia_epithermal,122,5,1.25,98.7461,98.4619,0.1295,8.4849,40.1493,Sardegna,8200.6097,new ground,False,80
+sardinia_epithermal,2,2,0.5,98.7269,98.4109,0.1467,9.0162,40.9116,Sardegna,25942.2435,new ground,False,81
+sardinia_epithermal,4,3,0.75,98.706,98.4767,0.1298,8.7036,40.8854,Sardegna,9823.4414,new ground,True,82
+sardinia_epithermal,132,2,0.5,98.6939,98.6695,0.0972,8.5338,40.0549,Sardegna,1581.1388,near known sites,False,83
+sardinia_epithermal,126,5,1.25,98.6468,98.3748,0.1982,8.5847,40.1281,Sardegna,5315.0729,new ground,False,84
+sardinia_epithermal,190,2,0.5,98.5998,98.5963,0.1584,8.4417,39.0343,Sardegna,46802.7777,new ground,False,85
+sardinia_epithermal,91,4,1.0,98.5772,98.4217,0.1386,8.4513,40.3343,Sardegna,2236.068,new ground,False,86
+sardinia_epithermal,138,2,0.5,98.5406,98.4631,0.1338,8.4539,39.9813,Sardegna,12020.8153,new ground,False,87
+sardinia_epithermal,152,3,0.75,98.5267,98.2782,0.1377,8.4774,39.7281,Sardegna,36283.6051,new ground,False,88
+sardinia_epithermal,87,2,0.5,98.5127,98.4283,0.1589,8.8372,40.3623,Sardegna,13536.9864,new ground,False,89
+sardinia_epithermal,33,2,0.5,98.4971,98.437,0.1276,8.713,40.7137,Sardegna,2500.0,new ground,True,90
+sardinia_epithermal,185,2,0.5,98.4953,98.3847,0.1505,8.3773,39.0831,Sardegna,47762.4329,new ground,False,91
+sardinia_epithermal,121,2,0.5,98.4222,98.2768,0.2001,8.4611,40.167,Sardegna,8602.3253,new ground,False,92
+sardinia_epithermal,11,2,0.5,98.4152,98.3429,0.2124,8.7399,40.8407,Sardegna,4500.0,new ground,True,93
+sardinia_epithermal,25,3,0.75,98.3995,98.3316,0.1396,8.7415,40.7593,Sardegna,4031.1289,new ground,True,94
+sardinia_epithermal,174,2,0.5,98.3821,98.3229,0.2197,8.5254,39.1399,Sardegna,33425.2898,new ground,False,95
+sardinia_epithermal,73,2,0.5,98.3752,98.2855,0.1745,8.5606,40.422,Sardegna,12806.2485,new ground,False,96
+sardinia_epithermal,62,2,0.5,98.3421,98.248,0.1999,8.3949,40.4782,Sardegna,7106.3352,new ground,False,97
+sardinia_epithermal,41,2,0.5,98.3055,98.2106,0.2214,8.6724,40.6815,Sardegna,2121.3203,new ground,True,98
+sardinia_epithermal,31,2,0.5,98.2933,98.2245,0.1425,8.6538,40.7264,Sardegna,2061.5528,new ground,True,99
+sardinia_epithermal,34,3,0.75,98.2759,98.1273,0.2011,8.8426,40.7107,Sardegna,12747.5488,new ground,True,100
+sardinia_epithermal,189,2,0.5,98.2724,98.2637,0.1747,8.3786,39.0333,Sardegna,50803.5432,new ground,False,101
+sardinia_epithermal,88,2,0.5,98.1853,98.1009,0.1925,8.8433,40.3533,Sardegna,14000.0,new ground,False,102
+sardinia_epithermal,161,2,0.5,98.1348,98.1261,0.2049,8.5737,39.5665,Sardegna,33185.087,new ground,False,103
+sardinia_epithermal,55,3,0.75,98.093,98.0518,0.1744,8.3763,40.5187,Sardegna,3807.8866,new ground,False,104
+sardinia_variscan,26,1007,251.75,99.9988,99.1113,0.0675,9.5575,39.5442,Sardegna,0.0,near known sites,True,1
+sardinia_variscan,10,180,45.0,99.9938,99.0463,0.0613,9.2064,39.8816,Sardegna,0.0,near known sites,False,2
+sardinia_variscan,20,46,11.5,99.9888,98.8642,0.0636,9.5449,39.7027,Sardegna,0.0,near known sites,False,3
+sardinia_variscan,40,108,27.0,99.9875,99.0327,0.0636,8.5876,39.458,Sardegna,0.0,near known sites,False,4
+sardinia_variscan,28,2,0.5,99.9738,99.3341,0.0321,9.5283,39.5848,Sardegna,0.0,near known sites,False,5
+sardinia_variscan,1,8,2.0,99.909,98.6684,0.0418,9.4706,40.9784,Sardegna,0.0,near known sites,False,6
+sardinia_variscan,4,14,3.5,99.8953,98.5785,0.0646,9.5619,40.617,Sardegna,0.0,near known sites,False,7
+sardinia_variscan,3,3,0.75,99.8716,98.645,0.0435,9.052,40.8894,Sardegna,0.0,near known sites,False,8
+sardinia_variscan,6,3,0.75,99.8529,98.7073,0.0371,8.972,40.3593,Sardegna,0.0,near known sites,False,9
+sardinia_variscan,37,21,5.25,99.4351,99.2176,0.0577,8.5011,39.4521,Sardegna,6500.0,new ground,False,10
+sardinia_variscan,11,25,6.25,99.2431,98.9163,0.074,9.3457,39.9053,Sardegna,10012.4922,new ground,False,11
+sardinia_variscan,19,54,13.5,99.2331,98.4789,0.0717,9.446,39.7384,Sardegna,4924.4289,new ground,False,12
+sardinia_variscan,8,19,4.75,99.1359,98.5191,0.0729,9.392,39.9282,Sardegna,15231.5462,new ground,False,13
+sardinia_variscan,36,2,0.5,99.0237,98.7132,0.0701,8.5002,39.4929,Sardegna,8062.2577,new ground,False,14
+sardinia_variscan,35,8,2.0,98.98,98.6993,0.0652,9.1993,39.5148,Sardegna,11011.3578,new ground,True,15
+sardinia_variscan,25,31,7.75,98.8765,98.4503,0.0832,9.239,39.583,Sardegna,3640.0549,new ground,True,16
+sardinia_variscan,7,7,1.75,98.687,98.4235,0.0903,9.1009,39.9441,Sardegna,7778.1746,new ground,False,17
+sardinia_variscan,27,2,0.5,98.571,98.5006,0.0825,9.2736,39.5878,Sardegna,2061.5528,new ground,True,18
+sardinia_variscan,33,8,2.0,98.5685,98.2699,0.0899,9.199,39.5419,Sardegna,7500.0,new ground,True,19
+sardinia_variscan,2,2,0.5,98.5411,98.364,0.0497,9.4529,40.9783,Sardegna,1500.0,near known sites,False,20
+sardinia_variscan,32,4,1.0,98.5112,98.2705,0.0864,9.6096,39.549,Sardegna,4500.0,new ground,False,21
+sardinia_variscan,34,4,1.0,98.475,98.2764,0.0864,9.6039,39.5308,Sardegna,3807.8866,new ground,False,22
+sardinia_variscan,46,3,0.75,98.4538,98.3237,0.075,8.5074,39.4296,Sardegna,7615.7731,new ground,False,23
+sardinia_variscan,30,7,1.75,98.4413,98.2874,0.0719,9.6095,39.5626,Sardegna,4472.136,new ground,False,24
+sardinia_variscan,5,6,1.5,98.4201,98.2389,0.0698,9.5443,40.6124,Sardegna,1500.0,near known sites,False,25
+sardinia_variscan,15,6,1.5,98.2393,98.114,0.0729,8.9972,39.8706,Sardegna,15206.9063,new ground,False,26
+sardinia_variscan,38,2,0.5,98.2181,98.1589,0.0792,8.6334,39.4813,Sardegna,3535.5339,new ground,False,27
+sardinia_variscan,13,2,0.5,98.172,98.129,0.096,9.3458,39.8917,Sardegna,11543.3964,new ground,False,28
+tuscany_antimony,8,212,53.0,99.9987,99.1744,0.0187,10.9007,42.9232,Toscana,0.0,near known sites,False,1
+tuscany_antimony,40,485,121.25,99.9973,99.2325,0.0164,11.5546,42.4727,Toscana,0.0,near known sites,False,2
+tuscany_antimony,22,269,67.25,99.9745,98.9722,0.0164,11.6643,42.7149,Toscana,0.0,near known sites,False,3
+tuscany_antimony,34,20,5.0,99.9194,98.9417,0.0192,11.6146,42.675,Toscana,0.0,near known sites,False,4
+tuscany_antimony,49,160,40.0,99.8724,98.9025,0.0212,11.159,42.3877,Toscana,0.0,near known sites,False,5
+tuscany_antimony,35,139,34.75,99.7798,98.7654,0.022,11.0972,42.6549,Toscana,15297.0585,new ground,False,6
+tuscany_antimony,45,25,6.25,99.6831,98.814,0.0177,11.6094,42.4809,Toscana,0.0,near known sites,False,7
+tuscany_antimony,11,46,11.5,99.6321,98.6677,0.0178,11.6824,42.9223,Toscana,0.0,near known sites,False,8
+tuscany_antimony,2,2,0.5,99.5985,99.3864,0.0126,11.1694,43.2319,Toscana,0.0,near known sites,True,9
+tuscany_antimony,16,28,7.0,99.5596,98.7449,0.0215,11.1866,42.8706,Toscana,0.0,near known sites,True,10
+tuscany_antimony,4,6,1.5,99.3286,98.7416,0.0231,10.7627,43.1184,Toscana,0.0,near known sites,False,11
+tuscany_antimony,32,2,0.5,99.1138,98.903,0.0164,11.5974,42.7159,Toscana,1802.7756,near known sites,False,12
+tuscany_antimony,44,7,1.75,99.0345,98.3566,0.0272,11.3914,42.4932,Toscana,5385.1648,new ground,False,13
+tuscany_antimony,6,11,2.75,98.9728,98.552,0.016,11.301,43.0768,Toscana,0.0,near known sites,True,14
+tuscany_antimony,46,5,1.25,98.9352,98.4695,0.0238,11.4215,42.4837,Toscana,3201.5621,new ground,False,15
+tuscany_antimony,1,2,0.5,98.809,98.4585,0.0228,11.2002,43.2406,Toscana,2236.068,new ground,True,16
+tuscany_antimony,31,7,1.75,98.8036,98.3789,0.0182,11.5859,42.7387,Toscana,0.0,near known sites,False,17
+tuscany_antimony,15,5,1.25,98.7365,98.4236,0.025,11.6939,42.8995,Toscana,1581.1388,near known sites,False,18
+tuscany_antimony,18,5,1.25,98.7123,98.3597,0.0261,11.6874,42.8861,Toscana,1118.034,near known sites,False,19
+tuscany_antimony,39,4,1.0,98.5928,98.2279,0.0323,11.5449,42.5677,Toscana,2549.5098,new ground,False,20
+tuscany_antimony,50,3,0.75,98.5632,98.5073,0.0196,11.2019,42.4188,Toscana,0.0,near known sites,False,21
+tuscany_antimony,7,2,0.5,98.5391,98.3128,0.0239,10.8841,43.0407,Toscana,0.0,near known sites,False,22
+tuscany_antimony,5,4,1.0,98.4625,98.1758,0.032,10.9954,43.1074,Toscana,7632.1688,new ground,False,23
+tuscany_antimony,27,4,1.0,98.4276,98.2004,0.0231,11.8913,42.7696,Lazio,10440.3065,new ground,False,24
+tuscany_antimony,28,3,0.75,98.3001,98.2365,0.0231,11.9278,42.7689,Lazio,9500.0,new ground,False,25
+tuscany_antimony,30,3,0.75,98.1899,98.0857,0.0291,11.9213,42.7555,Lazio,7566.373,new ground,False,26
+tuscany_antimony,38,3,0.75,98.155,98.1062,0.0244,11.5332,42.586,Toscana,1414.2136,near known sites,False,27
+tuscany_antimony,29,2,0.5,98.1403,98.1174,0.029,11.9155,42.7646,Lazio,9124.1438,new ground,False,28
+tuscany_antimony,26,2,0.5,98.1389,98.0725,0.0202,11.7028,42.782,Toscana,2061.5528,new ground,False,29
+tuscany_antimony,23,2,0.5,98.1322,98.1315,0.0289,11.922,42.7781,Lazio,11011.3578,new ground,False,30

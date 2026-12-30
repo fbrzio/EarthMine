@@ -1,0 +1,144 @@
+{
+ "id": "italy",
+ "name": "Italy",
+ "crs": "EPSG:3035",
+ "disclaimer": "Relative ranking for research. Not a probability of discovery, a resource estimate or drilling advice. Geology: Servizio Geologico d'Italia - ISPRA (CC BY 4.0). Six of the datasets used, among them the largest list of gold sites, state no licence, so this is not cleared for commercial use or sharing.",
+ "method": "model",
+ "method_name": "AI model",
+ "register": "ISPRA, RIMIN and regional registers",
+ "zone_name": "UTM",
+ "zones": {
+  "32": 25832,
+  "33": 25833
+ },
+ "place": "Gold in Sardinia, the Western Alps and southern Tuscany, Italy",
+ "note": "Each area has its own AI model. They are weak: a first screening, not drill targets. A rank only compares land inside one area, never between areas or countries. Land without colour was not assessed. That does not mean it has no gold.",
+ "areas": [
+  {
+   "id": "sardinia",
+   "name": "Sardinia",
+   "note": "Two AI models: veins in old rock, and gold in young volcanic rock. The map takes the better rank of the two and ranks again. That mix was not tested by itself. Found in a district kept out of training: Old rock veins: AI 2 of 4, rule 1 of 4; Volcanic gold: AI 0 of 3, rule 0 of 3.",
+   "bbox": [
+    8.1,
+    39.0,
+    9.8,
+    41.1
+   ],
+   "known_systems": 39,
+   "cells": 91986,
+   "scores": [
+    {
+     "label": "Old rock veins: AI model",
+     "top_10": 0.4474,
+     "range": [
+      0.2598,
+      0.6667
+     ]
+    },
+    {
+     "label": "Old rock veins: Geology rule",
+     "top_10": 0.3158,
+     "range": [
+      0.1333,
+      0.5
+     ]
+    },
+    {
+     "label": "Volcanic gold: AI model",
+     "top_10": 0.4167,
+     "range": [
+      0.0625,
+      0.9
+     ]
+    },
+    {
+     "label": "Volcanic gold: Geology rule",
+     "top_10": 0.25,
+     "range": [
+      0.0909,
+      0.4545
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alps",
+   "name": "Western Alps",
+   "note": "Gold-quartz veins around Monte Rosa. Found in a district kept out of training: AI 2 of 23, rule 5 of 23. The AI did worse there than the simple rule, so use this map to choose districts, not spots.",
+   "bbox": [
+    6.6,
+    44.9,
+    8.8,
+    46.5
+   ],
+   "known_systems": 135,
+   "cells": 74945,
+   "scores": [
+    {
+     "label": "AI model",
+     "top_10": 0.2573,
+     "range": [
+      0.0909,
+      0.4173
+     ]
+    },
+    {
+     "label": "Geology rule",
+     "top_10": 0.1129,
+     "range": [
+      0.0393,
+      0.2135
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tuscany",
+   "name": "Southern Tuscany",
+   "note": "Old antimony mines stand in for gold here, so this is really an antimony and gold map. Those mines are not drawn as known gold, but a target next to one is called an extension. Found in a district kept out of training: AI 6 of 9, rule 1 of 9.",
+   "bbox": [
+    10.3,
+    42.2,
+    12.3,
+    43.6
+   ],
+   "known_systems": 58,
+   "cells": 53221,
+   "scores": [
+    {
+     "label": "AI model",
+     "top_10": 0.3438,
+     "range": [
+      0.1956,
+      0.5714
+     ]
+    },
+    {
+     "label": "Geology rule",
+     "top_10": 0.1615,
+     "range": [
+      0.0278,
+      0.3036
+     ]
+    }
+   ]
+  }
+ ],
+ "rock_classes": [
+  "plutonic",
+  "ultramafic",
+  "volcanic",
+  "dyke_vein",
+  "metamorphic",
+  "carbonate",
+  "sedimentary",
+  "cover_other"
+ ],
+ "layers": {
+  "prospectivity": {
+   "title": "AI model ranking",
+   "label": "AI model rank (0 to 1)",
+   "description": "Rank of each 500 m cell inside its own area. 1 is the best land, 0 the worst. It is a ranking, not a chance of finding gold."
+  }
+ }
+}

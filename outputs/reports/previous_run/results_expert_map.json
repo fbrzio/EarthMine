@@ -1,0 +1,93 @@
+{
+ "share_of_test_land_covered": 1.0,
+ "all | expert map": {
+  "systems": 788,
+  "capture_10": 0.3028980712197606,
+  "gain_over_expert": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "all | model": {
+  "systems": 788,
+  "capture_10": 0.45335650530849764,
+  "gain_over_expert": 0.15045843408873702,
+  "ci": [
+   0.03569420018562227,
+   0.28885198251673655
+  ]
+ },
+ "all | core model": {
+  "systems": 788,
+  "capture_10": 0.39673885621464505,
+  "gain_over_expert": 0.09384078499488444,
+  "ci": [
+   -0.00021665543142509888,
+   0.20485559525701819
+  ]
+ },
+ "all | geological rule": {
+  "systems": 788,
+  "capture_10": 0.3377435246715979,
+  "gain_over_expert": 0.03484545345183725,
+  "ci": [
+   -0.05408118074275164,
+   0.12775220974409474
+  ]
+ },
+ "all | model + expert, equal parts": {
+  "systems": 788,
+  "capture_10": 0.3972957155127242,
+  "gain_over_expert": 0.09439764429296357,
+  "ci": [
+   0.02193251440518451,
+   0.1611384177752747
+  ]
+ },
+ "undeveloped | expert map": {
+  "systems": 86,
+  "capture_10": 0.38372093023255816,
+  "gain_over_expert": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "undeveloped | model": {
+  "systems": 86,
+  "capture_10": 0.436046511627907,
+  "gain_over_expert": 0.05232558139534884,
+  "ci": [
+   -0.12000480769230769,
+   0.23257751937984494
+  ]
+ },
+ "undeveloped | core model": {
+  "systems": 86,
+  "capture_10": 0.37790697674418605,
+  "gain_over_expert": -0.005813953488372093,
+  "ci": [
+   -0.18855285472018088,
+   0.17147619047619042
+  ]
+ },
+ "undeveloped | geological rule": {
+  "systems": 86,
+  "capture_10": 0.46317829457364346,
+  "gain_over_expert": 0.07945736434108527,
+  "ci": [
+   -0.06885177495521902,
+   0.24358974358974358
+  ]
+ },
+ "undeveloped | model + expert, equal parts": {
+  "systems": 86,
+  "capture_10": 0.4418604651162791,
+  "gain_over_expert": 0.05813953488372093,
+  "ci": [
+   -0.08045977011494253,
+   0.1987215909090909
+  ]
+ }
+}

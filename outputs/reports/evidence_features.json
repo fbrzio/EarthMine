@@ -1,0 +1,103 @@
+{
+ "drillholes": 1858459,
+ "surface_samples": 7197655,
+ "floors_ppm": {
+  "drillholes with gold rescaled from ppb": 16118,
+  "drill au": 0.011,
+  "drill as": 7.0,
+  "drill sb": 0.23,
+  "drill w": 0.9,
+  "drill bi": 0.1,
+  "drill te": 0.05,
+  "drill ag": 0.08,
+  "drill cu": 44.0,
+  "drill pb": 7.0,
+  "drill zn": 65.0,
+  "drill mo": 0.6,
+  "surface samples with gold rescaled from ppb": 165646,
+  "surface au": 0.0016,
+  "surface as": 3.2,
+  "surface sb": 0.13,
+  "surface w": 0.12,
+  "surface bi": 0.16,
+  "surface te": 0.04,
+  "surface ag": 0.017,
+  "surface cu": 18.9,
+  "surface pb": 7.0,
+  "surface zn": 17.0,
+  "surface mo": 0.5
+ },
+ "note": "floors_ppm also holds the two counts of rows whose gold was rescaled from ppb",
+ "areas": {
+  "main": {
+   "cells": 364628,
+   "share_with_value": {
+    "dh_au_max_5500": 0.588,
+    "dh_as_mean_2500": 0.333,
+    "ss_au_mean_5500": 0.73,
+    "ss_as_mean_5500": 0.662
+   },
+   "cells_within_1km_of_a_hole": 0.376
+  },
+  "norseman": {
+   "cells": 136409,
+   "share_with_value": {
+    "dh_au_max_5500": 0.293,
+    "dh_as_mean_2500": 0.139,
+    "ss_au_mean_5500": 0.642,
+    "ss_as_mean_5500": 0.603
+   },
+   "cells_within_1km_of_a_hole": 0.145
+  },
+  "southern_cross": {
+   "cells": 270969,
+   "share_with_value": {
+    "dh_au_max_5500": 0.241,
+    "dh_as_mean_2500": 0.108,
+    "ss_au_mean_5500": 0.454,
+    "ss_as_mean_5500": 0.425
+   },
+   "cells_within_1km_of_a_hole": 0.108
+  },
+  "murchison": {
+   "cells": 462117,
+   "share_with_value": {
+    "dh_au_max_5500": 0.221,
+    "dh_as_mean_2500": 0.101,
+    "ss_au_mean_5500": 0.392,
+    "ss_as_mean_5500": 0.377
+   },
+   "cells_within_1km_of_a_hole": 0.116
+  },
+  "agnew_wiluna": {
+   "cells": 296919,
+   "share_with_value": {
+    "dh_au_max_5500": 0.314,
+    "dh_as_mean_2500": 0.181,
+    "ss_au_mean_5500": 0.416,
+    "ss_as_mean_5500": 0.403
+   },
+   "cells_within_1km_of_a_hole": 0.195
+  },
+  "plutonic_peak_hill": {
+   "cells": 135618,
+   "share_with_value": {
+    "dh_au_max_5500": 0.289,
+    "dh_as_mean_2500": 0.143,
+    "ss_au_mean_5500": 0.55,
+    "ss_as_mean_5500": 0.561
+   },
+   "cells_within_1km_of_a_hole": 0.166
+  },
+  "ravensthorpe": {
+   "cells": 68270,
+   "share_with_value": {
+    "dh_au_max_5500": 0.189,
+    "dh_as_mean_2500": 0.083,
+    "ss_au_mean_5500": 0.29,
+    "ss_as_mean_5500": 0.273
+   },
+   "cells_within_1km_of_a_hole": 0.072
+  }
+ }
+}

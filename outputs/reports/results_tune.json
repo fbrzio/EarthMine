@@ -1,0 +1,410 @@
+{
+ "cell_m": 500,
+ "dev_cells": 294583,
+ "dev_systems": 788,
+ "test_cells": 59631,
+ "test_systems": 164,
+ "core_features": [
+  "frac_ultramafic",
+  "dist_ultramafic",
+  "frac_mafic_volcanic",
+  "dist_mafic_volcanic",
+  "frac_mafic_intrusive",
+  "dist_mafic_intrusive",
+  "frac_felsic_volcanic",
+  "dist_felsic_volcanic",
+  "frac_sedimentary",
+  "dist_sedimentary",
+  "frac_bif_chert",
+  "dist_bif_chert",
+  "frac_late_basin",
+  "dist_late_basin",
+  "frac_granite",
+  "dist_granite",
+  "frac_syenite",
+  "dist_syenite",
+  "frac_gneiss",
+  "frac_dyke_proterozoic",
+  "dist_dyke_proterozoic",
+  "frac_cover_other",
+  "frac_greenstone",
+  "greenstone_edge_signed",
+  "dist_contact",
+  "contact_density_2500",
+  "lith_classes_2500",
+  "dist_fault",
+  "dist_major_fault",
+  "dist_fold_axis",
+  "fault_density_2500",
+  "fault_density_5000",
+  "dist_fault_intersection",
+  "fault_intersections_5000",
+  "tmi_rtp",
+  "tmi_rtp_std",
+  "tmi_rtp_resid_5km",
+  "tmi_rtp_rough_2500",
+  "tmi_rtp_1vd",
+  "tmi_rtp_1vd_std",
+  "tmi_rtp_as",
+  "tmi_rtp_uc1_2km",
+  "tmi_rtp_uc4_8km",
+  "pseudogravity_thd",
+  "grv_cscba",
+  "grv_resid_10km",
+  "grv_hgrad",
+  "grv_cscba_1vd",
+  "grv_dtgir"
+ ],
+ "folds": [
+  {
+   "fold": 0,
+   "train": 207944,
+   "test": 45148,
+   "test_systems": 158
+  },
+  {
+   "fold": 1,
+   "train": 197300,
+   "test": 49506,
+   "test_systems": 158
+  },
+  {
+   "fold": 2,
+   "train": 201732,
+   "test": 46070,
+   "test_systems": 158
+  },
+  {
+   "fold": 3,
+   "train": 153487,
+   "test": 80460,
+   "test_systems": 157
+  },
+  {
+   "fold": 4,
+   "train": 156025,
+   "test": 73399,
+   "test_systems": 157
+  }
+ ],
+ "search": {
+  "random_forest": [
+   {
+    "params": {
+     "min_samples_leaf": 5,
+     "max_features": 0.15
+    },
+    "capture_1": 0.0520733992071293,
+    "capture_5": 0.21979431253915854,
+    "capture_10": 0.393512358294564,
+    "roc_auc": 0.8433768931454202,
+    "pr_auc": 0.039995133747368294,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "min_samples_leaf": 5,
+     "max_features": 0.35
+    },
+    "capture_1": 0.05266342111804217,
+    "capture_5": 0.2053620132714723,
+    "capture_10": 0.38911025544289385,
+    "roc_auc": 0.838500215746188,
+    "pr_auc": 0.03890247269202423,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "min_samples_leaf": 20,
+     "max_features": 0.15
+    },
+    "capture_1": 0.048153572548650256,
+    "capture_5": 0.21803477064913449,
+    "capture_10": 0.39566502779717805,
+    "roc_auc": 0.8459766111363454,
+    "pr_auc": 0.042455698430837685,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "min_samples_leaf": 20,
+     "max_features": 0.35
+    },
+    "capture_1": 0.0517871788761933,
+    "capture_5": 0.22289553094640602,
+    "capture_10": 0.39400900257515403,
+    "roc_auc": 0.8420271279220494,
+    "pr_auc": 0.040945909417889406,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "min_samples_leaf": 60,
+     "max_features": 0.15
+    },
+    "capture_1": 0.04980627093525193,
+    "capture_5": 0.21619371784531005,
+    "capture_10": 0.38699420337685164,
+    "roc_auc": 0.8471327800869833,
+    "pr_auc": 0.043584296558403963,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "min_samples_leaf": 60,
+     "max_features": 0.35
+    },
+    "capture_1": 0.04869293416311068,
+    "capture_5": 0.2217665790898875,
+    "capture_10": 0.377958314900585,
+    "roc_auc": 0.8426650260253337,
+    "pr_auc": 0.042189993866462015,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   }
+  ],
+  "xgboost": [
+   {
+    "params": {
+     "max_depth": 3,
+     "learning_rate": 0.05,
+     "n_estimators": 150,
+     "min_child_weight": 5
+    },
+    "capture_1": 0.06518798441200543,
+    "capture_5": 0.22848166717580656,
+    "capture_10": 0.3802911792890429,
+    "roc_auc": 0.8470047229651945,
+    "pr_auc": 0.046660505088362586,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "max_depth": 3,
+     "learning_rate": 0.05,
+     "n_estimators": 400,
+     "min_child_weight": 20
+    },
+    "capture_1": 0.055450341798846156,
+    "capture_5": 0.21383289322119087,
+    "capture_10": 0.3776917955226538,
+    "roc_auc": 0.8448942902056191,
+    "pr_auc": 0.042225366150897184,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "max_depth": 5,
+     "learning_rate": 0.05,
+     "n_estimators": 150,
+     "min_child_weight": 20
+    },
+    "capture_1": 0.057510477088578246,
+    "capture_5": 0.22273012499505282,
+    "capture_10": 0.37806122320301433,
+    "roc_auc": 0.8462125475891376,
+    "pr_auc": 0.04236351401750378,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "max_depth": 5,
+     "learning_rate": 0.05,
+     "n_estimators": 300,
+     "min_child_weight": 60
+    },
+    "capture_1": 0.05603510709078458,
+    "capture_5": 0.21362241475276988,
+    "capture_10": 0.36100060414098784,
+    "roc_auc": 0.8428294171413119,
+    "pr_auc": 0.04276859151578155,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "max_depth": 7,
+     "learning_rate": 0.05,
+     "n_estimators": 200,
+     "min_child_weight": 60
+    },
+    "capture_1": 0.060991453551070586,
+    "capture_5": 0.2218600343122219,
+    "capture_10": 0.3500289816484807,
+    "roc_auc": 0.8435263829329659,
+    "pr_auc": 0.04447803139262275,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "max_depth": 2,
+     "learning_rate": 0.05,
+     "n_estimators": 400,
+     "min_child_weight": 5
+    },
+    "capture_1": 0.06288243144995402,
+    "capture_5": 0.22233844190647425,
+    "capture_10": 0.3802306690601918,
+    "roc_auc": 0.8481208619032148,
+    "pr_auc": 0.04833023555347694,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   }
+  ],
+  "lightgbm": [
+   {
+    "params": {
+     "num_leaves": 7,
+     "learning_rate": 0.05,
+     "n_estimators": 150,
+     "min_child_samples": 50
+    },
+    "capture_1": 0.061101819631189394,
+    "capture_5": 0.2238593052157945,
+    "capture_10": 0.37407364415276834,
+    "roc_auc": 0.8477875204585161,
+    "pr_auc": 0.0477613725915055,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "num_leaves": 7,
+     "learning_rate": 0.05,
+     "n_estimators": 400,
+     "min_child_samples": 200
+    },
+    "capture_1": 0.057093996799558636,
+    "capture_5": 0.20967758348170887,
+    "capture_10": 0.384035769171123,
+    "roc_auc": 0.846085734115804,
+    "pr_auc": 0.04230812926049677,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "num_leaves": 15,
+     "learning_rate": 0.05,
+     "n_estimators": 200,
+     "min_child_samples": 200
+    },
+    "capture_1": 0.05336456036036108,
+    "capture_5": 0.21863166483633503,
+    "capture_10": 0.38733736623554504,
+    "roc_auc": 0.8456432098168963,
+    "pr_auc": 0.04136331299087217,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "num_leaves": 31,
+     "learning_rate": 0.05,
+     "n_estimators": 150,
+     "min_child_samples": 100
+    },
+    "capture_1": 0.05345344958294879,
+    "capture_5": 0.21782666392843408,
+    "capture_10": 0.3817150195437607,
+    "roc_auc": 0.8444541003982703,
+    "pr_auc": 0.040286508132754986,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "num_leaves": 31,
+     "learning_rate": 0.05,
+     "n_estimators": 300,
+     "min_child_samples": 400
+    },
+    "capture_1": 0.055084379519786404,
+    "capture_5": 0.2117985154009827,
+    "capture_10": 0.3828492297194278,
+    "roc_auc": 0.8456619331502108,
+    "pr_auc": 0.04121154558847429,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   },
+   {
+    "params": {
+     "num_leaves": 4,
+     "learning_rate": 0.05,
+     "n_estimators": 400,
+     "min_child_samples": 50
+    },
+    "capture_1": 0.05877980424628821,
+    "capture_5": 0.21423683337989066,
+    "capture_10": 0.3780301117113097,
+    "roc_auc": 0.8472940564685655,
+    "pr_auc": 0.047501938742065875,
+    "prevalence": 0.009325045912357468,
+    "n_cells": 294583,
+    "n_positive_cells": 2747,
+    "n_systems": 788
+   }
+  ]
+ },
+ "best": {
+  "random_forest": {
+   "min_samples_leaf": 20,
+   "max_features": 0.15
+  },
+  "xgboost": {
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "n_estimators": 150,
+   "min_child_weight": 5
+  },
+  "lightgbm": {
+   "num_leaves": 15,
+   "learning_rate": 0.05,
+   "n_estimators": 200,
+   "min_child_samples": 200
+  }
+ }
+}

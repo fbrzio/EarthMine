@@ -1,0 +1,450 @@
+# Dataset registry. null or absent = not known. size_bytes = regional subset held locally. "unverified" = known only from a listing or web search.
+datasets:
+- id: copernicus_dem_glo30
+  name: Copernicus DEM GLO-30 (digital surface model)
+  provider: ESA / Copernicus, hosted on AWS Open Data
+  category: elevation
+  source_url: https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model
+  endpoint: https://copernicus-dem-30m.s3.amazonaws.com/
+  format: Cloud-optimised GeoTIFF, 1-degree tiles
+  coverage: Global
+  resolution: 1 arc-second (about 30 m)
+  crs: EPSG:4326
+  quality_notes: Surface model, so pits, waste dumps and buildings are present in the heights.
+  licence: Copernicus DEM licence, linked from the bucket readme; terms not yet read
+  licence_status: unknown
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Slope, roughness, topographic position
+  size_bytes: 360044710
+- id: aster_geoscience_map
+  name: National ASTER Geoscience Map of Australia
+  provider: CSIRO / Geoscience Australia, hosted by Digital Earth Australia
+  category: satellite
+  source_url: https://knowledge.dea.ga.gov.au/
+  endpoint: https://dea-public-data.s3.ap-southeast-2.amazonaws.com/ASTER_Geoscience_Map_of_Australia/
+  format: Cloud-optimised GeoTIFF, uint8, 1:1M map sheets (SH51 used)
+  coverage: Australia
+  resolution: 30 m; Silica and Quartz indices 90 m
+  crs: EPSG:4283
+  collected: 2000-02 to 2008-03
+  published: '2012'
+  quality_notes: No nodata value declared in the files. Values are stretched bytes, not physical units.
+  licence: Product metadata says only "copyright"
+  licence_status: unknown
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Surface alteration, iron oxide and clay indicators
+  size_bytes: 517658852
+- id: weathering_intensity
+  name: Weathering intensity model of Australia v1.0.1
+  provider: Geoscience Australia, hosted by Digital Earth Australia
+  category: regolith
+  source_url: https://knowledge.dea.ga.gov.au/
+  endpoint: https://dea-public-data.s3.ap-southeast-2.amazonaws.com/weathering-intensity/v1.0.1/
+  format: Cloud-optimised GeoTIFF, float32, 1-degree tiles
+  coverage: Australia
+  resolution: 3 arc-seconds (about 90 m)
+  crs: EPSG:4326
+  published: '2018'
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Regolith and cover proxy
+  size_bytes: 21171091
+- id: minedex
+  name: MINEDEX mines and mineral deposits (DMIRS-001)
+  provider: WA Department of Mines, Petroleum and Exploration
+  category: deposits
+  source_url: https://catalogue.data.wa.gov.au/dataset/minedex-dmirs-001
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer/0
+  coverage: Western Australia
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  status: downloaded
+  model_use: Labels
+  verified_on: 2026-12-29
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  attributes:
+  - site_code
+  - site_title
+  - site_type
+  - site_subtype
+  - site_stage
+  - target_commodity
+  - project
+  - latitude
+  - longitude
+  quality_notes: No discovery dates, resource sizes or genetic classification in this public extract.
+  notes: 12,336 rows in region. Older listings showed non-commercial terms; the publisher catalogue now says CC BY 4.0. Get written confirmation
+    before commercial release.
+  size_bytes: 8677988
+- id: bedrock_500k
+  name: 1:500 000 State interpreted bedrock geology (DMIRS-016)
+  provider: Geological Survey of Western Australia
+  category: geology
+  source_url: https://catalogue.data.wa.gov.au/dataset/1-500-000-state-interpreted-bedrock-geology-dmirs-016
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Geology_and_Soils_Map/MapServer/4
+  coverage: Western Australia
+  resolution: 1:500 000
+  status: downloaded
+  model_use: Lithology, age, contacts, greenstone, intrusions
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  verified_on: 2026-12-29
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  notes: 1,705 polygons in region
+  size_bytes: 9202956
+- id: linear_structures_500k
+  name: 1:500 000 State linear structures (DMIRS-015)
+  provider: Geological Survey of Western Australia
+  category: structure
+  source_url: https://catalogue.data.wa.gov.au/dataset/1-500-000-state-linear-structures-layer-dmirs-015
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Geology_and_Soils_Map/MapServer/1
+  coverage: Western Australia
+  resolution: 1:500 000
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  status: downloaded
+  model_use: Distance to faults and shear zones, intersection density
+  verified_on: 2026-12-29
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  notes: 860 lines in region
+  size_bytes: 1226469
+- id: magmap_2019
+  name: Magnetic Anomaly Map of Australia, 7th edition (2019 grids)
+  provider: Geoscience Australia, hosted by NCI
+  category: geophysics
+  source_url: https://doi.org/10.25914/5f76b265d7ce0
+  format: NetCDF
+  coverage: Australia
+  resolution: about 80 m
+  status: downloaded
+  notes: Regional subset taken with the NetCDF Subset Service
+  model_use: Magnetic intensity, derivatives, texture
+  endpoint: https://thredds.nci.org.au/thredds/catalog/iv65/Geoscience_Australia_Geophysics_Reference_Data_Collection/national_geophysical_compilations/Magmap2019/catalog.html
+  licence: Creative Commons Attribution 4.0 (licence.txt in the collection)
+  licence_status: clear
+  verified_on: 2026-12-29
+  crs: EPSG:4283
+  size_bytes: 240946716
+- id: gravmap_2019
+  name: National gravity compilation 2019
+  provider: Geoscience Australia, hosted by NCI
+  category: geophysics
+  source_url: https://doi.org/10.25914/5f76b265d7ce0
+  format: NetCDF
+  coverage: Australia
+  resolution: 15 arc-second cells (about 460 m); real station spacing is coarser
+  status: downloaded
+  notes: Regional subset taken with the NetCDF Subset Service
+  model_use: Gravity anomaly and gradients
+  endpoint: https://thredds.nci.org.au/thredds/catalog/iv65/Geoscience_Australia_Geophysics_Reference_Data_Collection/national_geophysical_compilations/Gravmap2019/catalog.html
+  licence: Creative Commons Attribution 4.0 (licence.txt in the collection)
+  licence_status: clear
+  verified_on: 2026-12-29
+  crs: EPSG:4283
+  size_bytes: 4567623
+- id: radmap_2019
+  name: Radiometric Map of Australia 2019
+  provider: Geoscience Australia, hosted by NCI
+  category: geophysics
+  source_url: https://doi.org/10.25914/5f76b265d7ce0
+  format: NetCDF
+  coverage: Australia
+  resolution: about 80 m
+  status: downloaded
+  notes: Regional subset taken with the NetCDF Subset Service
+  model_use: K, Th, U and ratios
+  endpoint: https://thredds.nci.org.au/thredds/catalog/iv65/Geoscience_Australia_Geophysics_Reference_Data_Collection/national_geophysical_compilations/Radmap2019/catalog.html
+  licence: Creative Commons Attribution 4.0 (licence.txt in the collection)
+  licence_status: clear
+  verified_on: 2026-12-29
+  crs: EPSG:4283
+  size_bytes: 83588359
+- id: open_file_drillholes
+  name: Mineral exploration drillholes, open file (DMIRS-046)
+  provider: WA Department of Mines, Petroleum and Exploration
+  category: drilling
+  source_url: https://catalogue.data.wa.gov.au/dataset/mineral-exploration-drillholes-open-file
+  coverage: Western Australia
+  status: downloaded
+  model_use: Exploration-density baseline and bias analysis; not a primary model feature
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  verified_on: 2026-12-29
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer/28
+  quality_notes: 'Collars only: no surveys, assays or lithology. Drilling year 1971-2026.'
+  notes: 1,182,214 collars in region
+  size_bytes: 383353851
+- id: mdhdb
+  name: Company Mineral Drillhole Database, full SQL export
+  provider: WA Department of Mines, Petroleum and Exploration
+  category: drilling
+  source_url: https://www.wa.gov.au/service/natural-resources/mineral-resources/access-company-mineral-drillhole-and-surface-geochemistry-database
+  coverage: Western Australia
+  quality_notes: Department states no quality control has been done on assay results
+  status: blocked
+  notes: Full export is by email request to the department
+  model_use: Geochemistry ablation, later 3D work
+- id: wamex_geochem
+  name: Western Australia Exploration Geochemistry Online
+  provider: WA Department of Mines, Petroleum and Exploration
+  category: geochemistry
+  source_url: https://www.wamexgeochem.net.au/
+  status: blocked
+  model_use: Geochemistry ablation
+- id: gswa_geochemistry
+  name: GSWA Geochemistry (DMIRS-047)
+  provider: Geological Survey of Western Australia
+  category: geochemistry
+  source_url: https://data.gov.au/data/dataset/gswa-geochemistry
+  status: downloaded
+  model_use: Regional survey samples, less biased by discovery than company sampling
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  verified_on: 2026-12-29
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Geology_and_Soils_Map/MapServer/20
+  quality_notes: -9999 means not measured; other negatives are below detection. 47% of samples are drill core.
+  notes: 14,270 samples in region
+  size_bytes: 32070797
+- id: tenements
+  name: Mining tenements (DMIRS-003)
+  provider: WA Department of Mines, Petroleum and Exploration
+  category: tenements
+  source_url: https://catalogue.data.wa.gov.au/dataset/mining-tenements-dmirs-003
+  status: available
+  model_use: Operational layer only; never a predictor
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer/3
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  verified_on: 2026-12-29
+- id: bedrock_100k
+  name: 1:100 000 interpreted bedrock geology (DMIRS-038)
+  provider: Geological Survey of Western Australia
+  category: geology
+  source_url: https://catalogue.data.wa.gov.au/dataset/interpreted-bedrock-geology-1-100-000
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Geology_and_Soils_Map/MapServer/21
+  coverage: About 30% of WA; 39% of the study region
+  resolution: 1:100 000
+  model_use: 'Not used: partial coverage would act as an exploration-bias signal'
+  notes: 4,286 polygons in region
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  size_bytes: 40977370
+- id: bedrock_lines_100k
+  name: 1:100 000 interpreted bedrock geology lines (DMIRS-052)
+  provider: Geological Survey of Western Australia
+  category: geology
+  source_url: https://catalogue.data.wa.gov.au/dataset/interpreted-bedrock-geology-1-100-000
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Geology_and_Soils_Map/MapServer/22
+  resolution: 1:100 000
+  model_use: 'Not used: partial coverage'
+  licence: null
+  licence_status: unknown
+  status: downloaded
+  verified_on: 2026-12-29
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  size_bytes: 7935204
+- id: linear_structures_100k
+  name: 1:100 000 linear structures (DMIRS-053)
+  provider: Geological Survey of Western Australia
+  category: structure
+  source_url: https://catalogue.data.wa.gov.au/dataset/linear-structures-1-100-000-dmirs-053
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Geology_and_Soils_Map/MapServer/23
+  resolution: 1:100 000
+  model_use: 'Not used: mapping detail is uneven'
+  notes: 229,257 lines in region
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  size_bytes: 140897129
+- id: tectonic_units_500k
+  name: 1:500 000 tectonic units (DMIRS-037)
+  provider: Geological Survey of Western Australia
+  category: geology
+  source_url: https://catalogue.data.wa.gov.au/dataset/tectonics-units-1-500-000
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Geology_and_Soils_Map/MapServer/14
+  resolution: 1:500 000
+  model_use: District reporting
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  size_bytes: 6869567
+- id: magix_survey_areas
+  name: MAGIX airborne survey areas (DMIRS-055)
+  provider: Geological Survey of Western Australia
+  category: geophysics
+  source_url: https://catalogue.data.wa.gov.au/dataset/magix-geophysics-survey-lines-dmirs-055
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer/31
+  model_use: Survey line-spacing and coverage bias
+  notes: 709 surveys in region
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  size_bytes: 2331457
+- id: regolith_500m_grid
+  name: Regolith of WA, 500 metre grid (DMIRS-017)
+  provider: Geological Survey of Western Australia
+  category: regolith
+  source_url: https://catalogue.data.wa.gov.au/dataset/regolith-of-wa-500-metre-grid-dmirs-017
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Geology_and_Soils_Map/MapServer/5
+  coverage: Western Australia
+  resolution: 500 m
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  quality_notes: The class "modified ground" is open pits, tailings and stockpiles. It is blanked before use.
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Cover type, distance to exposed rock (more-data experiment)
+- id: dyke_suites
+  name: 1:2 500 000 State interpreted dyke suites (DMIRS-077)
+  provider: Geological Survey of Western Australia
+  category: structure
+  source_url: https://catalogue.data.wa.gov.au/dataset/1-2-500-000-state-interpreted-dyke-suites-dmirs-077
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Geology_and_Soils_Map/MapServer/25
+  coverage: Western Australia
+  resolution: 1:2 500 000
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Distance to dykes, dyke density (more-data experiment)
+- id: crustal_boundaries_2021
+  name: 1:2 500 000 Major crustal boundaries of Western Australia 2021 (DMIRS-082)
+  provider: Geological Survey of Western Australia
+  category: structure
+  source_url: https://catalogue.data.wa.gov.au/dataset/1-2-500-000-major-crustal-boundaries-2021
+  endpoint: https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Geology_and_Soils_Map/MapServer/28
+  coverage: Western Australia
+  resolution: 1:2 500 000
+  format: ArcGIS REST, saved as GeoJSON
+  crs: served as EPSG:4326
+  licence: Creative Commons Attribution 4.0 (WA data catalogue, checked 2026-12-29)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Distance to terrane boundaries, capped at 30 km (more-data experiment)
+- id: granite_types
+  name: Yilgarn granite types, from the 3D geological model of Kalgoorlie (mafic granites and syenites)
+  provider: Geoscience Australia, hosted by NCI
+  category: geology
+  source_url: https://thredds.nci.org.au/thredds/catalog/catalogs/fj9/catalog.html
+  endpoint: https://thredds.nci.org.au/thredds/fileServer/fj9/http/Kalgoorlie_WA/WA_3D_mga51/kal_solgeol_lines/
+  format: GOCAD PLine text
+  coverage: Yilgarn Craton
+  crs: GDA94 / MGA zone 51
+  quality_notes: Some outlines are open (17 of 313 mafic, 16 of 127 syenite). High- and low-calcium types not used.
+  licence: Creative Commons Attribution 3.0 Australia (licence file in the collection)
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Distance to mafic granite and syenite (exploratory test)
+- id: nd_model_age
+  name: Neodymium depleted mantle model age map of Australia
+  provider: Geoscience Australia
+  category: geology
+  source_url: https://ecat.ga.gov.au/geonetwork/srv/api/records/e83489ad-7f18-74c0-e044-00144fdd4fa6
+  endpoint: https://d28rz98at9flks.cloudfront.net/77772/Rec2013_044_Data.zip
+  format: ERDAS raster
+  coverage: Australia
+  quality_notes: Coarse. Interpolated from scattered granite samples, so it must not act as a stand-in for map position.
+  licence: Creative Commons Attribution 4.0 International
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Age of the deep crust (exploratory test)
+- id: ga_gold_targeting
+  name: Predictive mineral discovery in the eastern Yilgarn Craton, gold targeting maps and data (2010)
+  provider: Geoscience Australia
+  category: prospectivity
+  source_url: https://ecat.ga.gov.au/geonetwork/srv/api/records/0a724442-d273-5956-e054-00144fdd4fa6
+  endpoint: https://d28rz98at9flks.cloudfront.net/82617/Y4_Gold_Targeting.zip
+  format: Shapefiles and grids
+  coverage: Eastern Yilgarn
+  quality_notes: Drawn by experts who knew where the gold was. Lamprophyre points and gold deposit layers are not used.
+  licence: Creative Commons Attribution 4.0 International
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Final target map is a benchmark only. Greenstone base depth is an exploratory feature
+- id: ga_deposit_sizes
+  name: Mineral deposit sizes, national web service
+  provider: Geoscience Australia
+  category: mineral_occurrences
+  source_url: https://ecat.ga.gov.au/geonetwork/srv/api/records/fc230a09-cc25-4c12-8e65-1caba92401c0
+  endpoint: https://services.ga.gov.au/gis/earthresource/wfs
+  format: GeoJSON from WFS
+  coverage: Australia
+  quality_notes: Reported resources, so gold already mined is mostly not counted and old mines can look too small.
+  licence: Creative Commons Attribution 4.0 International
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Label weights and checks by deposit size. Never a feature
+- id: ga_exploration_results
+  name: Announced exploration results 2001-2024, national web service
+  provider: Geoscience Australia
+  category: mineral_occurrences
+  source_url: https://ecat.ga.gov.au/geonetwork/srv/api/records/fc230a09-cc25-4c12-8e65-1caba92401c0
+  endpoint: https://services.ga.gov.au/gis/earthresource/wfs
+  format: GeoJSON from WFS
+  coverage: Australia
+  quality_notes: A selection of announced intercepts, many beside known mines.
+  licence: Creative Commons Attribution 4.0 International
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Not used yet. Candidate for a check on later finds
+- id: csiro_laterite
+  name: Laterite geochemical database for the central Yilgarn Craton (CRC LEME Open File Report 188)
+  provider: CSIRO
+  category: geochemistry
+  source_url: https://data.csiro.au/collection/csiro:31073
+  endpoint: https://data.csiro.au/dap/ws/v2/collections/65378/data
+  format: Access database
+  coverage: Western Yilgarn, mostly MGA zone 50
+  quality_notes: 4,441 samples. Gold is below detection in 98% of those tested at 5 ppb. Few samples fall in the Eastern Goldfields.
+  licence: Creative Commons Attribution 4.0 International
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Not used. Too little gold signal and little overlap with the test area
+- id: mag_40m
+  name: Magnetic anomaly grids of Western Australia, 40 m, version 1 2026
+  provider: Geological Survey of Western Australia
+  category: geophysics
+  source_url: https://geodownloads.dmp.wa.gov.au/downloads/geophysics/72204/WA_Magnetics_40m/
+  endpoint: https://geodownloads.dmp.wa.gov.au/downloads/geophysics/72204/WA_Magnetics_40m/
+  format: Zipped grids, about 7 GB each
+  coverage: Western Australia
+  quality_notes: Includes about 2000 company surveys. Lines are closer together near known gold, which can leak past exploration.
+  licence: Creative Commons Attribution 4.0 International
+  licence_status: clear
+  status: downloaded
+  verified_on: 2026-12-29
+  model_use: Fine magnetic texture (exploratory test) with line spacing as a control

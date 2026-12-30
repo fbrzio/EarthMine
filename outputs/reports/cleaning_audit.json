@@ -1,0 +1,1374 @@
+[
+ {
+  "area": "main",
+  "table": "deposits",
+  "check": "no raw record lost or duplicated",
+  "passed": true,
+  "detail": "raw 12336, deposits 8155, occurrences 4181"
+ },
+ {
+  "area": "main",
+  "table": "deposits",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "main",
+  "table": "deposits",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "main",
+  "table": "deposits",
+  "check": "map position agrees with the published latitude/longitude within 30 m",
+  "passed": true,
+  "detail": "largest gap 2.1 m, 0 sites over 30 m"
+ },
+ {
+  "area": "main",
+  "table": "deposits",
+  "check": "training labels hold only gold mines and deposits, no dumps or tailings",
+  "passed": true,
+  "detail": "7288 label sites in 1000 systems, 0 wrong"
+ },
+ {
+  "area": "main",
+  "table": "deposits",
+  "check": "mine/deposit count matches a recount from the raw file",
+  "passed": true,
+  "detail": "cleaned 8155, recount 8155"
+ },
+ {
+  "area": "main",
+  "table": "deposits",
+  "check": "gold label sites by subtype",
+  "passed": null,
+  "detail": "{'Unspecified': 5896, 'Openpit': 1172, 'Decline': 127, 'Shaft': 80, 'Shallow workings': 9, 'Costean/Trench': 3, 'Stope': 1}"
+ },
+ {
+  "area": "main",
+  "table": "deposits",
+  "check": "label sites sharing an exact position with another",
+  "passed": null,
+  "detail": "1754 of 7288 (several records of one site; they fall in one cell and one system)"
+ },
+ {
+  "area": "main",
+  "table": "geochemistry",
+  "check": "no raw sample lost or duplicated",
+  "passed": true,
+  "detail": "raw 14270, cleaned 14270"
+ },
+ {
+  "area": "main",
+  "table": "geochemistry",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "main",
+  "table": "geochemistry",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "main",
+  "table": "geochemistry",
+  "check": "map position agrees with the published dlat/dlong within 30 m",
+  "passed": true,
+  "detail": "largest gap 2.1 m"
+ },
+ {
+  "area": "main",
+  "table": "geochemistry",
+  "check": "assay decoding re-derived from raw for 12 elements (values, limits, qualifiers)",
+  "passed": true,
+  "detail": "all equal"
+ },
+ {
+  "area": "main",
+  "table": "geochemistry",
+  "check": "missing gold is never stored as zero",
+  "passed": true,
+  "detail": "0 zeros"
+ },
+ {
+  "area": "main",
+  "table": "geochemistry",
+  "check": "assay summary",
+  "passed": null,
+  "detail": "{'au': {'detected': 8947, 'below_limit': 2839, 'not_measured': 2484, 'max_ppm': 800.0}, 'as': {'detected': 10514, 'below_limit': 1676, 'not_measured': 2080, 'max_ppm': 39639.0}, 'sb': {'detected': 9029, 'below_limit': 2871, 'not_measured': 2370, 'max_ppm': 1836.77001953}, 'ag': {'detected': 4350, 'below_limit': 7791, 'not_measured': 2129, 'max_ppm': 1560.0}, 'cu': {'detected': 12376, 'below_limit': 502, 'not_measured': 1392, 'max_ppm': 168500.0}, 'w': {'detected': 9209, 'below_limit': 2302, 'not_measured': 2759, 'max_ppm': 14500.0}, 'bi': {'detected': 8684, 'below_limit': 3154, 'not_measured': 2432, 'max_ppm': 3544.0}, 'te': {'detected': 1711, 'below_limit': 8282, 'not_measured': 4277, 'max_ppm': 363.0}, 'hg': {'detected': 20, 'below_limit': 72, 'not_measured': 14178, 'max_ppm': 0.233}, 's': {'detected': 3032, 'below_limit': 1262, 'not_measured': 9976, 'max_ppm': 215599.99469999998}, 'pb': {'detected': 10477, 'below_limit': 2415, 'not_measured': 1378, 'max_ppm': 116969.0}, 'zn': {'detected': 12794, 'below_limit': 61, 'not_measured': 1415, 'max_ppm': 266037.0}}"
+ },
+ {
+  "area": "main",
+  "table": "geology",
+  "check": "no map unit lost",
+  "passed": true,
+  "detail": "raw 1705, cleaned 1705"
+ },
+ {
+  "area": "main",
+  "table": "geology",
+  "check": "every unit has one of the 12 rock classes",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "main",
+  "table": "geology",
+  "check": "all shapes valid after repair",
+  "passed": true,
+  "detail": "0 repaired"
+ },
+ {
+  "area": "main",
+  "table": "geology",
+  "check": "share of mapped area by rock class",
+  "passed": null,
+  "detail": "{'granite': 0.638, 'gneiss': 0.117, 'mafic_volcanic': 0.092, 'sedimentary': 0.059, 'felsic_volcanic': 0.053, 'ultramafic': 0.018, 'mafic_intrusive': 0.009, 'late_basin': 0.009, 'cover_other': 0.002, 'bif_chert': 0.001, 'dyke_proterozoic': 0.001, 'syenite': 0.001}"
+ },
+ {
+  "area": "main",
+  "table": "geology",
+  "check": "under 2% of the land is Archean rock left unclassified",
+  "passed": true,
+  "detail": "0.00%: "
+ },
+ {
+  "area": "main",
+  "table": "geology",
+  "check": "map units do not overlap each other (under 0.1%)",
+  "passed": true,
+  "detail": "0.000% overlap"
+ },
+ {
+  "area": "main",
+  "table": "structures",
+  "check": "no structure lost",
+  "passed": true,
+  "detail": "raw 860, cleaned 860"
+ },
+ {
+  "area": "main",
+  "table": "structures",
+  "check": "fault count matches a recount from the raw names",
+  "passed": true,
+  "detail": "{'fault': 683, 'fold': 118, 'major_fault': 59}"
+ },
+ {
+  "area": "main",
+  "table": "structures",
+  "check": "raw feature names",
+  "passed": null,
+  "detail": "{'Fault or shear zone': 683, 'Fold axial trace': 118, 'Fault or shear zone, major': 59}"
+ },
+ {
+  "area": "main",
+  "table": "drillholes",
+  "check": "every collar lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "main",
+  "table": "drillholes",
+  "check": "collar ids are unique",
+  "passed": true,
+  "detail": "1182214 collars"
+ },
+ {
+  "area": "main",
+  "table": "drillholes",
+  "check": "depths flagged ok are between 0 and 4000 m",
+  "passed": true,
+  "detail": "{'ok': 1156922, 'missing': 22102, 'non_positive': 3130, 'implausible_over_4000m': 60}"
+ },
+ {
+  "area": "main",
+  "table": "drillholes",
+  "check": "report years are plausible (1900 to this year)",
+  "passed": true,
+  "detail": "1971 to 2026, 0 undated"
+ },
+ {
+  "area": "norseman",
+  "table": "deposits",
+  "check": "no raw record lost or duplicated",
+  "passed": true,
+  "detail": "raw 1112, deposits 695, occurrences 417"
+ },
+ {
+  "area": "norseman",
+  "table": "deposits",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "norseman",
+  "table": "deposits",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "norseman",
+  "table": "deposits",
+  "check": "map position agrees with the published latitude/longitude within 30 m",
+  "passed": true,
+  "detail": "largest gap 1.8 m, 0 sites over 30 m"
+ },
+ {
+  "area": "norseman",
+  "table": "deposits",
+  "check": "training labels hold only gold mines and deposits, no dumps or tailings",
+  "passed": true,
+  "detail": "598 label sites in 73 systems, 0 wrong"
+ },
+ {
+  "area": "norseman",
+  "table": "deposits",
+  "check": "mine/deposit count matches a recount from the raw file",
+  "passed": true,
+  "detail": "cleaned 695, recount 695"
+ },
+ {
+  "area": "norseman",
+  "table": "deposits",
+  "check": "gold label sites by subtype",
+  "passed": null,
+  "detail": "{'Unspecified': 468, 'Openpit': 109, 'Decline': 18, 'Shaft': 3}"
+ },
+ {
+  "area": "norseman",
+  "table": "deposits",
+  "check": "label sites sharing an exact position with another",
+  "passed": null,
+  "detail": "129 of 598 (several records of one site; they fall in one cell and one system)"
+ },
+ {
+  "area": "norseman",
+  "table": "geochemistry",
+  "check": "no raw sample lost or duplicated",
+  "passed": true,
+  "detail": "raw 2105, cleaned 2105"
+ },
+ {
+  "area": "norseman",
+  "table": "geochemistry",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "norseman",
+  "table": "geochemistry",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "norseman",
+  "table": "geochemistry",
+  "check": "map position agrees with the published dlat/dlong within 30 m",
+  "passed": true,
+  "detail": "largest gap 1.8 m"
+ },
+ {
+  "area": "norseman",
+  "table": "geochemistry",
+  "check": "assay decoding re-derived from raw for 12 elements (values, limits, qualifiers)",
+  "passed": true,
+  "detail": "all equal"
+ },
+ {
+  "area": "norseman",
+  "table": "geochemistry",
+  "check": "missing gold is never stored as zero",
+  "passed": true,
+  "detail": "0 zeros"
+ },
+ {
+  "area": "norseman",
+  "table": "geochemistry",
+  "check": "assay summary",
+  "passed": null,
+  "detail": "{'au': {'detected': 1245, 'below_limit': 346, 'not_measured': 514, 'max_ppm': 1.2000000499999999}, 'as': {'detected': 1492, 'below_limit': 281, 'not_measured': 332, 'max_ppm': 1660.0}, 'sb': {'detected': 1175, 'below_limit': 579, 'not_measured': 351, 'max_ppm': 34.0}, 'ag': {'detected': 574, 'below_limit': 1199, 'not_measured': 332, 'max_ppm': 5.5}, 'cu': {'detected': 1895, 'below_limit': 73, 'not_measured': 137, 'max_ppm': 1020.0}, 'w': {'detected': 1138, 'below_limit': 483, 'not_measured': 484, 'max_ppm': 1140.0}, 'bi': {'detected': 1138, 'below_limit': 622, 'not_measured': 345, 'max_ppm': 22.42000008}, 'te': {'detected': 221, 'below_limit': 1199, 'not_measured': 685, 'max_ppm': 5.5999999}, 'hg': {'detected': 55, 'below_limit': 133, 'not_measured': 1917, 'max_ppm': 0.07400000000000001}, 's': {'detected': 215, 'below_limit': 245, 'not_measured': 1645, 'max_ppm': 153999.99620000002}, 'pb': {'detected': 1496, 'below_limit': 484, 'not_measured': 125, 'max_ppm': 210.0}, 'zn': {'detected': 1964, 'below_limit': 14, 'not_measured': 127, 'max_ppm': 2011.0}}"
+ },
+ {
+  "area": "norseman",
+  "table": "geology",
+  "check": "no map unit lost",
+  "passed": true,
+  "detail": "raw 381, cleaned 381"
+ },
+ {
+  "area": "norseman",
+  "table": "geology",
+  "check": "every unit has one of the 12 rock classes",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "norseman",
+  "table": "geology",
+  "check": "all shapes valid after repair",
+  "passed": true,
+  "detail": "0 repaired"
+ },
+ {
+  "area": "norseman",
+  "table": "geology",
+  "check": "share of mapped area by rock class",
+  "passed": null,
+  "detail": "{'cover_other': 0.462, 'granite': 0.322, 'gneiss': 0.101, 'sedimentary': 0.08, 'mafic_volcanic': 0.023, 'ultramafic': 0.004, 'felsic_volcanic': 0.003, 'bif_chert': 0.002, 'dyke_proterozoic': 0.002, 'mafic_intrusive': 0.002, 'syenite': 0.001, 'late_basin': 0.0}"
+ },
+ {
+  "area": "norseman",
+  "table": "geology",
+  "check": "under 2% of the land is Archean rock left unclassified",
+  "passed": true,
+  "detail": "0.00%: "
+ },
+ {
+  "area": "norseman",
+  "table": "geology",
+  "check": "map units do not overlap each other (under 0.1%)",
+  "passed": true,
+  "detail": "0.000% overlap"
+ },
+ {
+  "area": "norseman",
+  "table": "structures",
+  "check": "no structure lost",
+  "passed": true,
+  "detail": "raw 276, cleaned 276"
+ },
+ {
+  "area": "norseman",
+  "table": "structures",
+  "check": "fault count matches a recount from the raw names",
+  "passed": true,
+  "detail": "{'fault': 205, 'major_fault': 46, 'fold': 25}"
+ },
+ {
+  "area": "norseman",
+  "table": "structures",
+  "check": "raw feature names",
+  "passed": null,
+  "detail": "{'Fault or shear zone': 205, 'Fault or shear zone, major': 46, 'Fold axial trace': 25}"
+ },
+ {
+  "area": "norseman",
+  "table": "drillholes",
+  "check": "every collar lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "norseman",
+  "table": "drillholes",
+  "check": "collar ids are unique",
+  "passed": true,
+  "detail": "113742 collars"
+ },
+ {
+  "area": "norseman",
+  "table": "drillholes",
+  "check": "depths flagged ok are between 0 and 4000 m",
+  "passed": true,
+  "detail": "{'ok': 112967, 'missing': 651, 'non_positive': 124}"
+ },
+ {
+  "area": "norseman",
+  "table": "drillholes",
+  "check": "report years are plausible (1900 to this year)",
+  "passed": true,
+  "detail": "1968 to 2026, 0 undated"
+ },
+ {
+  "area": "southern_cross",
+  "table": "deposits",
+  "check": "no raw record lost or duplicated",
+  "passed": true,
+  "detail": "raw 2255, deposits 1343, occurrences 912"
+ },
+ {
+  "area": "southern_cross",
+  "table": "deposits",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "southern_cross",
+  "table": "deposits",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "southern_cross",
+  "table": "deposits",
+  "check": "map position agrees with the published latitude/longitude within 30 m",
+  "passed": true,
+  "detail": "largest gap 1.9 m, 0 sites over 30 m"
+ },
+ {
+  "area": "southern_cross",
+  "table": "deposits",
+  "check": "training labels hold only gold mines and deposits, no dumps or tailings",
+  "passed": true,
+  "detail": "1096 label sites in 168 systems, 0 wrong"
+ },
+ {
+  "area": "southern_cross",
+  "table": "deposits",
+  "check": "mine/deposit count matches a recount from the raw file",
+  "passed": true,
+  "detail": "cleaned 1343, recount 1343"
+ },
+ {
+  "area": "southern_cross",
+  "table": "deposits",
+  "check": "gold label sites by subtype",
+  "passed": null,
+  "detail": "{'Unspecified': 836, 'Openpit': 203, 'Shaft': 28, 'Decline': 23, 'Shallow workings': 5, 'Costean/Trench': 1}"
+ },
+ {
+  "area": "southern_cross",
+  "table": "deposits",
+  "check": "label sites sharing an exact position with another",
+  "passed": null,
+  "detail": "233 of 1096 (several records of one site; they fall in one cell and one system)"
+ },
+ {
+  "area": "southern_cross",
+  "table": "geochemistry",
+  "check": "no raw sample lost or duplicated",
+  "passed": true,
+  "detail": "raw 1273, cleaned 1273"
+ },
+ {
+  "area": "southern_cross",
+  "table": "geochemistry",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "southern_cross",
+  "table": "geochemistry",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "southern_cross",
+  "table": "geochemistry",
+  "check": "map position agrees with the published dlat/dlong within 30 m",
+  "passed": true,
+  "detail": "largest gap 1.9 m"
+ },
+ {
+  "area": "southern_cross",
+  "table": "geochemistry",
+  "check": "assay decoding re-derived from raw for 12 elements (values, limits, qualifiers)",
+  "passed": true,
+  "detail": "all equal"
+ },
+ {
+  "area": "southern_cross",
+  "table": "geochemistry",
+  "check": "missing gold is never stored as zero",
+  "passed": true,
+  "detail": "0 zeros"
+ },
+ {
+  "area": "southern_cross",
+  "table": "geochemistry",
+  "check": "assay summary",
+  "passed": null,
+  "detail": "{'au': {'detected': 791, 'below_limit': 239, 'not_measured': 243, 'max_ppm': 5.71999979}, 'as': {'detected': 931, 'below_limit': 202, 'not_measured': 140, 'max_ppm': 8690.0}, 'sb': {'detected': 708, 'below_limit': 413, 'not_measured': 152, 'max_ppm': 178.0}, 'ag': {'detected': 601, 'below_limit': 532, 'not_measured': 140, 'max_ppm': 20.0}, 'cu': {'detected': 1086, 'below_limit': 47, 'not_measured': 140, 'max_ppm': 1485.0}, 'w': {'detected': 747, 'below_limit': 264, 'not_measured': 262, 'max_ppm': 1730.0}, 'bi': {'detected': 859, 'below_limit': 197, 'not_measured': 217, 'max_ppm': 7.239999770000001}, 'te': {'detected': 219, 'below_limit': 672, 'not_measured': 382, 'max_ppm': 12.0}, 'hg': {'detected': 0, 'below_limit': 2, 'not_measured': 1271, 'max_ppm': None}, 's': {'detected': 400, 'below_limit': 144, 'not_measured': 729, 'max_ppm': 168999.9962}, 'pb': {'detected': 949, 'below_limit': 184, 'not_measured': 140, 'max_ppm': 188.0}, 'zn': {'detected': 1123, 'below_limit': 10, 'not_measured': 140, 'max_ppm': 555.0}}"
+ },
+ {
+  "area": "southern_cross",
+  "table": "geology",
+  "check": "no map unit lost",
+  "passed": true,
+  "detail": "raw 481, cleaned 481"
+ },
+ {
+  "area": "southern_cross",
+  "table": "geology",
+  "check": "every unit has one of the 12 rock classes",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "southern_cross",
+  "table": "geology",
+  "check": "all shapes valid after repair",
+  "passed": true,
+  "detail": "0 repaired"
+ },
+ {
+  "area": "southern_cross",
+  "table": "geology",
+  "check": "share of mapped area by rock class",
+  "passed": null,
+  "detail": "{'granite': 0.772, 'gneiss': 0.184, 'mafic_volcanic': 0.026, 'sedimentary': 0.009, 'felsic_volcanic': 0.003, 'bif_chert': 0.002, 'ultramafic': 0.002, 'cover_other': 0.001, 'dyke_proterozoic': 0.001, 'mafic_intrusive': 0.0}"
+ },
+ {
+  "area": "southern_cross",
+  "table": "geology",
+  "check": "under 2% of the land is Archean rock left unclassified",
+  "passed": true,
+  "detail": "0.00%: "
+ },
+ {
+  "area": "southern_cross",
+  "table": "geology",
+  "check": "map units do not overlap each other (under 0.1%)",
+  "passed": true,
+  "detail": "-0.000% overlap"
+ },
+ {
+  "area": "southern_cross",
+  "table": "structures",
+  "check": "no structure lost",
+  "passed": true,
+  "detail": "raw 287, cleaned 287"
+ },
+ {
+  "area": "southern_cross",
+  "table": "structures",
+  "check": "fault count matches a recount from the raw names",
+  "passed": true,
+  "detail": "{'fault': 225, 'major_fault': 31, 'fold': 31}"
+ },
+ {
+  "area": "southern_cross",
+  "table": "structures",
+  "check": "raw feature names",
+  "passed": null,
+  "detail": "{'Fault or shear zone': 225, 'Fault or shear zone, major': 31, 'Fold axial trace': 31}"
+ },
+ {
+  "area": "southern_cross",
+  "table": "drillholes",
+  "check": "every collar lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "southern_cross",
+  "table": "drillholes",
+  "check": "collar ids are unique",
+  "passed": true,
+  "detail": "137409 collars"
+ },
+ {
+  "area": "southern_cross",
+  "table": "drillholes",
+  "check": "depths flagged ok are between 0 and 4000 m",
+  "passed": true,
+  "detail": "{'ok': 133397, 'missing': 3763, 'non_positive': 249}"
+ },
+ {
+  "area": "southern_cross",
+  "table": "drillholes",
+  "check": "report years are plausible (1900 to this year)",
+  "passed": true,
+  "detail": "1971 to 2026, 0 undated"
+ },
+ {
+  "area": "murchison",
+  "table": "deposits",
+  "check": "no raw record lost or duplicated",
+  "passed": true,
+  "detail": "raw 5925, deposits 3816, occurrences 2109"
+ },
+ {
+  "area": "murchison",
+  "table": "deposits",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "murchison",
+  "table": "deposits",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "murchison",
+  "table": "deposits",
+  "check": "map position agrees with the published latitude/longitude within 30 m",
+  "passed": true,
+  "detail": "largest gap 1.9 m, 0 sites over 30 m"
+ },
+ {
+  "area": "murchison",
+  "table": "deposits",
+  "check": "training labels hold only gold mines and deposits, no dumps or tailings",
+  "passed": true,
+  "detail": "3386 label sites in 441 systems, 0 wrong"
+ },
+ {
+  "area": "murchison",
+  "table": "deposits",
+  "check": "mine/deposit count matches a recount from the raw file",
+  "passed": true,
+  "detail": "cleaned 3816, recount 3816"
+ },
+ {
+  "area": "murchison",
+  "table": "deposits",
+  "check": "gold label sites by subtype",
+  "passed": null,
+  "detail": "{'Unspecified': 1936, 'Shaft': 728, 'Openpit': 554, 'Shallow workings': 54, 'Stope': 50, 'Decline': 43, 'Costean/Trench': 19, 'Adit': 1}"
+ },
+ {
+  "area": "murchison",
+  "table": "deposits",
+  "check": "label sites sharing an exact position with another",
+  "passed": null,
+  "detail": "1165 of 3386 (several records of one site; they fall in one cell and one system)"
+ },
+ {
+  "area": "murchison",
+  "table": "geochemistry",
+  "check": "no raw sample lost or duplicated",
+  "passed": true,
+  "detail": "raw 6315, cleaned 6315"
+ },
+ {
+  "area": "murchison",
+  "table": "geochemistry",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "murchison",
+  "table": "geochemistry",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "murchison",
+  "table": "geochemistry",
+  "check": "map position agrees with the published dlat/dlong within 30 m",
+  "passed": true,
+  "detail": "largest gap 2.0 m"
+ },
+ {
+  "area": "murchison",
+  "table": "geochemistry",
+  "check": "assay decoding re-derived from raw for 12 elements (values, limits, qualifiers)",
+  "passed": true,
+  "detail": "all equal"
+ },
+ {
+  "area": "murchison",
+  "table": "geochemistry",
+  "check": "missing gold is never stored as zero",
+  "passed": true,
+  "detail": "0 zeros"
+ },
+ {
+  "area": "murchison",
+  "table": "geochemistry",
+  "check": "assay summary",
+  "passed": null,
+  "detail": "{'au': {'detected': 2189, 'below_limit': 1631, 'not_measured': 2495, 'max_ppm': 24.489999769999997}, 'as': {'detected': 3953, 'below_limit': 1190, 'not_measured': 1172, 'max_ppm': 1380.0}, 'sb': {'detected': 2913, 'below_limit': 1944, 'not_measured': 1458, 'max_ppm': 165.0}, 'ag': {'detected': 2091, 'below_limit': 2992, 'not_measured': 1232, 'max_ppm': 22.799999240000002}, 'cu': {'detected': 5894, 'below_limit': 166, 'not_measured': 255, 'max_ppm': 97417.0}, 'w': {'detected': 3551, 'below_limit': 1180, 'not_measured': 1584, 'max_ppm': 1644.0}, 'bi': {'detected': 3609, 'below_limit': 1309, 'not_measured': 1397, 'max_ppm': 65.48000336}, 'te': {'detected': 474, 'below_limit': 3205, 'not_measured': 2636, 'max_ppm': 116.40000153000001}, 'hg': {'detected': 60, 'below_limit': 148, 'not_measured': 6107, 'max_ppm': 0.182}, 's': {'detected': 2393, 'below_limit': 1293, 'not_measured': 2629, 'max_ppm': 288852.005}, 'pb': {'detected': 4794, 'below_limit': 1327, 'not_measured': 194, 'max_ppm': 6690.0}, 'zn': {'detected': 6041, 'below_limit': 19, 'not_measured': 255, 'max_ppm': 3925.0}}"
+ },
+ {
+  "area": "murchison",
+  "table": "geology",
+  "check": "no map unit lost",
+  "passed": true,
+  "detail": "raw 1160, cleaned 1160"
+ },
+ {
+  "area": "murchison",
+  "table": "geology",
+  "check": "every unit has one of the 12 rock classes",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "murchison",
+  "table": "geology",
+  "check": "all shapes valid after repair",
+  "passed": true,
+  "detail": "0 repaired"
+ },
+ {
+  "area": "murchison",
+  "table": "geology",
+  "check": "share of mapped area by rock class",
+  "passed": null,
+  "detail": "{'granite': 0.788, 'gneiss': 0.072, 'cover_other': 0.05, 'mafic_volcanic': 0.037, 'mafic_intrusive': 0.014, 'ultramafic': 0.012, 'felsic_volcanic': 0.011, 'sedimentary': 0.01, 'bif_chert': 0.005, 'dyke_proterozoic': 0.0}"
+ },
+ {
+  "area": "murchison",
+  "table": "geology",
+  "check": "under 2% of the land is Archean rock left unclassified",
+  "passed": true,
+  "detail": "0.00%: "
+ },
+ {
+  "area": "murchison",
+  "table": "geology",
+  "check": "map units do not overlap each other (under 0.1%)",
+  "passed": true,
+  "detail": "-0.000% overlap"
+ },
+ {
+  "area": "murchison",
+  "table": "structures",
+  "check": "no structure lost",
+  "passed": true,
+  "detail": "raw 711, cleaned 711"
+ },
+ {
+  "area": "murchison",
+  "table": "structures",
+  "check": "fault count matches a recount from the raw names",
+  "passed": true,
+  "detail": "{'fault': 595, 'fold': 67, 'major_fault': 49}"
+ },
+ {
+  "area": "murchison",
+  "table": "structures",
+  "check": "raw feature names",
+  "passed": null,
+  "detail": "{'Fault or shear zone': 595, 'Fold axial trace': 67, 'Fault or shear zone, major': 49}"
+ },
+ {
+  "area": "murchison",
+  "table": "drillholes",
+  "check": "every collar lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "murchison",
+  "table": "drillholes",
+  "check": "collar ids are unique",
+  "passed": true,
+  "detail": "318049 collars"
+ },
+ {
+  "area": "murchison",
+  "table": "drillholes",
+  "check": "depths flagged ok are between 0 and 4000 m",
+  "passed": true,
+  "detail": "{'ok': 312294, 'missing': 4975, 'non_positive': 780}"
+ },
+ {
+  "area": "murchison",
+  "table": "drillholes",
+  "check": "report years are plausible (1900 to this year)",
+  "passed": true,
+  "detail": "1971 to 2025, 0 undated"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "deposits",
+  "check": "no raw record lost or duplicated",
+  "passed": true,
+  "detail": "raw 2368, deposits 1309, occurrences 1059"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "deposits",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "deposits",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "deposits",
+  "check": "map position agrees with the published latitude/longitude within 30 m",
+  "passed": true,
+  "detail": "largest gap 1.8 m, 0 sites over 30 m"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "deposits",
+  "check": "training labels hold only gold mines and deposits, no dumps or tailings",
+  "passed": true,
+  "detail": "1115 label sites in 270 systems, 0 wrong"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "deposits",
+  "check": "mine/deposit count matches a recount from the raw file",
+  "passed": true,
+  "detail": "cleaned 1309, recount 1309"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "deposits",
+  "check": "gold label sites by subtype",
+  "passed": null,
+  "detail": "{'Unspecified': 765, 'Openpit': 259, 'Decline': 42, 'Shaft': 39, 'Shallow workings': 10}"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "deposits",
+  "check": "label sites sharing an exact position with another",
+  "passed": null,
+  "detail": "176 of 1115 (several records of one site; they fall in one cell and one system)"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geochemistry",
+  "check": "no raw sample lost or duplicated",
+  "passed": true,
+  "detail": "raw 5474, cleaned 5474"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geochemistry",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geochemistry",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geochemistry",
+  "check": "map position agrees with the published dlat/dlong within 30 m",
+  "passed": true,
+  "detail": "largest gap 1.9 m"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geochemistry",
+  "check": "assay decoding re-derived from raw for 12 elements (values, limits, qualifiers)",
+  "passed": true,
+  "detail": "all equal"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geochemistry",
+  "check": "missing gold is never stored as zero",
+  "passed": true,
+  "detail": "0 zeros"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geochemistry",
+  "check": "assay summary",
+  "passed": null,
+  "detail": "{'au': {'detected': 2957, 'below_limit': 2223, 'not_measured': 294, 'max_ppm': 186.0}, 'as': {'detected': 4768, 'below_limit': 657, 'not_measured': 49, 'max_ppm': 32300.0}, 'sb': {'detected': 4421, 'below_limit': 955, 'not_measured': 98, 'max_ppm': 204.0}, 'ag': {'detected': 1758, 'below_limit': 3645, 'not_measured': 71, 'max_ppm': 784.0}, 'cu': {'detected': 5279, 'below_limit': 158, 'not_measured': 37, 'max_ppm': 134000.0}, 'w': {'detected': 3782, 'below_limit': 1555, 'not_measured': 137, 'max_ppm': 1615.0}, 'bi': {'detected': 3636, 'below_limit': 1675, 'not_measured': 163, 'max_ppm': 124.0}, 'te': {'detected': 912, 'below_limit': 3864, 'not_measured': 698, 'max_ppm': 50.0}, 'hg': {'detected': 4, 'below_limit': 1, 'not_measured': 5469, 'max_ppm': 0.25999999}, 's': {'detected': 2544, 'below_limit': 929, 'not_measured': 2001, 'max_ppm': 213600.0061}, 'pb': {'detected': 4854, 'below_limit': 584, 'not_measured': 36, 'max_ppm': 1000.0}, 'zn': {'detected': 5421, 'below_limit': 16, 'not_measured': 37, 'max_ppm': 23200.0}}"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geology",
+  "check": "no map unit lost",
+  "passed": true,
+  "detail": "raw 553, cleaned 553"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geology",
+  "check": "every unit has one of the 12 rock classes",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geology",
+  "check": "all shapes valid after repair",
+  "passed": true,
+  "detail": "0 repaired"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geology",
+  "check": "share of mapped area by rock class",
+  "passed": null,
+  "detail": "{'cover_other': 0.609, 'granite': 0.302, 'gneiss': 0.032, 'mafic_volcanic': 0.032, 'felsic_volcanic': 0.015, 'sedimentary': 0.004, 'dyke_proterozoic': 0.002, 'ultramafic': 0.002, 'mafic_intrusive': 0.001, 'bif_chert': 0.0, 'late_basin': 0.0}"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geology",
+  "check": "under 2% of the land is Archean rock left unclassified",
+  "passed": true,
+  "detail": "0.00%: "
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "geology",
+  "check": "map units do not overlap each other (under 0.1%)",
+  "passed": true,
+  "detail": "-0.000% overlap"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "structures",
+  "check": "no structure lost",
+  "passed": true,
+  "detail": "raw 162, cleaned 162"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "structures",
+  "check": "fault count matches a recount from the raw names",
+  "passed": true,
+  "detail": "{'fault': 143, 'fold': 10, 'major_fault': 9}"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "structures",
+  "check": "raw feature names",
+  "passed": null,
+  "detail": "{'Fault or shear zone': 143, 'Fold axial trace': 10, 'Fault or shear zone, major': 9}"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "drillholes",
+  "check": "every collar lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "drillholes",
+  "check": "collar ids are unique",
+  "passed": true,
+  "detail": "341812 collars"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "drillholes",
+  "check": "depths flagged ok are between 0 and 4000 m",
+  "passed": true,
+  "detail": "{'ok': 334985, 'missing': 5714, 'non_positive': 1113}"
+ },
+ {
+  "area": "agnew_wiluna",
+  "table": "drillholes",
+  "check": "report years are plausible (1900 to this year)",
+  "passed": true,
+  "detail": "1983 to 2026, 0 undated"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "deposits",
+  "check": "no raw record lost or duplicated",
+  "passed": true,
+  "detail": "raw 1128, deposits 446, occurrences 682"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "deposits",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "deposits",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "deposits",
+  "check": "map position agrees with the published latitude/longitude within 30 m",
+  "passed": true,
+  "detail": "largest gap 2.0 m, 0 sites over 30 m"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "deposits",
+  "check": "training labels hold only gold mines and deposits, no dumps or tailings",
+  "passed": true,
+  "detail": "332 label sites in 82 systems, 0 wrong"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "deposits",
+  "check": "mine/deposit count matches a recount from the raw file",
+  "passed": true,
+  "detail": "cleaned 446, recount 446"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "deposits",
+  "check": "gold label sites by subtype",
+  "passed": null,
+  "detail": "{'Unspecified': 185, 'Openpit': 119, 'Decline': 14, 'Shallow workings': 9, 'Shaft': 4, 'Adit': 1}"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "deposits",
+  "check": "label sites sharing an exact position with another",
+  "passed": null,
+  "detail": "94 of 332 (several records of one site; they fall in one cell and one system)"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geochemistry",
+  "check": "no raw sample lost or duplicated",
+  "passed": true,
+  "detail": "raw 2616, cleaned 2616"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geochemistry",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geochemistry",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geochemistry",
+  "check": "map position agrees with the published dlat/dlong within 30 m",
+  "passed": true,
+  "detail": "largest gap 2.1 m"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geochemistry",
+  "check": "assay decoding re-derived from raw for 12 elements (values, limits, qualifiers)",
+  "passed": true,
+  "detail": "all equal"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geochemistry",
+  "check": "missing gold is never stored as zero",
+  "passed": true,
+  "detail": "0 zeros"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geochemistry",
+  "check": "assay summary",
+  "passed": null,
+  "detail": "{'au': {'detected': 1073, 'below_limit': 1439, 'not_measured': 104, 'max_ppm': 13.0}, 'as': {'detected': 2394, 'below_limit': 92, 'not_measured': 130, 'max_ppm': 660.0}, 'sb': {'detected': 1931, 'below_limit': 500, 'not_measured': 185, 'max_ppm': 46.0}, 'ag': {'detected': 399, 'below_limit': 2098, 'not_measured': 119, 'max_ppm': 22.17000008}, 'cu': {'detected': 2448, 'below_limit': 51, 'not_measured': 117, 'max_ppm': 55080.0}, 'w': {'detected': 1863, 'below_limit': 579, 'not_measured': 174, 'max_ppm': 690.0}, 'bi': {'detected': 1462, 'below_limit': 969, 'not_measured': 185, 'max_ppm': 177.0}, 'te': {'detected': 261, 'below_limit': 718, 'not_measured': 1637, 'max_ppm': 10.0}, 'hg': {'detected': 0, 'below_limit': 0, 'not_measured': 2616, 'max_ppm': None}, 's': {'detected': 986, 'below_limit': 1376, 'not_measured': 254, 'max_ppm': 143100.0042}, 'pb': {'detected': 2469, 'below_limit': 30, 'not_measured': 117, 'max_ppm': 10820.0}, 'zn': {'detected': 2468, 'below_limit': 31, 'not_measured': 117, 'max_ppm': 1601.0}}"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geology",
+  "check": "no map unit lost",
+  "passed": true,
+  "detail": "raw 404, cleaned 404"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geology",
+  "check": "every unit has one of the 12 rock classes",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geology",
+  "check": "all shapes valid after repair",
+  "passed": true,
+  "detail": "0 repaired"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geology",
+  "check": "share of mapped area by rock class",
+  "passed": null,
+  "detail": "{'cover_other': 0.619, 'granite': 0.235, 'gneiss': 0.129, 'mafic_volcanic': 0.006, 'dyke_proterozoic': 0.004, 'sedimentary': 0.004, 'ultramafic': 0.002, 'late_basin': 0.0, 'mafic_intrusive': 0.0}"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geology",
+  "check": "under 2% of the land is Archean rock left unclassified",
+  "passed": true,
+  "detail": "0.00%: "
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "geology",
+  "check": "map units do not overlap each other (under 0.1%)",
+  "passed": true,
+  "detail": "-0.000% overlap"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "structures",
+  "check": "no structure lost",
+  "passed": true,
+  "detail": "raw 614, cleaned 614"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "structures",
+  "check": "fault count matches a recount from the raw names",
+  "passed": true,
+  "detail": "{'fault': 406, 'major_fault': 129, 'fold': 79}"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "structures",
+  "check": "raw feature names",
+  "passed": null,
+  "detail": "{'Fault or shear zone': 406, 'Fault or shear zone, major': 129, 'Fold axial trace': 79}"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "drillholes",
+  "check": "every collar lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "drillholes",
+  "check": "collar ids are unique",
+  "passed": true,
+  "detail": "141167 collars"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "drillholes",
+  "check": "depths flagged ok are between 0 and 4000 m",
+  "passed": true,
+  "detail": "{'ok': 139760, 'non_positive': 892, 'missing': 511, 'implausible_over_4000m': 4}"
+ },
+ {
+  "area": "plutonic_peak_hill",
+  "table": "drillholes",
+  "check": "report years are plausible (1900 to this year)",
+  "passed": true,
+  "detail": "1967 to 2024, 0 undated"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "deposits",
+  "check": "no raw record lost or duplicated",
+  "passed": true,
+  "detail": "raw 590, deposits 411, occurrences 179"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "deposits",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "deposits",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "deposits",
+  "check": "map position agrees with the published latitude/longitude within 30 m",
+  "passed": true,
+  "detail": "largest gap 1.8 m, 0 sites over 30 m"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "deposits",
+  "check": "training labels hold only gold mines and deposits, no dumps or tailings",
+  "passed": true,
+  "detail": "171 label sites in 19 systems, 0 wrong"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "deposits",
+  "check": "mine/deposit count matches a recount from the raw file",
+  "passed": true,
+  "detail": "cleaned 411, recount 411"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "deposits",
+  "check": "gold label sites by subtype",
+  "passed": null,
+  "detail": "{'Unspecified': 147, 'Openpit': 15, 'Decline': 5, 'Shaft': 4}"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "deposits",
+  "check": "label sites sharing an exact position with another",
+  "passed": null,
+  "detail": "45 of 171 (several records of one site; they fall in one cell and one system)"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geochemistry",
+  "check": "no raw sample lost or duplicated",
+  "passed": true,
+  "detail": "raw 325, cleaned 325"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geochemistry",
+  "check": "every point lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geochemistry",
+  "check": "lon/lat columns equal the geometry",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geochemistry",
+  "check": "map position agrees with the published dlat/dlong within 30 m",
+  "passed": true,
+  "detail": "largest gap 1.8 m"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geochemistry",
+  "check": "assay decoding re-derived from raw for 12 elements (values, limits, qualifiers)",
+  "passed": true,
+  "detail": "all equal"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geochemistry",
+  "check": "missing gold is never stored as zero",
+  "passed": true,
+  "detail": "0 zeros"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geochemistry",
+  "check": "assay summary",
+  "passed": null,
+  "detail": "{'au': {'detected': 236, 'below_limit': 49, 'not_measured': 40, 'max_ppm': 14.0}, 'as': {'detected': 223, 'below_limit': 91, 'not_measured': 11, 'max_ppm': 863.5999755900001}, 'sb': {'detected': 154, 'below_limit': 156, 'not_measured': 15, 'max_ppm': 52.099998469999996}, 'ag': {'detected': 72, 'below_limit': 238, 'not_measured': 15, 'max_ppm': 2.0}, 'cu': {'detected': 298, 'below_limit': 14, 'not_measured': 13, 'max_ppm': 432.0}, 'w': {'detected': 206, 'below_limit': 84, 'not_measured': 35, 'max_ppm': 1294.0}, 'bi': {'detected': 224, 'below_limit': 90, 'not_measured': 11, 'max_ppm': 1.5199999800000001}, 'te': {'detected': 21, 'below_limit': 271, 'not_measured': 33, 'max_ppm': 1.2000000499999999}, 'hg': {'detected': 1, 'below_limit': 0, 'not_measured': 324, 'max_ppm': 0.02}, 's': {'detected': 29, 'below_limit': 46, 'not_measured': 250, 'max_ppm': 1900.0}, 'pb': {'detected': 234, 'below_limit': 80, 'not_measured': 11, 'max_ppm': 5150.0}, 'zn': {'detected': 310, 'below_limit': 2, 'not_measured': 13, 'max_ppm': 5320.0}}"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geology",
+  "check": "no map unit lost",
+  "passed": true,
+  "detail": "raw 117, cleaned 117"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geology",
+  "check": "every unit has one of the 12 rock classes",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geology",
+  "check": "all shapes valid after repair",
+  "passed": true,
+  "detail": "0 repaired"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geology",
+  "check": "share of mapped area by rock class",
+  "passed": null,
+  "detail": "{'cover_other': 0.445, 'gneiss': 0.28, 'granite': 0.258, 'ultramafic': 0.005, 'mafic_volcanic': 0.004, 'felsic_volcanic': 0.003, 'sedimentary': 0.003, 'dyke_proterozoic': 0.002}"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geology",
+  "check": "under 2% of the land is Archean rock left unclassified",
+  "passed": true,
+  "detail": "0.00%: "
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "geology",
+  "check": "map units do not overlap each other (under 0.1%)",
+  "passed": true,
+  "detail": "-0.000% overlap"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "structures",
+  "check": "no structure lost",
+  "passed": true,
+  "detail": "raw 227, cleaned 227"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "structures",
+  "check": "fault count matches a recount from the raw names",
+  "passed": true,
+  "detail": "{'fault': 180, 'major_fault': 32, 'fold': 15}"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "structures",
+  "check": "raw feature names",
+  "passed": null,
+  "detail": "{'Fault or shear zone': 180, 'Fault or shear zone, major': 32, 'Fold axial trace': 15}"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "drillholes",
+  "check": "every collar lies inside the download box",
+  "passed": true,
+  "detail": "0 outside"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "drillholes",
+  "check": "collar ids are unique",
+  "passed": true,
+  "detail": "40947 collars"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "drillholes",
+  "check": "depths flagged ok are between 0 and 4000 m",
+  "passed": true,
+  "detail": "{'ok': 39483, 'missing': 1463, 'non_positive': 1}"
+ },
+ {
+  "area": "ravensthorpe",
+  "table": "drillholes",
+  "check": "report years are plausible (1900 to this year)",
+  "passed": true,
+  "detail": "1994 to 2024, 0 undated"
+ }
+]

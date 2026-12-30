@@ -1,0 +1,98 @@
+{
+ "Outcr | everywhere | model": {
+  "samples": 1640,
+  "samples_in_top10": 412,
+  "high_cut_ppb": 8.410000000000014,
+  "high_rate_top10": 0.13592233009708737,
+  "high_rate_rest": 0.08794788273615635,
+  "difference_ci": [
+   -0.046096123021886176,
+   0.1669079212508145
+  ],
+  "spearman": 0.04154836273120447
+ },
+ "Outcr | everywhere | geological rule": {
+  "samples": 1640,
+  "samples_in_top10": 262,
+  "high_cut_ppb": 8.410000000000014,
+  "high_rate_top10": 0.16412213740458015,
+  "high_rate_rest": 0.08780841799709724,
+  "difference_ci": [
+   -0.048688936344001794,
+   0.21965562874802436
+  ],
+  "spearman": 0.07182892550595767
+ },
+ "Outcr | inside greenstone | model": {
+  "samples": 1059,
+  "samples_in_top10": 406,
+  "high_cut_ppb": 8.410000000000014,
+  "high_rate_top10": 0.13793103448275862,
+  "high_rate_rest": 0.11485451761102604,
+  "difference_ci": [
+   -0.07819007635775993,
+   0.16411489129758314
+  ],
+  "spearman": -0.06866551461105978
+ },
+ "Outcr | inside greenstone | geological rule": {
+  "samples": 1059,
+  "samples_in_top10": 259,
+  "high_cut_ppb": 8.410000000000014,
+  "high_rate_top10": 0.16602316602316602,
+  "high_rate_rest": 0.11,
+  "difference_ci": [
+   -0.07004865167205504,
+   0.22279356429953182
+  ],
+  "spearman": 0.041900874728594883
+ },
+ "Regol | everywhere | model": {
+  "samples": 1424,
+  "samples_in_top10": 79,
+  "high_cut_ppb": 4.0,
+  "high_rate_top10": 0.0759493670886076,
+  "high_rate_rest": 0.08252788104089219,
+  "difference_ci": [
+   -0.06894980026707724,
+   0.07774681880970148
+  ],
+  "spearman": 0.3358086170617914
+ },
+ "Regol | everywhere | geological rule": {
+  "samples": 1424,
+  "samples_in_top10": 90,
+  "high_cut_ppb": 4.0,
+  "high_rate_top10": 0.17777777777777778,
+  "high_rate_rest": 0.07571214392803598,
+  "difference_ci": [
+   0.005726458350517047,
+   0.20899420190737622
+  ],
+  "spearman": 0.28947544818337134
+ },
+ "Regol | inside greenstone | model": {
+  "samples": 359,
+  "samples_in_top10": 73,
+  "high_cut_ppb": 4.0,
+  "high_rate_top10": 0.0821917808219178,
+  "high_rate_rest": 0.23426573426573427,
+  "difference_ci": [
+   -0.2943124454213472,
+   -0.005546197223828887
+  ],
+  "spearman": -0.052874317082037686
+ },
+ "Regol | inside greenstone | geological rule": {
+  "samples": 359,
+  "samples_in_top10": 87,
+  "high_cut_ppb": 4.0,
+  "high_rate_top10": 0.1724137931034483,
+  "high_rate_rest": 0.21323529411764705,
+  "difference_ci": [
+   -0.15976676089901815,
+   0.08706932337409364
+  ],
+  "spearman": -0.08141753793859258
+ }
+}

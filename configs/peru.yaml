@@ -1,0 +1,141 @@
+# Peru gold study: study boxes and every open source that scripts/ingest_peru.py downloads.
+# Chosen 2026-12-30 from docs/data_sources_peru.md, on deposit counts alone, before any model saw the data.
+country_box: [-82.0, -19.0, -68.0, 0.0]  # west, south, east, north
+boxes:
+  pilot: [-76.0, -16.2, -73.6, -14.2]  # Nazca-Ocona gold veins in the Coastal Batholith
+  test_ocona: [-73.6, -16.6, -72.0, -15.4]  # unseen district, same belt. Scored once.
+  far_pataz: [-78.0, -9.0, -76.6, -6.6]  # optional transfer check, different belt
+box_pad_deg: 0.1
+
+# INGEMMET (Peru's geological survey) public map server. No login. Terms: credit INGEMMET; derived works allowed;
+# redistribution and commercial use are NOT cleared (docs/data_sources_peru.md, section "Licence").
+ingemmet:
+  root: https://geocatmin.ingemmet.gob.pe/arcgis/rest/services
+  threads: 2  # kept low on purpose: it is a small public server, and it answered 502 and 504 under three
+  page: 1000
+  polygon_page: 200
+  tolerance_deg: 0.0001  # about 11 m, finer than a 1:50,000 map can place a line
+  # Columns that name people or companies are never requested.
+  personal_substrings: [TITULAR, TIT_CONCES, NOMBRE_TIT, DIRECCION, NOMBRE_MIN, MINERO_INF, TIPO_PERSONA, RESPONS,
+                        GENERADOR, GEOLOGO, SAMPLER, REGISTRAR, SUPERVISOR, USUARIO, MUESTREADOPOR, COLECTADO,
+                        ESTUDIADO, REVISADO, ACTORES, UBICA_EXP, CREADO_POR, MODIFICADO_POR, _USER, EMPRESA,
+                        CREATOR, EDITOR, MODIFICADO, COLAB_]
+  personal_exact: [RUC, M_RUC, OBSERV, OBS]
+  services:  # layers: all = every feature layer of the service
+    geology_50k: {service: SERV_GEOLOGIA_50K_INTEGRADA, layers: all}
+    geology_100k: {service: SERV_GEOLOGIA_100K_INTEGRADA, layers: all}
+    geology_1m: {service: SERV_GEOLOGIA_AUX, layers: [16, 17]}
+    tectonostratigraphy_250k: {service: SERV_METALOGENETICO_250k, layers: all}
+    geology_regional: {service: SERV_GEOLOGIA_REGIONAL, layers: all}
+    neotectonics: {service: SERV_NEOTECTONICO, layers: [0, 1]}
+    metallogeny: {service: SERV_METALOGENETICO, layers: [0, 1, 2, 3, 4, 6, 7, 8, 9, 10]}
+    occurrences: {service: SERV_OCURRENCIA_MINERAL, layers: [0, 1]}  # layer 2 asks for INGEMMET's authorisation first
+    geochemistry: {service: SERV_GEOQUIMICA, layers: all}
+    geochemistry_2022: {service: SERV_GEOQUIMICA_2022, layers: all}
+    geochemistry_atlas: {service: SERV_ATLAS_GEOQUIMICO, layers: all}
+    prospecting_geochemistry: {service: SERV_GEOLOGIA_PROSPECTIVA, layers: all}
+    spectral_anomalies: {service: SERV_ANOMALIA_ESPECTRAL, layers: all}
+    geophysics: {service: SERV_GEOFISICA, layers: all}
+    small_mining: {service: SERV_PEQUENA_MINERIA, layers: all}
+    mining_potential: {service: SERV_POTENCIALMINERO, layers: all, page: 4}  # huge outlines; more per request fails
+    map_index: {service: SERV_MAPAS_GEOLOGICOS, layers: [1, 2, 3, 5, 13, 14, 15]}  # the rest repeat the 100k map
+    geomorphology: {service: SERV_GEOMORFOLOGIA, layers: all}  # landform units: a stand-in for a cover map
+    project_portfolio: {service: SERV_CARTERA_PROYECTOS_MINEROS, layers: all}
+    mine_waste_sites: {service: SERV_PASIVO_AMBIENTAL, layers: [0, 1]}
+    rock_studies: {service: SERV_LITOTECA, layers: all}
+    critical_raw_materials: {service: SERV_MATERIA_PRIMA_CRITICA, layers: all}
+    informal_miners: {service: SERV_REINFO, layers: [0]}  # weak label; names and tax numbers are not requested
+    informal_miners_pataz: {service: SERV_MEM_PATAZ, layers: [1, 2]}
+    artisanal_mining: {service: SERV_OTRAS_FUENTES, layers: [2]}
+    mining_units: {service: SERV_UEAs, layers: all}  # commercial context only, never a model input
+    cadastre: {service: SERV_CATASTRO_MINERO_WGS84, layers: [0]}  # commercial context only, never a model input
+
+# Plain files. root: peru or global (global files are shared with other country studies).
+files:
+  tables:
+    # The three INGEMMET tables on datosabiertos.gob.pe (regional faults, geochronology, mining rights by
+    # department) refuse automated downloads (HTTP 418). Not worked around. The same faults and ages are
+    # downloaded from the map server (geology_regional layers 4 and 8).
+    - {dataset: usgs_mineral_facilities_lac, root: global, name: MINFAC_LAC.csv,
+       url: "https://www.sciencebase.gov/catalog/file/get/5809354ee4b0f497e78f3f02?f=__disk__11%2F05%2F9a%2F11059a104cefcf72b29555043717214b1bb33cad"}
+    - {dataset: usgs_porphyry_copper_andes, root: global, name: Deposits_and_prospects.csv,
+       url: "https://www.sciencebase.gov/catalog/file/get/625dae34d34e85fa62b7a712?f=__disk__3d%2Ff7%2F76%2F3df776b84cbd1f8ca8aab21694d76469bc6c8778"}
+    - {dataset: mine_production_open_database, root: global, name: open_database_mine_production.zip,
+       url: "https://zenodo.org/api/records/7369478/files/open_database_mine_production.zip/content"}
+    - {dataset: moho_south_america, root: global, name: Moho_SAm_Rivadeneyra_etal_JGR_v2019Mar25.grd,
+       url: "https://zenodo.org/api/records/2604359/files/Moho_SAm_Rivadeneyra_etal_JGR_v2019Mar25.grd/content"}
+    - {dataset: thermoref26, root: global, name: grids.zip,
+       url: "https://zenodo.org/api/records/22620322/files/grids.zip/content"}
+    - {dataset: crust1, root: global, name: depthtomoho.xyz.zip,
+       url: "https://igppweb.ucsd.edu/~gabi/crust1/depthtomoho.xyz.zip"}
+    - {dataset: crust1, root: global, name: crsthk.xyz.zip, url: "https://igppweb.ucsd.edu/~gabi/crust1/crsthk.xyz.zip"}
+    - {dataset: crust1, root: global, name: sedthk.xyz.zip, url: "https://igppweb.ucsd.edu/~gabi/crust1/sedthk.xyz.zip"}
+    - {dataset: crust1, root: global, name: crust1.0.tar.gz, url: "https://igppweb.ucsd.edu/~gabi/crust1/crust1.0.tar.gz"}
+    - {dataset: litho1, root: global, name: litho1.0.tar.gz, url: "https://igppweb.ucsd.edu/~gabi/litho1/litho1.0.tar.gz"}
+  grids:
+    - {dataset: emag2_v3, root: global, name: EMAG2_V3_20170530_UpCont.tif,
+       url: "https://www.ngdc.noaa.gov/geomag/data/EMAG2/EMAG2_V3_20170530/EMAG2_V3_20170530_UpCont.tif"}
+    - {dataset: emag2_v3, root: global, name: EMAG2_V3_20170530_Sealevel.tif,
+       url: "https://www.ngdc.noaa.gov/geomag/data/EMAG2/EMAG2_V3_20170530/EMAG2_V3_20170530_Sealevel.tif"}
+    - {dataset: emag2_v3, root: global, name: EMAG2_V3_20170530_Code.tif,
+       url: "https://www.ngdc.noaa.gov/geomag/data/EMAG2/EMAG2_V3_20170530/EMAG2_V3_20170530_Code.tif"}
+    - {dataset: emag2_v3, root: global, name: EMAG2_V3_20170530_Error.tif,
+       url: "https://www.ngdc.noaa.gov/geomag/data/EMAG2/EMAG2_V3_20170530/EMAG2_V3_20170530_Error.tif"}
+
+# GGMplus gravity disturbance: 5 degree tiles named by their south-west corner. Ocean-only tiles do not exist.
+ggmplus:
+  root: https://ddfe.curtin.edu.au/gravitymodels/GGMplus/data/dg
+  lats: [-5, -10, -15, -20]
+  lons: [-85, -80, -75, -70]
+
+# Not downloaded, and why: Sandwell and Smith gravity (ocean only), XGM2019e (coefficients, not a grid),
+# WGM2012 (non-commercial terms, no direct file), WDMAM, ASTER emissivity, EMIT, OpenTopography (all need a login).
+
+# INGEMMET's ready-made picture products, exported for each study box. These are 8-bit colour pictures, not
+# measured values: the airborne magnetic maps (1971 and 1975 surveys) and an ASTER quartz / carbonate / mafic index.
+pictures:
+  aster_quartz_carbonate_mafic: {service: PRODUCTO_SATELITAL/MD_QICIMI, pixel_deg: 0.0008}
+  airborne_magnetic_pictures:
+    service: SERV_AEROMAGNETIICO
+    pixel_deg: 0.0007
+    rasters: {1: total_field_huanuco, 2: total_field_selva, 3: total_field_sur, 4: reduced_to_pole_huanuco,
+              5: reduced_to_pole_sur, 6: analytic_signal_huanuco, 7: analytic_signal_sur}
+
+# Satellite scenes for the study boxes only (the whole country would be hundreds of GB). No login for either.
+# Scenes are picked clearest first until the land in each box is covered.
+satellite:
+  sentinel2:  # Microsoft's copy in Europe: the AWS copy in the western US came down at 15 KB/s from here
+    api: https://planetarycomputer.microsoft.com/api/stac/v1
+    token: https://planetarycomputer.microsoft.com/api/sas/v1/token/sentinel-2-l2a
+    collection: sentinel-2-l2a
+    datetime: "2023-01-01T00:00:00Z/2026-12-31T23:59:59Z"
+    cloud_tiers: [1, 2, 5]
+    assets: [B02, B03, B04, B08, B8A, B11, B12, SCL]
+  aster:  # radiance at the sensor, 2000 to 2006; the short-wave infrared bands are what map clay and alunite
+    api: https://planetarycomputer.microsoft.com/api/stac/v1
+    token: https://planetarycomputer.microsoft.com/api/sas/v1/token/aster-l1t
+    collection: aster-l1t
+    cloud_tiers: [2, 5, 10, 20]
+    assets: [VNIR, SWIR, TIR]
+
+# The study itself. Everything below was fixed on 2026-12-30 before any model was trained.
+study:
+  working_crs: EPSG:32718  # WGS 84 / UTM zone 18S, covers all three boxes
+  cell_m: 500
+  fine_m: 125
+  block_m: 40000
+  buffer_m: 10000
+  folds: 5
+  seed: 20261230
+  system_link_m: 1000  # sites closer than this are one mineral system
+  train: pilot
+  test: test_ocona  # scored once
+  transfer: far_pataz  # scored once, expected to be worse: another belt
+  labels:
+    # Hard-rock gold only: gold must be the first metal listed, and the style must not be placer.
+    # Primary target = vein gold of the coastal belts. Miocene epithermal belts are left out of the primary target
+    # (a different deposit type) but kept in the wider "all hard-rock gold" set that is reported beside it.
+    vein_styles: [vetas, au (pb-zn-cu) relacionados con intrusivos, orogenicos de au (pb-zn-cu), filoniano,
+                  relleno de fisuras, vetiforme/mantiforme, stockwork, ""]
+    drop_styles: [placer, aluvial, morrena, relave]
+    epithermal_belts: [XXI-A, XXI-B, XXI-C, XXIII]

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earthmine Peru: where gold is most likely</title>
+<style>/*MAPLIBRE_CSS*/</style>
+<style>
+:root { color-scheme: dark; --bg:#0d1014; --s1:#13171d; --s2:#191e26; --s3:#222a35; --line:#2a323e; --line2:#3b4656;
+  --text:#e7ebf0; --muted:#9ca7b6; --accent:#8fb4ff; --gold:#f2c230; --spot:#f062d8;
+  --font:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif; }
+* { box-sizing:border-box; }
+html,body { height:100%; margin:0; }
+body { display:grid; grid-template-columns:348px 1fr; background:var(--bg); color:var(--text); font:13.5px/1.45 var(--font); overflow:hidden; }
+aside { background:var(--s1); border-right:1px solid var(--line); overflow-y:auto; padding:16px; }
+h1 { font-size:17px; margin:0 0 2px; }
+h2 { font-size:13px; margin:20px 0 8px; color:var(--text); }
+p { margin:0 0 8px; }
+.muted { color:var(--muted); }
+#map { position:relative; min-width:0; min-height:0; }
+.seg { display:flex; border:1px solid var(--line2); border-radius:6px; overflow:hidden; }
+.seg button { flex:1; background:var(--s2); color:var(--muted); border:0; border-right:1px solid var(--line2); padding:8px 6px; font:inherit; cursor:pointer; }
+.seg button:last-child { border-right:0; }
+.seg button[aria-pressed=true] { background:var(--s3); color:var(--text); font-weight:600; box-shadow:inset 0 -2px 0 var(--accent); }
+button:focus-visible, input:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
+.score { display:grid; grid-template-columns:auto 1fr auto; gap:6px 10px; align-items:center; margin:10px 0 6px; }
+.bar { height:8px; background:var(--s3); border-radius:4px; position:relative; }
+.bar i { position:absolute; inset:0 auto 0 0; background:var(--accent); border-radius:4px; }
+.bar b { position:absolute; top:-3px; bottom:-3px; left:10%; width:2px; background:var(--text); }
+.num { font-variant-numeric:tabular-nums; text-align:right; }
+label.row { display:flex; gap:9px; align-items:center; padding:4px 0; cursor:pointer; }
+.key { display:grid; gap:4px; }
+.key div { display:flex; gap:9px; align-items:center; }
+.sw { width:22px; height:13px; border-radius:2px; flex:none; }
+.dot { width:11px; height:11px; border-radius:50%; background:var(--gold); border:2px solid #1b1300; flex:none; }
+.dot.hollow { background:transparent; border-color:var(--gold); }
+ol { list-style:none; margin:0; padding:0; }
+ol button { width:100%; display:grid; grid-template-columns:26px 1fr; gap:9px; align-items:center; text-align:left; background:none; border:0; border-top:1px solid var(--line); color:var(--text); font:inherit; padding:8px 4px; cursor:pointer; }
+ol button:hover { background:var(--s2); }
+.pin { width:23px; height:23px; border-radius:5px; background:var(--spot); color:#22001d; font-weight:700; font-size:12px; display:grid; place-items:center; border:1.5px solid #0b0f14; cursor:pointer; padding:0; }
+input[type=range] { width:100%; accent-color:var(--accent); }
+.maplibregl-popup-content { background:var(--s1); color:var(--text); border:1px solid var(--line2); border-radius:6px; padding:12px 14px; font:13px/1.45 var(--font); }
+.maplibregl-popup-tip { display:none; }
+.maplibregl-popup-close-button { color:var(--text); font-size:18px; padding:2px 8px; }
+.pop h3 { margin:0 18px 6px 0; font-size:14px; }
+.pop dl { display:grid; grid-template-columns:auto auto; gap:2px 14px; margin:0; }
+.pop dt { color:var(--muted); } .pop dd { margin:0; text-align:right; font-variant-numeric:tabular-nums; }
+#err { display:none; position:absolute; z-index:5; inset:20px 20px auto; background:#3a1512; border:1px solid #ff8177; padding:12px; border-radius:6px; }
+@media (max-width:760px) { body { grid-template-columns:1fr; grid-template-rows:55vh 1fr; } aside { order:2; border-right:0; border-top:1px solid var(--line); } }
+</style>
+</head>
+<body>
+<aside>
+  <h1>Peru: where gold is most likely</h1>
+  <p class="muted">Vein gold, 500 m squares, 30 December 2026</p>
+
+  <h2>Area</h2>
+  <div class="seg" id="areas"></div>
+  <p class="muted" id="note" style="margin-top:8px"></p>
+
+  <h2>Ranking</h2>
+  <div class="seg" id="kinds">
+    <button data-k="rule">Geology rule</button><button data-k="model">AI model</button>
+  </div>
+  <div class="score" id="score"></div>
+  <p class="muted">Share of known gold systems inside the best 10% of land. The white line is chance (10%). Brackets: 95% range.</p>
+  <p id="advice"></p>
+
+  <h2>Colours</h2>
+  <div class="key" id="key"></div>
+  <h2 style="font-weight:400;margin-bottom:0"><label for="op">Strength of the colours</label></h2>
+  <input id="op" type="range" min="10" max="100" value="75">
+
+  <h2>Show</h2>
+  <label class="row"><input type="checkbox" id="tGold" checked><span class="dot"></span>Known vein gold (the target)</label>
+  <label class="row"><input type="checkbox" id="tOther" checked><span class="dot hollow"></span>Other known hard-rock gold</label>
+  <label class="row"><input type="checkbox" id="tSpots" checked><span class="pin" style="width:18px;height:18px;font-size:10px">1</span>Best spots away from known gold</label>
+  <label class="row"><input type="checkbox" id="tStreet">Street map instead of satellite</label>
+
+  <h2>Best spots away from known gold</h2>
+  <p class="muted">Patches in the geology rule's best 2% of land, more than 2 km from any known site. They are places to check, not discoveries.</p>
+  <ol id="spots"></ol>
+
+  <h2>Good to know</h2>
+  <p class="muted">Land with no known gold is unexplored, not proven empty. Ranks compare land inside one area only. Click the map to see why a square ranks where it does.</p>
+  <p class="muted">Geology and gold sites: INGEMMET. Commercial use and sharing of its data are not cleared.</p>
+</aside>
+<div id="map"><div id="err"></div></div>
+
+<script type="application/json" id="data">__DATA__</script>
+<script type="text/plain" id="main">__MAIN__</script>
+<script type="text/plain" id="worker">__WORKER__</script>
+<script type="module">
+const $ = id => document.getElementById(id);
+const fail = m => { $('err').style.display = 'block'; $('err').textContent = 'The map could not start: ' + m; };
+const blob = id => URL.createObjectURL(new Blob([Uint8Array.from(atob($(id).textContent.trim()), c => c.charCodeAt(0))], { type: 'text/javascript' }));
+const BINS = [[0.01, '#cce3fd', 'Best 1% of land'], [0.05, '#84b9f3', '1 to 5%'], [0.10, '#338ced', '5 to 10%'], [0.20, '#1757ac', '10 to 20%']];
+const WHY = ['Distance to an intrusion', 'Distance to its edge', 'Distance to a fault', 'Distance to a regional fault', 'Young cover', 'Slope'];
+const D = JSON.parse($('data').textContent);
+const pct = v => (v < 0.1 ? (100 * v).toFixed(1) : Math.round(100 * v)) + '%';
+const km = m => m >= 9950 ? '10 km or more' : m < 950 ? Math.round(m / 10) * 10 + ' m' : (m / 1000).toFixed(1) + ' km';
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+
+async function pixels(src) {
+  const i = new Image(); i.src = src; await i.decode();
+  const c = new OffscreenCanvas(i.width, i.height), x = c.getContext('2d', { willReadFrequently: true });
+  x.drawImage(i, 0, 0); return x.getImageData(0, 0, i.width, i.height).data;
+}
+function paint(a, kind) {
+  const [w, h] = a.size, src = a.px[kind], c = document.createElement('canvas'); c.width = w; c.height = h;
+  const x = c.getContext('2d'), im = x.createImageData(w, h), rgb = BINS.map(b => [1, 3, 5].map(i => parseInt(b[1].slice(i, i + 2), 16)));
+  for (let i = 0; i < w * h; i++) {
+    const v = src[4 * i] * 256 + src[4 * i + 1]; if (v > 65000) continue;
+    const k = BINS.findIndex(b => v / 65000 <= b[0]); if (k < 0) continue;
+    im.data.set(rgb[k], 4 * i); im.data[4 * i + 3] = 255;
+  }
+  x.putImageData(im, 0, 0); return c.toDataURL();
+}
+const my = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
+function at(a, lng, lat) {
+  const [w, s, e, n] = a.bounds, col = Math.floor((lng - w) / (e - w) * a.size[0]), row = Math.floor((my(n) - my(lat)) / (my(n) - my(s)) * a.size[1]);
+  if (col < 0 || row < 0 || col >= a.size[0] || row >= a.size[1]) return null;
+  const i = 4 * (row * a.size[0] + col), r = k => a.px[k][i] * 256 + a.px[k][i + 1];
+  if (r('rule') > 65000) return null;
+  return { rule: r('rule') / 65000, model: r('model') / 65000,
+    why: WHY.map((_, j) => { const b = a.px.why[j < 3 ? 0 : 1][i + j % 3]; return b === 255 ? null : b * a.units[j]; }) };
+}
+function card(title, rows) {
+  const p = el('div', null, 'pop'); p.append(el('h3', title)); const dl = el('dl');
+  for (const [k, v] of rows) dl.append(el('dt', k), el('dd', v)); p.append(dl); return p;
+}
+
+try {
+  const ml = await import(blob('main')); ml.setWorkerUrl(blob('worker'));
+  for (const a of D) a.px = { rule: await pixels(a.rank.rule), model: await pixels(a.rank.model), why: [await pixels(a.why[0]), await pixels(a.why[1])] };
+  let cur = D[0], kind = 'rule', pins = [];
+  const view = a => [[a.box[0], a.box[1]], [a.box[2], a.box[3]]];
+  const map = new ml.Map({ container: 'map', bounds: view(cur), fitBoundsOptions: { padding: 30 }, attributionControl: { compact: false }, dragRotate: false,
+    style: { version: 8, sources: {
+      sat: { type: 'raster', tileSize: 256, maxzoom: 17, tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'], attribution: 'Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community' },
+      osm: { type: 'raster', tileSize: 256, maxzoom: 19, tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], attribution: '&copy; OpenStreetMap contributors' } },
+      layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#0d1014' } },
+        { id: 'sat', type: 'raster', source: 'sat', paint: { 'raster-saturation': -0.45, 'raster-brightness-max': 0.72 } },
+        { id: 'osm', type: 'raster', source: 'osm', layout: { visibility: 'none' } }] } });
+  map.addControl(new ml.NavigationControl({ showCompass: false }), 'top-right');
+  map.addControl(new ml.ScaleControl({ maxWidth: 120 }), 'bottom-left');
+  map.touchZoomRotate.disableRotation();
+  const popup = new ml.Popup({ maxWidth: '320px' });
+
+  await new Promise(r => map.once('style.load', r));
+  for (const a of D) {
+    const [w, s, e, n] = a.bounds;
+    map.addSource('r-' + a.key, { type: 'image', url: paint(a, kind), coordinates: [[w, n], [e, n], [e, s], [w, s]] });
+    map.addLayer({ id: 'r-' + a.key, type: 'raster', source: 'r-' + a.key, paint: { 'raster-opacity': 0.75, 'raster-resampling': 'nearest', 'raster-fade-duration': 0 } });
+    const [x0, y0, x1, y1] = a.box;
+    map.addSource('b-' + a.key, { type: 'geojson', data: { type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: [[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]] } } });
+    map.addLayer({ id: 'b-' + a.key, type: 'line', source: 'b-' + a.key, paint: { 'line-color': '#e7ebf0', 'line-width': 1.2, 'line-dasharray': [3, 2] } });
+  }
+  map.addSource('gold', { type: 'geojson', data: { type: 'FeatureCollection', features: D.flatMap(a => a.gold.map(g => ({ type: 'Feature', properties: g, geometry: { type: 'Point', coordinates: [g.lon, g.lat] } }))) } });
+  const radius = ['interpolate', ['linear'], ['zoom'], 6, 3, 9, 5, 13, 8];
+  map.addLayer({ id: 'other', type: 'circle', source: 'gold', filter: ['!', ['get', 'target']], paint: { 'circle-radius': radius, 'circle-color': 'rgba(0,0,0,0.35)', 'circle-stroke-color': '#f2c230', 'circle-stroke-width': 1.6 } });
+  map.addLayer({ id: 'gold', type: 'circle', source: 'gold', filter: ['get', 'target'], paint: { 'circle-radius': radius, 'circle-color': '#f2c230', 'circle-stroke-color': '#1b1300', 'circle-stroke-width': 1.5 } });
+
+  const spotCard = (s, i) => card('Spot ' + i, [['Size', s.km2 + ' km²'], ['Geology rule', 'best ' + pct(s.rule)], ['AI model', 'best ' + pct(s.model)],
+    ['Distance to an intrusion', km(s.pluton)], ['Distance to its edge', km(s.contact)], ['Distance to a fault', km(s.fault)], ['Nearest known gold', s.gold_km + ' km'], ['Position', s.lat.toFixed(4) + ', ' + s.lon.toFixed(4)]]);
+  const openSpot = (s, i) => popup.setLngLat([s.lon, s.lat]).setDOMContent(spotCard(s, i)).addTo(map);
+  function refresh(fly) {
+    document.querySelectorAll('#areas button').forEach(b => b.setAttribute('aria-pressed', b.dataset.a === cur.key));
+    document.querySelectorAll('#kinds button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === kind));
+    $('note').textContent = cur.note + ' ' + cur.systems + ' known gold systems.';
+    $('score').replaceChildren(...['rule', 'model'].flatMap(k => {
+      const s = cur.score[k], bar = el('div', null, 'bar'), i = el('i'); i.style.width = 100 * s.top + '%'; bar.append(i, el('b'));
+      return [el('span', k === 'rule' ? 'Geology rule' : 'AI model'), bar, el('span', `${Math.round(100 * s.top)}% (${Math.round(100 * s.ci[0])}-${Math.round(100 * s.ci[1])})`, 'num')];
+    }));
+    $('advice').textContent = cur.key === 'pilot' ? 'In this area neither ranking is clearly better than chance.' : kind === 'model' ? 'Use the geology rule here. It found more of the known gold than the AI model.' : 'This is the ranking to use here.';
+    pins.forEach(p => p.remove()); pins = []; popup.remove();
+    $('spots').replaceChildren(...cur.spots.map((s, j) => {
+      const li = el('li'), b = el('button'); b.append(el('span', j + 1, 'pin'));
+      const t = el('span'); t.append(el('span', `${s.km2} km², best ${pct(s.rule)}`), el('br'), el('span', `${s.gold_km} km from known gold`, 'muted')); b.append(t);
+      b.onclick = () => { map.flyTo({ center: [s.lon, s.lat], zoom: 11.5 }); openSpot(s, j + 1); }; li.append(b);
+      const pin = el('button', j + 1, 'pin'); pin.setAttribute('aria-label', 'Spot ' + (j + 1)); pin.onclick = ev => { ev.stopPropagation(); openSpot(s, j + 1); };
+      if ($('tSpots').checked) pins.push(new ml.Marker({ element: pin }).setLngLat([s.lon, s.lat]).addTo(map));
+      return li;
+    }));
+    if (fly) map.fitBounds(view(cur), { padding: 30, duration: 900 });
+  }
+  for (const a of D) { const b = el('button', a.name); b.dataset.a = a.key; b.onclick = () => { cur = a; refresh(true); }; $('areas').append(b); }
+  $('kinds').onclick = ev => { const k = ev.target.dataset.k; if (!k || k === kind) return; kind = k; for (const a of D) map.getSource('r-' + a.key).updateImage({ url: paint(a, kind) }); refresh(false); };
+  for (const [, c, t] of BINS) { const r = el('div'), s = el('span', null, 'sw'); s.style.background = c; r.append(s, el('span', t)); $('key').append(r); }
+  $('key').append(el('div', 'No colour: the other 80%', 'muted'));
+  $('op').oninput = ev => D.forEach(a => map.setPaintProperty('r-' + a.key, 'raster-opacity', ev.target.value / 100));
+  const vis = (id, on) => map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
+  $('tGold').onchange = ev => vis('gold', ev.target.checked); $('tOther').onchange = ev => vis('other', ev.target.checked);
+  $('tSpots').onchange = () => refresh(false); $('tStreet').onchange = ev => { vis('osm', ev.target.checked); vis('sat', !ev.target.checked); };
+  map.on('click', ev => {
+    const hit = map.queryRenderedFeatures(ev.point, { layers: ['gold', 'other'] })[0];
+    if (hit) { const g = hit.properties; return popup.setLngLat([g.lon, g.lat]).setDOMContent(card(g.name, [['Known gold site', g.target ? 'vein gold' : 'other type'], ['Geology rule', 'best ' + pct(g.rule)], ['AI model', 'best ' + pct(g.model)]])).addTo(map); }
+    for (const a of D) { const v = at(a, ev.lngLat.lng, ev.lngLat.lat); if (!v) continue;
+      const w = v.why.map((x, j) => [WHY[j], x == null ? 'no data' : j < 4 ? km(x) : j === 4 ? Math.round(100 * x) + '% of the square' : Math.round(x) + '°']);
+      return popup.setLngLat(ev.lngLat).setDOMContent(card(kind === 'rule' ? 'Geology rule: best ' + pct(v.rule) : 'AI model: best ' + pct(v.model), [[kind === 'rule' ? 'AI model' : 'Geology rule', 'best ' + pct(kind === 'rule' ? v.model : v.rule)], ...w])).addTo(map); }
+    popup.remove();
+  });
+  for (const id of ['gold', 'other']) { map.on('mouseenter', id, () => map.getCanvas().style.cursor = 'pointer'); map.on('mouseleave', id, () => map.getCanvas().style.cursor = ''); }
+  refresh(false); window.peruMap = map;
+} catch (e) { fail(e.message); throw e; }
+</script>
+</body>
+</html>

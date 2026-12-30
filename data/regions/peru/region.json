@@ -1,0 +1,133 @@
+{
+ "id": "peru",
+ "name": "Peru",
+ "crs": "EPSG:32718",
+ "disclaimer": "Relative ranking for research. Not a probability of discovery, a resource estimate or drilling advice. Geology and gold sites: INGEMMET. Commercial use and sharing of its data are not cleared.",
+ "method": "rule",
+ "method_name": "geology rule",
+ "register": "INGEMMET (Peru's geological survey)",
+ "zone_name": "UTM",
+ "zones": {
+  "17": 32717,
+  "18": 32718,
+  "19": 32719
+ },
+ "place": "Vein gold: Ocoña, Nazca-Chala and Pataz, Peru",
+ "note": "Colours and targets come from a simple geology rule, because it beat the AI model in the test district. Ranks compare land inside one area only. Land without colour has no detailed geology map and was not ranked.",
+ "areas": [
+  {
+   "id": "test_ocona",
+   "name": "Ocoña",
+   "note": "Test district, scored once. Use the geology rule here.",
+   "bbox": [
+    -73.6,
+    -16.6,
+    -72.0,
+    -15.4
+   ],
+   "known_systems": 46,
+   "cells": 83820,
+   "scores": [
+    {
+     "label": "Geology rule",
+     "top_10": 0.5725,
+     "range": [
+      0.4425,
+      0.6889
+     ]
+    },
+    {
+     "label": "AI model",
+     "top_10": 0.3478,
+     "range": [
+      0.2,
+      0.4872
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pilot",
+   "name": "Nazca-Chala",
+   "note": "Pilot area. Neither ranking is clearly better than chance here.",
+   "bbox": [
+    -76.0,
+    -16.2,
+    -73.6,
+    -14.2
+   ],
+   "known_systems": 123,
+   "cells": 160846,
+   "scores": [
+    {
+     "label": "Geology rule",
+     "top_10": 0.2304,
+     "range": [
+      0.1589,
+      0.3158
+     ]
+    },
+    {
+     "label": "AI model",
+     "top_10": 0.252,
+     "range": [
+      0.1203,
+      0.3889
+     ]
+    }
+   ]
+  },
+  {
+   "id": "far_pataz",
+   "name": "Pataz",
+   "note": "A different kind of gold district. Use the geology rule, with care.",
+   "bbox": [
+    -78.0,
+    -9.0,
+    -76.6,
+    -6.6
+   ],
+   "known_systems": 52,
+   "cells": 146492,
+   "scores": [
+    {
+     "label": "Geology rule",
+     "top_10": 0.3926,
+     "range": [
+      0.0833,
+      0.5477
+     ]
+    },
+    {
+     "label": "AI model",
+     "top_10": 0.0192,
+     "range": [
+      0.0,
+      0.0889
+     ]
+    }
+   ]
+  }
+ ],
+ "rock_classes": [
+  "plutonic",
+  "subvolcanic",
+  "volcanic",
+  "volcanosedimentary",
+  "sedimentary",
+  "metamorphic",
+  "cover_other"
+ ],
+ "layers": {
+  "prospectivity": {
+   "title": "Geology rule ranking",
+   "label": "Geology rule rank (0 to 1)",
+   "description": "Rank of each 500 m cell inside its own area. 1 is the best land, 0 the worst. The ranking to use."
+  },
+  "ai_model": {
+   "title": "AI model ranking",
+   "label": "AI model rank (0 to 1)",
+   "description": "The same ranking from the AI model. It found less of the known gold than the rule in the test district. Shown for comparison."
+  }
+ }
+}

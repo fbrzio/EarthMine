@@ -1,0 +1,71 @@
+{
+ "mined sites": {
+  "systems": 707,
+  "capture_10": {
+   "A_geological_score": 0.3212124849924567,
+   "random_forest|core": 0.40181064594045574,
+   "with_surface_layers": 0.5495666071214674,
+   "exploration_density": 0.4068301866770855
+  },
+  "surface_gain": {
+   "gain": 0.1477559611810117,
+   "ci": [
+    0.08731804157794626,
+    0.21425287067947713
+   ]
+  },
+  "model_gain_over_rule": {
+   "gain": 0.08059816094799913,
+   "ci": [
+    0.02264840851632131,
+    0.14839203264146617
+   ]
+  }
+ },
+ "undeveloped deposits, no mine within 1 km": {
+  "systems": 86,
+  "capture_10": {
+   "A_geological_score": 0.46317829457364346,
+   "random_forest|core": 0.3953488372093023,
+   "with_surface_layers": 0.37209302325581395,
+   "exploration_density": 0.563953488372093
+  },
+  "surface_gain": {
+   "gain": -0.023255813953488372,
+   "ci": [
+    -0.1756793881793882,
+    0.11476986128625472
+   ]
+  },
+  "model_gain_over_rule": {
+   "gain": -0.0678294573643411,
+   "ci": [
+    -0.16666666666666669,
+    0.04109663167882346
+   ]
+  }
+ },
+ "undeveloped deposits, no mine within 2 km": {
+  "systems": 42,
+  "capture_10": {
+   "A_geological_score": 0.4722222222222222,
+   "random_forest|core": 0.2619047619047619,
+   "with_surface_layers": 0.2619047619047619,
+   "exploration_density": 0.5476190476190477
+  },
+  "surface_gain": {
+   "gain": 0.0,
+   "ci": [
+    -0.15,
+    0.14285714285714285
+   ]
+  },
+  "model_gain_over_rule": {
+   "gain": -0.21031746031746032,
+   "ci": [
+    -0.41027131782945736,
+    -0.02857142857142857
+   ]
+  }
+ }
+}

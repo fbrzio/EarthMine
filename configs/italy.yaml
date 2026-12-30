@@ -1,0 +1,39 @@
+# Italy gold run. Decided 2026-12-30 from docs/data_sources_italy.md, before any model saw a label.
+# Italy has several small, unrelated gold systems, so there is one model per deposit type and region, not one
+# national model. Scores are ranked inside each model area. Ground outside every area is "not assessed".
+grid: {crs: "EPSG:3035", cell_m: 500}
+validation:
+  block_m: 20000      # areas are about 150 km across, so blocks are smaller than the 40 km used in Australia
+  buffer_m: 5000
+  folds: 5
+  seed: 20261230
+  system_link_m: 1000  # register rows closer than this are one mine field
+  min_land_fraction: 0.5
+models:
+  alps_orogenic:
+    title: Western Alps gold-quartz veins (Monte Rosa district)
+    box: [6.6, 44.9, 8.8, 46.5]           # west, south, east, north
+    test_box: [7.6, 45.65, 8.0, 45.92]    # Valsesia (Alagna) and Val d'Ayas (Brusson, Challand): scored once
+    labels: real gold mines
+  sardinia_epithermal:
+    title: Sardinia epithermal gold in Tertiary volcanic rocks
+    box: [8.1, 39.0, 9.2, 41.0]
+    test_box: [8.55, 40.60, 8.85, 40.90]  # Osilo district
+    labels: gold deposits and showings, gold often a secondary metal
+  sardinia_variscan:
+    title: Sardinia gold-arsenic-antimony veins in Paleozoic basement
+    box: [8.5, 39.2, 9.8, 41.1]
+    test_box: [9.15, 39.45, 9.42, 39.70]  # Gerrei group near Villasalto and Ballao
+    labels: gold deposits and showings, gold often a secondary metal
+  tuscany_antimony:
+    title: Southern Tuscany antimony-gold (stand-in labels)
+    box: [10.3, 42.2, 12.3, 43.6]
+    # Added after the third cross-validation run: the antimony register and the 1:10,000 map both stop at the
+    # regional border, so a wider area lets a model score by recognising "this is Tuscany".
+    region: Toscana
+    test_box: [11.0, 42.85, 11.4, 43.30]  # northern group toward Larderello and Siena
+    labels: antimony mines stand in for gold; no gold mine exists in the registers here
+checks:
+  voltri:   # four old gold mines in serpentinite: too few to train on, scored with the Alps model as a transfer check
+    model: alps_orogenic
+    box: [8.4, 44.3, 9.1, 44.75]
